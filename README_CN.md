@@ -1,0 +1,114 @@
+# 四相数字 COT：Verilog、纯 Simulink 与联合仿真
+
+本项目把 8 相参考数字 COT（DCOT）逻辑转换为 4 相 RTL，并在保留 v0033 功率级、离散采样和切载工况的基础上，建立纯 Simulink 原生位真模型与 ModelSim RTL 联合仿真模型。
+
+最终验收已通过：12,000 拍逻辑级比较为 12 路 0 mismatch / 0 unknown；2.05 ms 四相 Buck 闭环 A/B 在 `10→60→100→50→20 A` 工况下得到 0 个 Q 脉冲差异、0 个内部状态差异、0 mV Vout 差异。
+
+完整证据见 [联合仿真验证报告](verification/VERIFICATION_REPORT_CN.md)。
+
+当前稳定版本为 `v1.0.0`。Web 端研究安排可优先读取 [机器可读项目清单](PROJECT_MANIFEST.json) 和 [科研交接文档](docs/RESEARCH_HANDOFF_CN.md)；版本变化记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 最终模型入口
+
+| 文件 | 用途 |
+|---|---|
+| `model/four_phase_dcot_native_bittrue.slx` | 最终纯 Simulink 原生位真四相 DCOT 闭环模型 |
+| `model/four_phase_dcot_rtl_cosim.slx` | 最终实时 ModelSim RTL 四相 DCOT 闭环模型 |
+| `model/four_phase_dcot_logic_native.slx` | 独立纯原生位真数字控制核 |
+| `model/four_phase_dcot_logic_equiv.slx` | 原生控制核与 HDL Cosimulation 同模型逐拍对比 |
+| `model/four_phase_dcot.slx` | 功率级改造基准，仅用于追溯，不是最终 A/B 入口 |
+
+纯原生控制器完全由 Unit Delay、Switch、Sum、Gain、Compare、Saturation、Data Type Conversion 和逻辑块组成；未使用 MATLAB Function、Fcn、Interpreted MATLAB Function、MATLAB System 或 S-Function。
+
+## 关键时序
+
+| 项目 | 值 |
+|---|---:|
+| powergui / 最大功率步长 | 2 ns |
+| ADC/ZOH | 40 ns |
+| 电流 ADC 延迟 | 200 ns |
+| 数字逻辑 | 240 MHz，4.166666666666667 ns |
+| ModelSim 分辨率 | 1 fs |
+| HDL 时钟整数周期 | 4,166,666 fs |
+| HDL `TimingScaleFactor` | 0.99999984 |
+| 启动复位 | 8 个逻辑拍 |
+
+`TON_COUNT_MAX=44` 的注册链实际产生约 46 拍 Q 高，即 191.667 ns；`MIN_OFF_TICKS=20` 实际对应约 21 拍最短 Q 低，即 87.5 ns。原生模型复现的是这一 RTL 语义。
+
+## 验证摘要
+
+### 逻辑级
+
+- ModelSim：12,000 拍，固定 seed `0x13579BDF`，0 error / 0 warning。
+- CSV→原生回放：12 路总不一致数 0，未知值数 0。
+- 同一 `.slx` 内真实 HDL Cosimulation：12 路总不一致数 0，X/Z 数量 0。
+
+### 四相 Buck 闭环
+
+| 负载 | Vout 均值 | 纹波 p-p | 相电流不平衡 |
+|---:|---:|---:|---:|
+| 10 A | 1.015773 V | 0.951 mV | 0.020 A |
+| 60 A | 0.991553 V | 3.042 mV | 0.044 A |
+| 100 A | 0.985974 V | 2.719 mV | 0.048 A |
+| 50 A | 0.992864 V | 4.188 mV | 0.194 A |
+| 20 A | 0.996952 V | 1.033 mV | 0.051 A |
+
+- 切载验证区间 Vout：0.972103…1.016209 V。
+- 最大加载下陷：39.186 mV。
+- 最大卸载过冲：23.804 mV。
+- ADC/延迟链后的最大相电流：34.688 A。
+- 四相高低侧直通：未检测到。
+- 原生与 RTL：Q、内部状态、Vout、相电流和全部闭环指标差值均为 0。
+
+## 一键复现
+
+环境：MATLAB/Simulink/HDL Verifier R2024b Update 1、ModelSim SE-64 10.6d。
+
+在 PowerShell 中执行：
+
+```powershell
+cd C:\Users\zengruize\Documents\design
+.\verification\run_full_regression.ps1
+```
+
+该命令依次执行：
+
+1. ModelSim 12,000 拍 RTL 测试；
+2. 纯原生模型 CSV 回放；
+3. 同一模型内真实 HDL Cosimulation；
+4. 原生/RTL 2.05 ms 闭环 A/B；
+5. 最终模型静态审计；
+6. SHA-256 清单生成。
+
+成功时输出 `FULL_REGRESSION_PASS=1`。
+
+## 单项命令
+
+```powershell
+.\sim\modelsim\run_equivalence.ps1
+
+matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); compare_native_to_rtl_trace();"
+
+matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); run_joint_cosim_equivalence();"
+
+matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); run_closed_loop_ab();"
+
+matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); audit_final_models();"
+```
+
+## 结果文件
+
+- `results/rtl_equivalence_status.txt`
+- `results/rtl_equivalence_trace.csv`
+- `results/equivalence/equivalence_summary.json`
+- `results/equivalence/joint_cosim_summary.json`
+- `results/equivalence/closed_loop_native_metrics.json`
+- `results/equivalence/closed_loop_rtl_metrics.json`
+- `results/equivalence/closed_loop_ab_metrics.json`
+- `results/equivalence/closed_loop_ab.png`
+- `results/equivalence/model_audit_summary.json`
+- `results/equivalence/SHA256SUMS.txt`
+
+## 兼容性说明
+
+R2024b 会提示 ModelSim 10.6 为非当前认证版本，但本机实测 FLI 加载、共享内存握手、1 fs 分辨率、重新编译和完整闭环联合仿真均成功，日志为 0 error / 0 warning。迁移到其他机器时，应先执行逻辑级联仿确认许可证、FLI 和版本兼容性。

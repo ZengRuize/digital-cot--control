@@ -1,0 +1,108 @@
+{
+  "model": "C:\\Users\\zengruize\\Documents\\design\\model\\four_phase_dcot_logic_equiv.slx",
+  "cycle_count": 12000,
+  "logic_sample_s": 4.1666666666666668E-9,
+  "hdl_clock_period_fs": 4.166666E+6,
+  "timing_scale_factor": 0.99999984,
+  "signals": [
+    {
+      "name": "Q1",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "Q2",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "Q3",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "Q4",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "iave_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "state_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "accumulator_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "vtr_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "set_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "ton_reset_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "ocp_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "pwm_reset_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "first_mismatch_sample": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    }
+  ],
+  "total_mismatches": 0,
+  "unknown_count": 0,
+  "pass": true
+}

@@ -1,0 +1,24 @@
+* text=auto
+
+*.m text eol=lf
+*.v text eol=lf
+*.sv text eol=lf
+*.do text eol=lf
+*.ps1 text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.cfg text eol=lf
+*.tcl text eol=lf
+*.csv text eol=lf
+*.log text eol=lf
+*.txt text eol=lf
+*.bat text eol=lf
+VERSION text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+*.slx binary
+*.mat binary
+*.png binary
+*.jpg binary
+*.wlf binary

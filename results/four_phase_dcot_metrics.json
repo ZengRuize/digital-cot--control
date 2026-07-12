@@ -1,0 +1,193 @@
+{
+  "model": "C:\\Users\\zengruize\\Documents\\design\\model\\four_phase_dcot.slx",
+  "stop_time_s": 0.00205,
+  "max_step_s": 2E-9,
+  "powergui_sample_s": 2E-9,
+  "adc_sample_s": 4E-8,
+  "logic_clock_s": 4.1666666666666668E-9,
+  "ton_ticks": 45,
+  "ton_quantized_s": 1.875E-7,
+  "min_off_ticks": 20,
+  "function_block_count": 0,
+  "plateaus": [
+    {
+      "name": "10A",
+      "start_s": 0.0009,
+      "stop_s": 0.00119,
+      "vout_mean_V": 1.0146658724487849,
+      "vout_min_V": 1.0141038163022627,
+      "vout_max_V": 1.0150821490025643,
+      "vout_ripple_pp_mV": 0.97833270030167618,
+      "phase_frequency_kHz": [
+        276.64696870210963,
+        276.646968702123,
+        276.64696870210963,
+        276.63712988978381
+      ],
+      "phase_current_mean_A": [
+        2.5057146028638604,
+        2.4924770679233479,
+        2.4909674359465979,
+        2.4976073947748163
+      ],
+      "phase_current_imbalance_A": 0.014747166917262522
+    },
+    {
+      "name": "60A",
+      "start_s": 0.00125,
+      "stop_s": 0.0014,
+      "vout_mean_V": 0.9905584732091981,
+      "vout_min_V": 0.98937319037109861,
+      "vout_max_V": 0.992164738773447,
+      "vout_ripple_pp_mV": 2.7915484023484094,
+      "phase_frequency_kHz": [
+        550.79764903442515,
+        550.79764903447483,
+        550.942326767748,
+        550.942326767748
+      ],
+      "phase_current_mean_A": [
+        14.882997054444019,
+        14.994969796672107,
+        15.053264495321573,
+        14.998003784356692
+      ],
+      "phase_current_imbalance_A": 0.17026744087755397
+    },
+    {
+      "name": "100A",
+      "start_s": 0.00145,
+      "stop_s": 0.0016,
+      "vout_mean_V": 0.984906578959786,
+      "vout_min_V": 0.98325457531206417,
+      "vout_max_V": 0.98691409690855847,
+      "vout_ripple_pp_mV": 3.6595215964942973,
+      "phase_frequency_kHz": [
+        606.47359454855211,
+        606.40089837175685,
+        606.3157894736845,
+        606.31578947373941
+      ],
+      "phase_current_mean_A": [
+        24.90758626967768,
+        24.982651780663367,
+        25.070004096468583,
+        24.956193795475681
+      ],
+      "phase_current_imbalance_A": 0.16241782679090377
+    },
+    {
+      "name": "50A",
+      "start_s": 0.00165,
+      "stop_s": 0.0018,
+      "vout_mean_V": 0.99186570229764115,
+      "vout_min_V": 0.98927142577101157,
+      "vout_max_V": 0.99333341223825766,
+      "vout_ripple_pp_mV": 4.0619864672460926,
+      "phase_frequency_kHz": [
+        537.36356003358469,
+        537.51399776030848,
+        537.51399776030917,
+        537.338812526619
+      ],
+      "phase_current_mean_A": [
+        12.526026880636707,
+        12.485972521148831,
+        12.486988185264416,
+        12.561287721648212
+      ],
+      "phase_current_imbalance_A": 0.075315200499380452
+    },
+    {
+      "name": "20A",
+      "start_s": 0.00185,
+      "stop_s": 0.00205,
+      "vout_mean_V": 0.99597152202365724,
+      "vout_min_V": 0.99519436331199573,
+      "vout_max_V": 0.99669366827302008,
+      "vout_ripple_pp_mV": 1.4993049610243503,
+      "phase_frequency_kHz": [
+        498.0088031858462,
+        497.98856658896256,
+        498.00880318591464,
+        498.00880318587986
+      ],
+      "phase_current_mean_A": [
+        5.0403636345901548,
+        4.9910456933003644,
+        4.9838042147668027,
+        4.997697045956663
+      ],
+      "phase_current_imbalance_A": 0.056559419823352108
+    }
+  ],
+  "events": [
+    {
+      "time_s": 0.0012,
+      "from_A": 10,
+      "to_A": 60,
+      "pre_vout_mean_V": 1.0147277325027271,
+      "min_V": 0.97525512457146213,
+      "max_V": 1.0146924088114433,
+      "undershoot_from_pre_mV": 39.472607931264946,
+      "overshoot_from_pre_mV": 0
+    },
+    {
+      "time_s": 0.001405,
+      "from_A": 60,
+      "to_A": 100,
+      "pre_vout_mean_V": 0.99064081578327823,
+      "min_V": 0.97075509176293873,
+      "max_V": 0.99230377252550139,
+      "undershoot_from_pre_mV": 19.885724020339502,
+      "overshoot_from_pre_mV": 1.662956742223165
+    },
+    {
+      "time_s": 0.001609,
+      "from_A": 100,
+      "to_A": 50,
+      "pre_vout_mean_V": 0.98493598326901088,
+      "min_V": 0.98299169792419583,
+      "max_V": 1.0088755540986123,
+      "undershoot_from_pre_mV": 1.9442853448150554,
+      "overshoot_from_pre_mV": 23.939570829601408
+    },
+    {
+      "time_s": 0.001814,
+      "from_A": 50,
+      "to_A": 20,
+      "pre_vout_mean_V": 0.99201399369158572,
+      "min_V": 0.99170629358216644,
+      "max_V": 1.0068885154931024,
+      "undershoot_from_pre_mV": 0.30770010941927328,
+      "overshoot_from_pre_mV": 14.874521801516716
+    }
+  ],
+  "vout_global_min_V": 0.97075509176293873,
+  "vout_global_max_V": 1.0150847274541177,
+  "vout_worst_abs_error_mV": 29.244908237061274,
+  "phase_current_min_A": [
+    -1.2048780487804878,
+    -1.2048780487804878,
+    -1.2048780487804878,
+    -1.2048780487804878
+  ],
+  "phase_current_max_A": [
+    34.697560975609754,
+    34.4,
+    34.595121951219511,
+    34.53170731707317
+  ],
+  "shootthrough_detected": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "pass_plateau_regulation": true,
+  "pass_global_regulation": true,
+  "pass_no_shootthrough": true,
+  "pass_phase_balance": true,
+  "pass_no_function_blocks": true,
+  "pass": true
+}

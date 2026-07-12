@@ -1,0 +1,28 @@
+# do sim/modelsim/compile_equivalence.do
+# C:/Users/zengruize/Documents/design
+# C:/Users/zengruize/Documents/design/sim/modelsim
+# C:/Users/zengruize/Documents/design/sim/modelsim/work_equivalence
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap -c
+# Copying D:/modelsim/win64/../modelsim.ini to modelsim.ini
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap work C:/Users/zengruize/Documents/design/sim/modelsim/work_equivalence
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+# Start time: 20:55:02 on Jul 11,2026
+# vlog -sv -work work C:/Users/zengruize/Documents/design/rtl/dcot_state_5cycle.v C:/Users/zengruize/Documents/design/rtl/dcot_average_current_4phase.v C:/Users/zengruize/Documents/design/rtl/dcot_control_4phase.v C:/Users/zengruize/Documents/design/rtl/dcot_pulse_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_ton_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_pwm_latch.v C:/Users/zengruize/Documents/design/rtl/dcot_4phase_top.v C:/Users/zengruize/Documents/design/rtl/dcot_4phase_cosim_wrapper.v C:/Users/zengruize/Documents/design/rtl/tb_dcot_equivalence.sv
+# -- Compiling module dcot_state_5cycle
+# -- Compiling module dcot_average_current_4phase
+# -- Compiling module dcot_control_4phase
+# -- Compiling module dcot_pulse_gen
+# -- Compiling module dcot_ton_gen
+# -- Compiling module dcot_pwm_latch
+# -- Compiling module dcot_4phase_top
+# -- Compiling module dcot_4phase_cosim_wrapper
+# -- Compiling module tb_dcot_equivalence
+#
+# Top level modules:
+# 	tb_dcot_equivalence
+# End time: 20:55:02 on Jul 11,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+#  quit -code 0

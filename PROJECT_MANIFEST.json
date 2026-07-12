@@ -1,0 +1,99 @@
+{
+  "schema_version": "1.0",
+  "project_name": "four-phase-digital-cot-control",
+  "project_version": "1.0.0",
+  "release_date": "2026-07-12",
+  "repository": "https://github.com/ZengRuize/digital-cot--control",
+  "status": "validated",
+  "language": "zh-CN",
+  "purpose": "四相 DCOT RTL、纯 Simulink 位真模型和 ModelSim 联合仿真的可复现科研基线",
+  "authoritative_entry_points": {
+    "readme": "README_CN.md",
+    "research_handoff": "docs/RESEARCH_HANDOFF_CN.md",
+    "verification_report": "verification/VERIFICATION_REPORT_CN.md",
+    "native_closed_loop_model": "model/four_phase_dcot_native_bittrue.slx",
+    "rtl_closed_loop_model": "model/four_phase_dcot_rtl_cosim.slx",
+    "native_logic_model": "model/four_phase_dcot_logic_native.slx",
+    "joint_logic_model": "model/four_phase_dcot_logic_equiv.slx",
+    "rtl_top": "rtl/dcot_4phase_top.v",
+    "full_regression": "verification/run_full_regression.ps1",
+    "hash_manifest": "results/equivalence/SHA256SUMS.txt"
+  },
+  "source_references": {
+    "digital_logic": "E:/Desktop/02_电源设计/8phase",
+    "power_stage": "E:/Desktop/4cot/versions/v0033_20260612_114553_trigger_synchronized_ramp",
+    "runtime_dependency_on_reference_directories": false
+  },
+  "toolchain": {
+    "matlab": "R2024b Update 1",
+    "simulink": "24.2",
+    "hdl_verifier": "24.2",
+    "modelsim": "SE-64 10.6d",
+    "operating_system": "Windows 11 Build 26200"
+  },
+  "timing": {
+    "logic_clock_hz": 240000000,
+    "logic_sample_s": 4.166666666666667e-9,
+    "adc_sample_s": 4e-8,
+    "current_adc_delay_s": 2e-7,
+    "powergui_sample_s": 2e-9,
+    "maximum_solver_step_s": 2e-9,
+    "modelsim_resolution_s": 1e-15,
+    "hdl_clock_period_fs": 4166666,
+    "hdl_timing_scale_factor": 0.99999984,
+    "startup_reset_ticks": 8
+  },
+  "controller": {
+    "phases": 4,
+    "v_ref_counts": 4081,
+    "threshold_counts": [2000000, 1500000, 1000000, 500000],
+    "pulse_ticks": 2,
+    "ton_count_max": 44,
+    "effective_q_high_ticks": 46,
+    "minimum_off_ticks_parameter": 20,
+    "effective_minimum_off_ticks": 21,
+    "phase_current_limit_A": 35,
+    "phase_current_limit_counts": 7175
+  },
+  "closed_loop_test": {
+    "duration_s": 0.00205,
+    "load_profile_A": [10, 60, 100, 50, 20],
+    "load_slew_A_per_us": 10,
+    "native_pass": true,
+    "rtl_pass": true,
+    "q_mismatch_count": 0,
+    "internal_mismatch_count": 0,
+    "vout_max_delta_mV": 0,
+    "vout_min_V": 0.9721033918617957,
+    "vout_max_V": 1.0162085752126302,
+    "maximum_ripple_mV": 4.187565950050654,
+    "maximum_phase_imbalance_A": 0.1940867801106716,
+    "maximum_adc_phase_current_A": 34.68780487804878,
+    "shootthrough_detected": false
+  },
+  "logic_equivalence": {
+    "cycles": 12000,
+    "signals": 12,
+    "seed_hex": "0x13579BDF",
+    "csv_replay_mismatches": 0,
+    "joint_cosimulation_mismatches": 0,
+    "unknown_count": 0
+  },
+  "model_constraints": {
+    "native_matlab_function_blocks": 0,
+    "native_fcn_blocks": 0,
+    "native_s_function_blocks": 0,
+    "rtl_hdl_cosimulation_bridges": 1,
+    "body_diode_model_is_idealized": true,
+    "current_peak_is_adc_chain_measurement": true,
+    "modelsim_version_is_not_currently_certified_by_mathworks": true
+  },
+  "recommended_next_research": [
+    "建立输入电压、负载和器件参数 PVT 扫描",
+    "加入非理想 MOSFET、驱动损耗和热模型并验证效率",
+    "对 ADC 量化、采样延迟、时钟抖动和噪声进行鲁棒性研究",
+    "验证 OCP 期间的模拟电流峰值和保护恢复过程",
+    "建立 FPGA 原型、HIL 或实验板波形与模型的相关性",
+    "开展控制律小信号、极限环和多相均流稳定性分析"
+  ]
+}

@@ -1,0 +1,12 @@
+**/slprj/
+*.slxc
+*.autosave
+*.asv
+work/
+transcript
+*.wlf
+modelsim.ini
+compile_project.mpf
+compile_project.cr.mti
+tp*.log
+verification/cosim_generated/
