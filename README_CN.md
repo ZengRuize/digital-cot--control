@@ -6,7 +6,7 @@
 
 完整证据见 [联合仿真验证报告](verification/VERIFICATION_REPORT_CN.md)。
 
-当前稳定版本为 `v1.0.0`。Web 端研究安排可优先读取 [机器可读项目清单](PROJECT_MANIFEST.json) 和 [科研交接文档](docs/RESEARCH_HANDOFF_CN.md)；版本变化记录见 [CHANGELOG.md](CHANGELOG.md)。
+当前稳定版本为 `v1.0.1`。Web 端研究安排可优先读取 [标准仓库首页](README.md)、[机器可读项目清单](PROJECT_MANIFEST.json) 和 [科研交接文档](docs/RESEARCH_HANDOFF_CN.md)；版本变化记录见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 最终模型入口
 
@@ -64,10 +64,9 @@
 
 环境：MATLAB/Simulink/HDL Verifier R2024b Update 1、ModelSim SE-64 10.6d。
 
-在 PowerShell 中执行：
+在仓库根目录的 PowerShell 中执行：
 
 ```powershell
-cd C:\Users\zengruize\Documents\design
 .\verification\run_full_regression.ps1
 ```
 
@@ -87,13 +86,13 @@ cd C:\Users\zengruize\Documents\design
 ```powershell
 .\sim\modelsim\run_equivalence.ps1
 
-matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); compare_native_to_rtl_trace();"
+matlab -batch "addpath(fullfile(pwd,'verification')); compare_native_to_rtl_trace();"
 
-matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); run_joint_cosim_equivalence();"
+matlab -batch "addpath(fullfile(pwd,'verification')); run_joint_cosim_equivalence();"
 
-matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); run_closed_loop_ab();"
+matlab -batch "addpath(fullfile(pwd,'verification')); run_closed_loop_ab();"
 
-matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'verification')); audit_final_models();"
+matlab -batch "addpath(fullfile(pwd,'verification')); audit_final_models();"
 ```
 
 ## 结果文件
@@ -111,4 +110,4 @@ matlab -batch "cd('C:/Users/zengruize/Documents/design'); addpath(fullfile(pwd,'
 
 ## 兼容性说明
 
-R2024b 会提示 ModelSim 10.6 为非当前认证版本，但本机实测 FLI 加载、共享内存握手、1 fs 分辨率、重新编译和完整闭环联合仿真均成功，日志为 0 error / 0 warning。迁移到其他机器时，应先执行逻辑级联仿确认许可证、FLI 和版本兼容性。
+`v1.0.1` 是 Web/GPT 入口文档补丁，模型和验证证据未变，验证基线为 `v1.0.0`。完整回归已在记录的 Windows 环境中通过；已提交的 HDL Verifier 生成文件含原工作区绝对路径，启动脚本也记录了本机 ModelSim 安装和许可证路径。克隆到其他目录或机器后，须先更新 `verification/generate_modelsim_cosim.m` 与 `verification/launch_modelsim_cosim_batch.m` 中的环境路径，重新生成 HDL Verifier 工件，再执行逻辑级联仿确认许可证、FLI 和版本兼容性。R2024b 会提示 ModelSim 10.6 为非当前认证版本，但记录环境实测 FLI 加载、共享内存握手、1 fs 分辨率、重新编译和完整闭环联合仿真均成功，日志为 0 error / 0 warning。

@@ -2,7 +2,7 @@
 
 ## 当前基线
 
-版本：`v1.0.0`
+版本：`v1.0.1`（模型与验证基线仍为 `v1.0.0`，本补丁新增 Web/GPT 仓库入口）
 
 状态：完整回归通过，可作为后续四相数字 COT 研究的可复现基线。机器可读摘要位于 [PROJECT_MANIFEST.json](../PROJECT_MANIFEST.json)，详细仿真证据位于 [联合仿真验证报告](../verification/VERIFICATION_REPORT_CN.md)。
 
@@ -21,12 +21,13 @@
 
 后续研究应优先读取以下文件，避免仅凭 `.slx` 文件名推断模型语义：
 
-1. `PROJECT_MANIFEST.json`：结构化参数、工具链、结果和研究边界。
-2. `verification/VERIFICATION_REPORT_CN.md`：完整验证方法和验收指标。
-3. `model/init_four_phase_dcot.m`：功率级与离散采样参数。
-4. `rtl/dcot_4phase_cosim_wrapper.v`：冻结的 RTL 参数和监视端口。
-5. `verification/run_full_regression.ps1`：可复现完整回归入口。
-6. `results/equivalence/SHA256SUMS.txt`：发布工件完整性清单。
+1. `README.md`：GitHub/Web/GPT 标准入口。
+2. `PROJECT_MANIFEST.json`：结构化参数、工具链、结果和研究边界。
+3. `verification/VERIFICATION_REPORT_CN.md`：完整验证方法和验收指标。
+4. `model/init_four_phase_dcot.m`：功率级与离散采样参数。
+5. `rtl/dcot_4phase_cosim_wrapper.v`：冻结的 RTL 参数和监视端口。
+6. `verification/run_full_regression.ps1`：可复现完整回归入口。
+7. `results/equivalence/SHA256SUMS.txt`：发布工件完整性清单。
 
 最终闭环模型：
 
@@ -72,6 +73,12 @@
 2. 开展综合、时序收敛和资源占用分析。
 3. 建立 FPGA-in-the-loop 或 HIL 自动回归。
 4. 将实验数据以 CSV/MAT 形式加入 `results/hardware/`，并与仿真结果统一版本管理。
+
+## 复现环境与迁移边界
+
+当前完整回归在 `PROJECT_MANIFEST.json` 记录的 Windows、MATLAB/Simulink/HDL Verifier 和 ModelSim 环境中验证。已提交的 HDL Verifier 生成文件含原工作区绝对路径，联仿脚本还记录本机 ModelSim 安装与许可证路径，因此把仓库克隆到其他目录或机器后不能直接假定完整回归可运行。
+
+迁移时先更新 `verification/generate_modelsim_cosim.m` 与 `verification/launch_modelsim_cosim_batch.m` 中的环境路径，重新生成 HDL Verifier 工件，并运行逻辑级联合仿真确认 FLI、许可证和版本兼容性；然后再执行完整回归。后续建议把仓库路径、ModelSim 路径和许可证路径参数化，作为独立补丁版本发布。
 
 ## 版本管理约定
 

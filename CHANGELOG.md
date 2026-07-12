@@ -2,6 +2,15 @@
 
 本项目采用 [语义化版本](https://semver.org/lang/zh-CN/) 管理发布版本。
 
+## [1.0.1] - 2026-07-12
+
+### 文档
+
+- 新增 GitHub 标准 `README.md`，确保仓库首页和 Web 端 GPT 可直接发现科研入口。
+- 同步机器可读项目版本、验证基线和跨机器复现约束。
+- SHA-256 清单扩展为覆盖除清单自身外的全部 70 个发布文件。
+- 模型、RTL 和验证结果未发生变化，继续沿用 `v1.0.0` 的完整回归证据。
+
 ## [1.0.0] - 2026-07-12
 
 ### 新增
@@ -29,4 +38,5 @@
 - `10→60→100→50→20 A` 闭环切载 A/B：Q、内部状态、Vout 和相电流差值均为 0。
 - 最终完整回归：`FULL_REGRESSION_PASS=1`。
 
-[1.0.0]: https://github.com/ZengRuize/digital-cot--control/releases/tag/v1.0.0
+[1.0.0]: https://github.com/ZengRuize/digital-cot--control/tree/v1.0.0
+[1.0.1]: https://github.com/ZengRuize/digital-cot--control/tree/v1.0.1

@@ -1,14 +1,17 @@
 {
   "schema_version": "1.0",
   "project_name": "four-phase-digital-cot-control",
-  "project_version": "1.0.0",
+  "project_version": "1.0.1",
+  "validation_baseline_version": "1.0.0",
+  "validation_evidence_tag": "v1.0.0",
   "release_date": "2026-07-12",
   "repository": "https://github.com/ZengRuize/digital-cot--control",
   "status": "validated",
   "language": "zh-CN",
   "purpose": "四相 DCOT RTL、纯 Simulink 位真模型和 ModelSim 联合仿真的可复现科研基线",
   "authoritative_entry_points": {
-    "readme": "README_CN.md",
+    "readme": "README.md",
+    "chinese_readme": "README_CN.md",
     "research_handoff": "docs/RESEARCH_HANDOFF_CN.md",
     "verification_report": "verification/VERIFICATION_REPORT_CN.md",
     "native_closed_loop_model": "model/four_phase_dcot_native_bittrue.slx",
@@ -30,6 +33,16 @@
     "hdl_verifier": "24.2",
     "modelsim": "SE-64 10.6d",
     "operating_system": "Windows 11 Build 26200"
+  },
+  "reproduction_constraints": {
+    "full_regression_validated_on_recorded_environment": true,
+    "generated_hdl_verifier_artifacts_contain_absolute_paths": true,
+    "modelsim_install_and_license_paths_are_environment_specific": true,
+    "migration_actions": [
+      "更新 verification/generate_modelsim_cosim.m 与 verification/launch_modelsim_cosim_batch.m 中的 ModelSim 和许可证路径",
+      "在新的仓库位置重新生成 HDL Verifier 工件",
+      "先运行逻辑级联合仿真确认 FLI、许可证和版本兼容性，再执行完整回归"
+    ]
   },
   "timing": {
     "logic_clock_hz": 240000000,

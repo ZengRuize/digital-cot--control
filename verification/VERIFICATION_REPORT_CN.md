@@ -242,10 +242,9 @@ R2024b 会提示 ModelSim 10.6 为非当前认证版本，但本机实测 FLI �
 
 ### 9.1 一键完整回归
 
-在 PowerShell 中执行：
+在仓库根目录的 PowerShell 中执行：
 
 ```powershell
-cd C:\Users\zengruize\Documents\design
 .\verification\run_full_regression.ps1
 ```
 
@@ -258,16 +257,19 @@ FULL_REGRESSION_PASS=1
 ### 9.2 单独打开模型
 
 ```matlab
-cd('C:\Users\zengruize\Documents\design\model');
+projectRoot = pwd; % 从仓库根目录启动 MATLAB
+cd(fullfile(projectRoot, 'model'));
 open_system('four_phase_dcot_native_bittrue.slx');
 % 或：open_system('four_phase_dcot_rtl_cosim.slx');
 ```
 
-RTL 联仿前须在 MATLAB 进程中具备 ModelSim 许可证；项目脚本会自动设置：
+RTL 联仿前须在 MATLAB 进程中具备 ModelSim 许可证；记录环境使用：
 
 ```matlab
 setenv('MGLS_LICENSE_FILE','D:\modelsim\LICENSE.TXT');
 ```
+
+已提交的 HDL Verifier 生成文件包含记录工作区的绝对路径，联仿启动脚本也记录本机 ModelSim 安装和许可证路径。克隆到其他目录或机器后，须先更新 `verification/generate_modelsim_cosim.m` 与 `verification/launch_modelsim_cosim_batch.m` 中的路径并重新生成 HDL Verifier 工件；随后先运行逻辑级联仿，再执行完整回归。`v1.0.1` 仅新增 Web/GPT 文档入口，本报告对应的模型与验证证据基线为 `v1.0.0`。
 
 ## 10. 建模边界
 
