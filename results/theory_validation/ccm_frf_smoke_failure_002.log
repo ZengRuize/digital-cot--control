@@ -1,0 +1,11 @@
+2026-07-12 FRF smoke attempt 2
+command: matlab -batch "... validate_ccm_frf('Smoke',true) ..."
+exit_code: 1
+failure:
+  verifyOperatingPointResume returned a SimulationOutput error for member 2;
+  downstream seriesWindow then reported fewer than 32 frf_vout samples.
+diagnosis:
+  the downstream sample-count assertion is secondary.  The original
+  SimulationOutput.ErrorMessage was not propagated, so the next run adds
+  boundary diagnostics before any signal analysis.
+control_or_model_parameter_changes: none

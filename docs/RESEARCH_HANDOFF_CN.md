@@ -6,6 +6,17 @@
 
 状态：完整回归通过，可作为后续四相数字 COT 研究的可复现基线。机器可读摘要位于 [PROJECT_MANIFEST.json](../PROJECT_MANIFEST.json)，详细仿真证据位于 [联合仿真验证报告](../verification/VERIFICATION_REPORT_CN.md)。
 
+研究分支 `research/theory-validation-i1` 在该发布基线上增加了理论验证层，
+不改变发布 RTL、最终闭环模型、控制参数或 46/21 拍语义。入口为
+[`verification/theory/README_CN.md`](../verification/theory/README_CN.md)，
+汇总报告与机器可读结果位于 `results/theory_validation/`。该分支的
+PASS/FAIL 应按理论报告逐项解释，不能替代或反向修改 `v1.0.0` 发布基线。
+当前结果为 Q 时序、事件频率、相位槽、累积面积、模式边界和 DCM 电荷
+六项 PASS；CCM FRF 完成 40/40 点后科学判据 FAIL，第一失败位于
+50 A、0.5 kHz。失败证据保留，最终发布完整回归仍为 PASS。
+FRF 每点均从 `t=0` 运行并动态记录原始 8 拍启动复位；40/40 点
+复位通过，最大释放时间误差 0 ns，释放后无 reset 再激活。
+
 ## 目录分类
 
 | 目录 | 内容 | 后续科研用途 |
@@ -15,6 +26,8 @@
 | `sim/modelsim/` | ModelSim 编译和逐拍回归入口 | 独立 RTL 回归 |
 | `verification/` | HDL Cosimulation、闭环 A/B、静态审计和完整回归 | 可复现实验与验收 |
 | `results/equivalence/` | JSON、CSV、MAT、PNG 和 SHA-256 证据 | 数据分析、论文图表、结果追溯 |
+| `verification/theory/` | 46/21 拍、事件频率、相位槽、面积、模式、电荷和 FRF 脚本 | 控制理论与模型适用范围 |
+| `results/theory_validation/` | 理论验证 CSV/JSON/MAT/PNG、报告和独立 SHA-256 | 论文分析与失败证据追溯 |
 | `docs/` | 科研交接与后续研究说明 | Web 端模型快速理解 |
 
 ## 权威入口
@@ -28,6 +41,8 @@
 5. `rtl/dcot_4phase_cosim_wrapper.v`：冻结的 RTL 参数和监视端口。
 6. `verification/run_full_regression.ps1`：可复现完整回归入口。
 7. `results/equivalence/SHA256SUMS.txt`：发布工件完整性清单。
+8. `verification/theory/run_theory_validation_all.m`：研究理论套件入口。
+9. `results/theory_validation/THEORY_VALIDATION_REPORT.md`：理论关系与适用边界。
 
 最终闭环模型：
 

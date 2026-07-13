@@ -1,0 +1,7 @@
+2026-07-13 unified runner attempt 1
+exit_status=caught
+failure=要串联的数组的维度不一致 (array dimensions are inconsistent)
+elapsed_s=0.669
+root_cause=writeReport vertically concatenated unequal-length string row vectors
+fix=reshape both report fragments to column vectors before concatenation
+simulation_stages_started=0

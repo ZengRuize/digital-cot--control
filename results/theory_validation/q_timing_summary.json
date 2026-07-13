@@ -1,0 +1,356 @@
+{
+  "test": "Q timing semantics",
+  "repository_version": "1.0.1",
+  "parameters": {
+    "PULSE_TICKS": 2,
+    "TON_COUNT_MAX": 44,
+    "MIN_OFF_TICKS": 20,
+    "expected_normal_q_high_ticks": 46,
+    "expected_minimum_q_low_ticks": 21
+  },
+  "alignment": {
+    "registered_outputs": "native sample k+1 equals RTL cycle k",
+    "resampling_used": false,
+    "interpolation_used": false,
+    "native_sample_time_s": 4.1666666666666668E-9,
+    "native_time_axis_exact": true,
+    "native_time_axis_max_error_s": 0
+  },
+  "directed": {
+    "cycle_count": 140,
+    "normal_q_high_ticks_rtl": 46,
+    "normal_q_high_ticks_native": 46,
+    "minimum_q_low_ticks_rtl": 21,
+    "minimum_q_low_ticks_native": 21,
+    "set_width_ticks": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "dense_set_start_cycles": [
+      57,
+      61,
+      65,
+      69,
+      75
+    ],
+    "final_dense_set_cycles": [
+      75,
+      76
+    ],
+    "q_restart_cycle": 76,
+    "ocp_truncated_q_high_ticks": 10,
+    "reset_truncated_q_high_ticks": 17,
+    "active_reset_hold_ticks": 8,
+    "mismatch_count": 0,
+    "unknown_count": 0,
+    "forbidden_function_block_count": 0,
+    "copied_source_subsystems": [
+      "DCOT_Logic_Native/Pulse_Gen_Phase1",
+      "DCOT_Logic_Native/TON_Gen_Phase1",
+      "DCOT_Logic_Native/PWM_Latch_Phase1"
+    ]
+  },
+  "full_core_joint_cosim": {
+    "channel_count": 12,
+    "sample_count": 12001,
+    "total_mismatches": 0,
+    "unknown_count": 0,
+    "sample_axis_exact": true,
+    "signals": [
+      {
+        "name": "Q1",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "Q2",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "Q3",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "Q4",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "iave_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "state_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "accumulator_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "vtr_bus_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "set_bus_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "ton_reset_bus_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "ocp_bus_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      },
+      {
+        "name": "pwm_reset_bus_mon",
+        "domain": "full_core_joint_cosim",
+        "mismatch_count": 0,
+        "unknown_count": 0,
+        "first_mismatch_sample": -1,
+        "first_actual_value": null,
+        "first_expected_value": null
+      }
+    ]
+  },
+  "baseline_rtl_trace": {
+    "cycle_count": 12000,
+    "pure_ton_fall_count": 32,
+    "pure_ton_fall_count_by_phase": [
+      5,
+      9,
+      6,
+      12
+    ],
+    "pure_ton_widths_observed": 46,
+    "invalid_pure_ton_width_count": 0,
+    "all_pure_ton_falls_have_prev_ton_reset": true
+  },
+  "classification": {
+    "normal_fall": "TON only, ton_reset[fall-1]=1",
+    "ocp_fall": "OCP only at Q-rise+10",
+    "reset_fall": "active global reset only at Q-rise+17"
+  },
+  "checks": [
+    {
+      "name": "rtl_status_pass",
+      "pass": true,
+      "actual": "PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8",
+      "expected": "PASS ..."
+    },
+    {
+      "name": "directed_waveforms_exact",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "native_rtl_cycle_exact",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "native_or_connected_exactly",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "no_directed_unknowns",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "normal_q_high_is_46",
+      "pass": true,
+      "actual": "46",
+      "expected": "46"
+    },
+    {
+      "name": "minimum_q_low_is_21",
+      "pass": true,
+      "actual": "21",
+      "expected": "21"
+    },
+    {
+      "name": "all_legal_set_pulses_are_2",
+      "pass": true,
+      "actual": "[2 2 2 2 2 2 2]",
+      "expected": "[2 2 2 2 2 2 2]"
+    },
+    {
+      "name": "dense_set_covers_fall_plus_20_21",
+      "pass": true,
+      "actual": "[1 1 0 1]",
+      "expected": "[1 1 0 1]"
+    },
+    {
+      "name": "normal_fall_is_ton_only",
+      "pass": true,
+      "actual": "ton_reset[fall-1]=1, ocp=0, rst=0",
+      "expected": "ton_reset[fall-1]=1, ocp=0, rst=0"
+    },
+    {
+      "name": "ocp_truncation_at_rise_plus_10",
+      "pass": true,
+      "actual": "10",
+      "expected": "10"
+    },
+    {
+      "name": "reset_truncation_at_rise_plus_17",
+      "pass": true,
+      "actual": "17",
+      "expected": "17"
+    },
+    {
+      "name": "active_reset_held_8_ticks",
+      "pass": true,
+      "actual": "8",
+      "expected": "8"
+    },
+    {
+      "name": "native_time_axis_integer_clock_exact",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "native_harness_unsaved",
+      "pass": true,
+      "actual": "false",
+      "expected": "false"
+    },
+    {
+      "name": "native_no_function_blocks",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "joint_cosim_has_12_channels",
+      "pass": true,
+      "actual": "12",
+      "expected": "12"
+    },
+    {
+      "name": "joint_cosim_zero_mismatch",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "joint_cosim_zero_unknown",
+      "pass": true,
+      "actual": "0",
+      "expected": "0"
+    },
+    {
+      "name": "joint_cosim_sample_axis_exact",
+      "pass": true,
+      "actual": "true",
+      "expected": "true"
+    },
+    {
+      "name": "baseline_has_pure_ton_falls_each_phase",
+      "pass": true,
+      "actual": "[5 9 6 12]",
+      "expected": ">0 each phase"
+    },
+    {
+      "name": "baseline_all_pure_ton_widths_are_46",
+      "pass": true,
+      "actual": "46",
+      "expected": "46"
+    },
+    {
+      "name": "baseline_ton_reset_is_at_fall_minus_1",
+      "pass": true,
+      "actual": "true",
+      "expected": "true"
+    },
+    {
+      "name": "rtl_pwm_reset_is_ton_or_ocp",
+      "pass": true,
+      "actual": "sampled vector",
+      "expected": "ton_reset | ocp"
+    },
+    {
+      "name": "theory_vector_internal_consistency",
+      "pass": true,
+      "actual": "expected PWM reset",
+      "expected": "expected TON reset | replayed OCP"
+    }
+  ],
+  "first_difference": {
+    "sample": -1,
+    "domain": "",
+    "signal": "",
+    "actual_value": null,
+    "expected_value": null
+  },
+  "first_difference_cycle": -1,
+  "first_difference_signal": "",
+  "pass": true,
+  "status": "PASS"
+}

@@ -1,0 +1,89 @@
+{
+  "test": "constant-u event frequency",
+  "repository_version": "1.0.1",
+  "git_head": "f6d703d342f0749e9976326a6414f1500d83e27d",
+  "constants": {
+    "Ts_logic_s": 4.1666666666666668E-9,
+    "Tu_s": 2.0833333333333335E-8,
+    "AT": 2.0E+6,
+    "reset_ticks_per_case": 8,
+    "tail_ticks_per_case": 25,
+    "M_min": 70,
+    "M_max": 220
+  },
+  "sweep": {
+    "M_values": [
+      70,
+      220
+    ],
+    "case_count": 151,
+    "u_min": 9091,
+    "u_max": 28572,
+    "set_rises_per_phase_min": 4,
+    "adjacent_period_count_total": 1812
+  },
+  "exact_errors": {
+    "max_abs_update_spacing_error_ticks": 0,
+    "max_abs_update_count_error": 0,
+    "max_abs_period_tick_error": 0,
+    "max_abs_adjacent_period_error_ticks": 0,
+    "max_abs_frequency_error_hz": 1.1641532182693481E-10
+  },
+  "native_live_rtl": {
+    "channel_count": 12,
+    "sample_count": 442884,
+    "total_mismatches": 0,
+    "unknown_count": 0,
+    "interpolation_used": false,
+    "resampling_used": false
+  },
+  "checks": [
+    {
+      "name": "all_151_M_values_present",
+      "pass": true
+    },
+    {
+      "name": "M_equals_ceil_AT_over_u",
+      "pass": true
+    },
+    {
+      "name": "four_set_rises_per_phase",
+      "pass": true
+    },
+    {
+      "name": "three_adjacent_periods_per_phase",
+      "pass": true
+    },
+    {
+      "name": "S4_update_spacing_exactly_5_clocks",
+      "pass": true
+    },
+    {
+      "name": "event_update_count_zero_error",
+      "pass": true
+    },
+    {
+      "name": "event_period_tick_zero_error",
+      "pass": true
+    },
+    {
+      "name": "frequency_relation_numeric_exactness",
+      "pass": true
+    },
+    {
+      "name": "native_live_RTL_all_channels_equal",
+      "pass": true
+    }
+  ],
+  "first_difference": {
+    "M_target": -1,
+    "sample": -1,
+    "signal": "",
+    "actual_value": null,
+    "expected_value": null
+  },
+  "first_difference_sample": -1,
+  "first_difference_M": -1,
+  "pass": true,
+  "status": "PASS"
+}

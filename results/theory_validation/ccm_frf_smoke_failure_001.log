@@ -1,0 +1,11 @@
+2026-07-12 FRF smoke attempt 1
+command: matlab -batch "... validate_ccm_frf('Smoke',true) ..."
+exit_code: 1
+failure:
+  theory_frf_prepare_model line 103
+  assert condition must be convertible to a scalar logical.
+root_cause:
+  get_param(resetSourcePort,'Parent') returned a block path while the code
+  compared it with the reset block numeric Handle using ==, producing a
+  nonscalar logical vector.
+control_or_model_parameter_changes: none

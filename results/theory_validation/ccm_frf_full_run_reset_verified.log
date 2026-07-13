@@ -1,0 +1,89 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31521)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_COUNT=40
+CCM_FRF_EXCITATION=single_tone_1A_peak
+CCM_FRF_Q_HIGH_TICKS=46
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=1/40 load_A=50 f_kHz=0.5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.0933433565 phase_deg=2.59713479 coherence=0.988351 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=2/40 load_A=60 f_kHz=0.5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.207290015 phase_deg=1.00016591 coherence=0.968752 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=3/40 load_A=80 f_kHz=0.5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.248697158 phase_deg=-0.470074706 coherence=0.993723 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=4/40 load_A=100 f_kHz=0.5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.300945909 phase_deg=2.83129956 coherence=0.937414 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=5/40 load_A=50 f_kHz=1 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.0930503216 phase_deg=5.44730935 coherence=0.948319 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=6/40 load_A=60 f_kHz=1 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.185775169 phase_deg=4.82276824 coherence=0.972750 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=7/40 load_A=80 f_kHz=1 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.23794318 phase_deg=2.03451881 coherence=0.991321 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=8/40 load_A=100 f_kHz=1 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.303182876 phase_deg=2.76122229 coherence=0.955392 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=9/40 load_A=50 f_kHz=2 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.0981413966 phase_deg=13.060836 coherence=0.970609 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=10/40 load_A=60 f_kHz=2 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.186233049 phase_deg=3.37604017 coherence=0.847930 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=11/40 load_A=80 f_kHz=2 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.240466502 phase_deg=10.6554947 coherence=0.974991 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=12/40 load_A=100 f_kHz=2 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.288935263 phase_deg=6.55420206 coherence=0.989168 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=13/40 load_A=50 f_kHz=5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.117093024 phase_deg=16.4586478 coherence=0.875619 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=14/40 load_A=60 f_kHz=5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.190297178 phase_deg=22.7063353 coherence=0.873174 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=15/40 load_A=80 f_kHz=5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.246884923 phase_deg=2.75527838 coherence=0.921969 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=16/40 load_A=100 f_kHz=5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.308123791 phase_deg=17.2125168 coherence=0.945654 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=17/40 load_A=50 f_kHz=10 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.161037331 phase_deg=32.9007783 coherence=0.980718 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=18/40 load_A=60 f_kHz=10 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.248528531 phase_deg=30.9891767 coherence=0.937802 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=19/40 load_A=80 f_kHz=10 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.269126195 phase_deg=32.4920595 coherence=0.822127 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=20/40 load_A=100 f_kHz=10 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.328337412 phase_deg=35.3358148 coherence=0.959918 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=21/40 load_A=50 f_kHz=20 discard_cycles=2 measure_cycles=5 extensions=0 Z_mOhm=0.402022958 phase_deg=52.7935304 coherence=0.943825 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=22/40 load_A=60 f_kHz=20 discard_cycles=2 measure_cycles=5 extensions=0 Z_mOhm=0.43586685 phase_deg=37.5101625 coherence=0.975759 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=23/40 load_A=80 f_kHz=20 discard_cycles=2 measure_cycles=5 extensions=0 Z_mOhm=0.338778635 phase_deg=38.661696 coherence=0.972934 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=24/40 load_A=100 f_kHz=20 discard_cycles=2 measure_cycles=5 extensions=0 Z_mOhm=0.3769567 phase_deg=35.7271386 coherence=0.977829 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=25/40 load_A=50 f_kHz=30 discard_cycles=3 measure_cycles=8 extensions=0 Z_mOhm=0.608907057 phase_deg=42.5109931 coherence=0.976891 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=26/40 load_A=60 f_kHz=30 discard_cycles=3 measure_cycles=8 extensions=0 Z_mOhm=0.623711893 phase_deg=41.919256 coherence=0.954901 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=27/40 load_A=80 f_kHz=30 discard_cycles=3 measure_cycles=8 extensions=0 Z_mOhm=0.651717844 phase_deg=43.2938052 coherence=0.928924 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=28/40 load_A=100 f_kHz=30 discard_cycles=3 measure_cycles=8 extensions=0 Z_mOhm=0.61305872 phase_deg=34.1901352 coherence=0.895085 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=29/40 load_A=50 f_kHz=40 discard_cycles=4 measure_cycles=10 extensions=0 Z_mOhm=1.21134853 phase_deg=13.1497057 coherence=0.982372 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=30/40 load_A=60 f_kHz=40 discard_cycles=4 measure_cycles=10 extensions=0 Z_mOhm=1.1838646 phase_deg=11.4167724 coherence=0.990065 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=31/40 load_A=80 f_kHz=40 discard_cycles=4 measure_cycles=10 extensions=0 Z_mOhm=1.0878663 phase_deg=15.8193311 coherence=0.986532 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=32/40 load_A=100 f_kHz=40 discard_cycles=4 measure_cycles=10 extensions=0 Z_mOhm=1.22519996 phase_deg=13.2987169 coherence=0.970834 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=33/40 load_A=50 f_kHz=60 discard_cycles=6 measure_cycles=15 extensions=0 Z_mOhm=0.714199273 phase_deg=-52.7465911 coherence=0.986832 CCM=1 OCP=0 reset=1 quality=1 model_point=0
+CCM_FRF_POINT_RESULT point=34/40 load_A=60 f_kHz=60 discard_cycles=6 measure_cycles=15 extensions=0 Z_mOhm=0.652935932 phase_deg=-53.0125747 coherence=0.984665 CCM=1 OCP=0 reset=1 quality=1 model_point=0
+CCM_FRF_POINT_RESULT point=35/40 load_A=80 f_kHz=60 discard_cycles=6 measure_cycles=15 extensions=0 Z_mOhm=0.655729872 phase_deg=-52.9656661 coherence=0.978125 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=36/40 load_A=100 f_kHz=60 discard_cycles=6 measure_cycles=15 extensions=0 Z_mOhm=0.654829265 phase_deg=-55.288663 coherence=0.974385 CCM=1 OCP=0 reset=1 quality=1 model_point=0
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=37/40 load_A=50 f_kHz=80 discard_cycles=8 measure_cycles=20 extensions=0 Z_mOhm=0.38226019 phase_deg=-65.2173522 coherence=0.973245 CCM=1 OCP=0 reset=1 quality=1 model_point=0
+CCM_FRF_POINT_RESULT point=38/40 load_A=60 f_kHz=80 discard_cycles=8 measure_cycles=20 extensions=0 Z_mOhm=0.386431896 phase_deg=-63.0981542 coherence=0.959826 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=39/40 load_A=80 f_kHz=80 discard_cycles=8 measure_cycles=20 extensions=0 Z_mOhm=0.409151429 phase_deg=-61.3170712 coherence=0.973581 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_POINT_RESULT point=40/40 load_A=100 f_kHz=80 discard_cycles=8 measure_cycles=20 extensions=0 Z_mOhm=0.377578668 phase_deg=-61.3820442 coherence=0.962695 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_EFFECTIVE_LIMIT_KHZ=0
+CCM_FRF_FIRST_MODEL_FAILURE=load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude
+CCM_FRF_PASS=0
+CCM_FRF_CSV=C:\Users\zengruize\Documents\design\results\theory_validation\ccm_frf.csv
+{����ʹ�� assert
+CCM FRF validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude
+
+���� validate_ccm_frf (�� 190 ��)
+assert(summary.pass, 'CCM FRF validation failed: %s', ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+}
+ERROR: MATLAB error Exit Status: 0x00000001

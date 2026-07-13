@@ -20,7 +20,12 @@
     "joint_logic_model": "model/four_phase_dcot_logic_equiv.slx",
     "rtl_top": "rtl/dcot_4phase_top.v",
     "full_regression": "verification/run_full_regression.ps1",
-    "hash_manifest": "results/equivalence/SHA256SUMS.txt"
+    "hash_manifest": "results/equivalence/SHA256SUMS.txt",
+    "theory_validation_readme": "verification/theory/README_CN.md",
+    "theory_validation_runner": "verification/theory/run_theory_validation_all.m",
+    "theory_validation_report": "results/theory_validation/THEORY_VALIDATION_REPORT.md",
+    "theory_validation_summary": "results/theory_validation/theory_validation_summary.json",
+    "theory_validation_hash_manifest": "results/theory_validation/SHA256SUMS.txt"
   },
   "source_references": {
     "digital_logic": "E:/Desktop/02_电源设计/8phase",
@@ -91,6 +96,68 @@
     "csv_replay_mismatches": 0,
     "joint_cosimulation_mismatches": 0,
     "unknown_count": 0
+  },
+  "theory_validation": {
+    "branch": "research/theory-validation-i1",
+    "repository_version": "1.0.1",
+    "model_evidence_baseline": "v1.0.0",
+    "suite_status": "FAIL",
+    "suite_pass": false,
+    "frozen_semantics": {
+      "ton_count_max": 44,
+      "effective_q_high_ticks": 46,
+      "minimum_off_ticks_parameter": 20,
+      "effective_minimum_q_low_ticks": 21
+    },
+    "tests": {
+      "q_timing": "PASS",
+      "event_frequency": "PASS",
+      "phase_slots": "PASS",
+      "accumulated_area": "PASS",
+      "mode_boundary": "PASS",
+      "dcm_charge": "PASS",
+      "ccm_frf": "FAIL"
+    },
+    "runner": {
+      "status": "FAIL",
+      "pass": false,
+      "first_failure": "load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude"
+    },
+    "ccm_frf": {
+      "execution_complete": true,
+      "executed_points": 40,
+      "expected_points": 40,
+      "scientific_pass": false,
+      "continuous_model_effective_frequency_limit_kHz": 0,
+      "startup_reset_dynamic_check_per_point": true,
+      "startup_reset_passed_points": 40,
+      "startup_reset_expected_ticks": 8,
+      "startup_reset_maximum_release_error_ns": 0,
+      "startup_reset_maximum_post_release_active_samples": 0,
+      "first_failure": "load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude"
+    },
+    "final_full_regression": {
+      "status": "PASS",
+      "pass": true,
+      "native_rtl_total_mismatch": 0,
+      "native_rtl_unknown_count": 0,
+      "joint_cosim_total_mismatch": 0,
+      "joint_cosim_unknown_count": 0,
+      "closed_loop_q_mismatch": 0,
+      "closed_loop_internal_mismatch": 0,
+      "closed_loop_vout_max_delta_mV": 0,
+      "closed_loop_phase_current_max_delta_A": 0,
+      "final_model_audit_pass": true
+    },
+    "protected_tree_audit": {
+      "pass": true,
+      "changed_files": []
+    },
+    "artifacts": {
+      "report": "results/theory_validation/THEORY_VALIDATION_REPORT.md",
+      "summary": "results/theory_validation/theory_validation_summary.json",
+      "sha256_manifest": "results/theory_validation/SHA256SUMS.txt"
+    }
   },
   "model_constraints": {
     "native_matlab_function_blocks": 0,

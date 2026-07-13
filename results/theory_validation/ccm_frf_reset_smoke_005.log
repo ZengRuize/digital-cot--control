@@ -1,0 +1,41 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31521)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_COUNT=1
+CCM_FRF_EXCITATION=single_tone_1A_peak
+CCM_FRF_Q_HIGH_TICKS=46
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_POINT_RESULT point=1/1 load_A=50 f_kHz=5 discard_cycles=1 measure_cycles=3 extensions=0 Z_mOhm=0.117093024 phase_deg=16.4586478 coherence=0.875619 CCM=1 OCP=0 reset=1 quality=0 model_point=0
+CCM_FRF_EFFECTIVE_LIMIT_KHZ=0
+CCM_FRF_FIRST_MODEL_FAILURE=load=50_A,f=5000_Hz,reasons=data_quality+ci_not_converged+magnitude+phase
+CCM_FRF_PASS=0
+CCM_FRF_CSV=C:\Users\zengruize\Documents\design\results\theory_validation\ccm_frf_smoke.csv
+{����ʹ�� assert
+CCM FRF validation failed: load=50_A,f=5000_Hz,reasons=data_quality+ci_not_converged+magnitude+phase
+
+���� validate_ccm_frf (�� 190 ��)
+assert(summary.pass, 'CCM FRF validation failed: %s', ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+}
+ERROR: MATLAB error Exit Status: 0x00000001

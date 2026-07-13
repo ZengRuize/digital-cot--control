@@ -4,6 +4,12 @@ Validated four-phase digital constant-on-time (DCOT) research baseline containin
 
 当前版本：`v1.0.1`。中文完整说明见 [README_CN.md](README_CN.md)。
 
+The `research/theory-validation-i1` branch adds a non-invasive theory
+validation layer while keeping the released RTL/models and the actual
+46-clock-high / 21-clock-low Q semantics unchanged.
+Six theory checks pass; the completed 40-point CCM FRF check reports a
+scientific FAIL from 0.5 kHz, while the final release regression remains PASS.
+
 ## Web / GPT research entry points
 
 1. [PROJECT_MANIFEST.json](PROJECT_MANIFEST.json) — machine-readable parameters, artifacts, results, constraints, and next research topics.
@@ -11,6 +17,7 @@ Validated four-phase digital constant-on-time (DCOT) research baseline containin
 3. [Verification report (Chinese)](verification/VERIFICATION_REPORT_CN.md) — test methodology and acceptance evidence.
 4. [CHANGELOG.md](CHANGELOG.md) — semantic version history.
 5. [SHA256SUMS.txt](results/equivalence/SHA256SUMS.txt) — release artifact integrity.
+6. [Theory validation index (Chinese)](verification/theory/README_CN.md) — Q timing, event/slot/area proofs, mode boundary, DCM charge, and CCM FRF; aggregate evidence is under `results/theory_validation/`.
 
 ## Primary models
 

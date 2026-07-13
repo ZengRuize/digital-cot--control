@@ -1,0 +1,250 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31519)
+
+===============================================
+Result: PASS
+
+Reading D:/modelsim/tcl/vsim/pref.tcl
+
+# 10.6d
+
+# do {C:/Users/zengruize/Documents/design/verification/theory/run_q_timing.do}
+# C:/Users/zengruize/Documents/design
+# C:/Users/zengruize/Documents/design/verification/theory
+# C:/Users/zengruize/Documents/design/sim/modelsim
+# C:/Users/zengruize/Documents/design/results/theory_validation
+# C:/Users/zengruize/AppData/Local/Temp/dcot_q_timing_modelsim_work
+# C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl.csv
+# C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl_status.txt
+# C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl.csv
+# C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl_status.txt
+# reading modelsim.ini
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap qtiming C:/Users/zengruize/AppData/Local/Temp/dcot_q_timing_modelsim_work
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+# Start time: 07:24:54 on Jul 13,2026
+# vlog -sv -work qtiming C:/Users/zengruize/Documents/design/rtl/dcot_pulse_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_ton_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_pwm_latch.v C:/Users/zengruize/Documents/design/verification/theory/tb_q_timing.sv
+# -- Compiling module dcot_pulse_gen
+# -- Compiling module dcot_ton_gen
+# -- Compiling module dcot_pwm_latch
+# -- Compiling module tb_q_timing
+#
+# Top level modules:
+# 	tb_q_timing
+# End time: 07:24:54 on Jul 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -quiet qtiming.tb_q_timing "+CSV=C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl.csv" "+STATUS=C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl_status.txt"
+# Start time: 07:24:54 on Jul 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  ModelSim SE-64 10.6d Feb 24 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Q_TIMING_RTL_PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8
+# Break at C:/Users/zengruize/Documents/design/verification/theory/tb_q_timing.sv line 269
+# Stopped at C:/Users/zengruize/Documents/design/verification/theory/tb_q_timing.sv line 269
+# file6b42530
+# PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8
+# file6c76580
+# 0
+Q_TIMING_MODELSIM_PASS PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8 csv=C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl.csv lines=141
+# End time: 07:24:56 on Jul 13,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+Q_TIMING_RTL_PASS=1
+PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8
+CSV=C:\Users\zengruize\Documents\design\results\theory_validation\q_timing_rtl.csv
+LOG=C:\Users\zengruize\Documents\design\results\theory_validation\q_timing_modelsim.log
+
+THEORY_STAGE_START=Q_TIMING
+Q_TIMING_NORMAL_HIGH_TICKS=46
+Q_TIMING_MIN_LOW_TICKS=21
+Q_TIMING_NATIVE_RTL_MISMATCH=0
+Q_TIMING_FULL_CORE_12CH_MISMATCH=0
+Q_TIMING_FIRST_DIFFERENCE=-1
+Q_TIMING_PASS=1
+THEORY_STAGE_Q_TIMING_PASS=1
+THEORY_STAGE_Q_TIMING_DURATION_S=22.471
+
+THEORY_STAGE_START=EVENT_FREQUENCY
+CONSTANT_U_CACHE_REUSED=1
+CONSTANT_U_TOTAL_MISMATCH=0
+CONSTANT_U_PASS=1
+EVENT_FREQUENCY_CASES=151
+EVENT_FREQUENCY_MIN_SET_RISES_PER_PHASE=4
+EVENT_FREQUENCY_MAX_UPDATE_ERROR=0
+EVENT_FREQUENCY_MAX_PERIOD_TICK_ERROR=0
+EVENT_FREQUENCY_FIRST_DIFFERENCE=-1
+EVENT_FREQUENCY_PASS=1
+THEORY_STAGE_EVENT_FREQUENCY_PASS=1
+THEORY_STAGE_EVENT_FREQUENCY_DURATION_S=4.236
+
+THEORY_STAGE_START=PHASE_SLOTS
+CONSTANT_U_CACHE_REUSED=1
+CONSTANT_U_TOTAL_MISMATCH=0
+CONSTANT_U_PASS=1
+PHASE_SLOTS_ROWS=604
+PHASE_SLOTS_ORDER=4,3,2,1
+PHASE_SLOTS_MAX_MP_ERROR=0
+PHASE_SLOTS_MAX_SPREAD=1
+PHASE_SLOTS_FIRST_DIFFERENCE=-1
+PHASE_SLOTS_PASS=1
+THEORY_STAGE_PHASE_SLOTS_PASS=1
+THEORY_STAGE_PHASE_SLOTS_DURATION_S=3.601
+
+THEORY_STAGE_START=ACCUMULATED_AREA
+CONSTANT_U_CACHE_REUSED=1
+CONSTANT_U_TOTAL_MISMATCH=0
+CONSTANT_U_PASS=1
+ACCUMULATED_AREA_S4_ROWS=21895
+ACCUMULATED_AREA_MAX_ERROR=0
+ACCUMULATED_AREA_THRESHOLD_ROWS=604
+ACCUMULATED_AREA_MAX_THRESHOLD_ORDINAL_ERROR=0
+ACCUMULATED_AREA_CLEAR_DELAY_TICKS=2
+ACCUMULATED_AREA_FIRST_DIFFERENCE=-1
+ACCUMULATED_AREA_PASS=1
+THEORY_STAGE_ACCUMULATED_AREA_PASS=1
+THEORY_STAGE_ACCUMULATED_AREA_DURATION_S=4.018
+
+THEORY_STAGE_START=MODE_BOUNDARY
+MODE_BOUNDARY_LOGICAL_46_TICK_A=21.083333333
+MODE_BOUNDARY_DEADTIME_AWARE_A=19.983333333
+MODE_BOUNDARY_HIGHEST_DCM_A=17.5
+MODE_BOUNDARY_LOWEST_CCM_A=20
+MODE_BOUNDARY_FIRST_DIFFERENCE_LOAD_A=-1
+MODE_BOUNDARY_PASS=1
+THEORY_STAGE_MODE_BOUNDARY_PASS=1
+THEORY_STAGE_MODE_BOUNDARY_DURATION_S=2.121
+
+THEORY_STAGE_START=DCM_CHARGE
+DCM_CHARGE_CASE_COUNT=6
+DCM_CHARGE_PULSE_COUNT=2108
+DCM_CHARGE_MAX_IOUT_NFQP_ERROR_A=0.00429048513
+DCM_CHARGE_FIRST_DIFFERENCE_LOAD_A=-1
+DCM_CHARGE_PASS=1
+THEORY_STAGE_DCM_CHARGE_PASS=1
+THEORY_STAGE_DCM_CHARGE_DURATION_S=1.373
+
+THEORY_STAGE_START=CCM_FRF
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CCM_FRF_CACHE_REUSED=1
+CCM_FRF_POINT_COUNT=40
+CCM_FRF_PASS=0
+THEORY_STAGE_CCM_FRF_PASS=0
+THEORY_STAGE_CCM_FRF_DURATION_S=0.234
+Reading D:/modelsim/tcl/vsim/pref.tcl
+
+# 10.6d
+
+# do sim/modelsim/run_equivalence.do
+# C:/Users/zengruize/Documents/design
+# C:/Users/zengruize/Documents/design/sim/modelsim
+# 12000
+# 324508639
+# 12000
+# 324508639
+# C:/Users/zengruize/Documents/design/results
+# C:/Users/zengruize/Documents/design/results/rtl_equivalence_trace.csv
+# C:/Users/zengruize/Documents/design/results/rtl_equivalence_status.txt
+# C:/Users/zengruize/Documents/design
+# C:/Users/zengruize/Documents/design/sim/modelsim
+# C:/Users/zengruize/Documents/design/sim/modelsim/work_equivalence
+# reading modelsim.ini
+# 0
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap work C:/Users/zengruize/Documents/design/sim/modelsim/work_equivalence
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+# Start time: 07:25:38 on Jul 13,2026
+# vlog -sv -work work C:/Users/zengruize/Documents/design/rtl/dcot_state_5cycle.v C:/Users/zengruize/Documents/design/rtl/dcot_average_current_4phase.v C:/Users/zengruize/Documents/design/rtl/dcot_control_4phase.v C:/Users/zengruize/Documents/design/rtl/dcot_pulse_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_ton_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_pwm_latch.v C:/Users/zengruize/Documents/design/rtl/dcot_4phase_top.v C:/Users/zengruize/Documents/design/rtl/dcot_4phase_cosim_wrapper.v C:/Users/zengruize/Documents/design/rtl/tb_dcot_equivalence.sv
+# -- Compiling module dcot_state_5cycle
+# -- Compiling module dcot_average_current_4phase
+# -- Compiling module dcot_control_4phase
+# -- Compiling module dcot_pulse_gen
+# -- Compiling module dcot_ton_gen
+# -- Compiling module dcot_pwm_latch
+# -- Compiling module dcot_4phase_top
+# -- Compiling module dcot_4phase_cosim_wrapper
+# -- Compiling module tb_dcot_equivalence
+#
+# Top level modules:
+# 	tb_dcot_equivalence
+# End time: 07:25:38 on Jul 13,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+COMPILE_PASS library=C:/Users/zengruize/Documents/design/sim/modelsim/work_equivalence
+# vsim -quiet work.tb_dcot_equivalence "+CYCLES=12000" "+SEED=324508639" "+CSV=C:/Users/zengruize/Documents/design/results/rtl_equivalence_trace.csv" "+STATUS=C:/Users/zengruize/Documents/design/results/rtl_equivalence_status.txt"
+# Start time: 07:25:38 on Jul 13,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  ModelSim SE-64 10.6d Feb 24 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# PASS tb_dcot_equivalence cycles=12000 random=11488 negative=10783 q_edges=29,29,30,30
+# Break at C:/Users/zengruize/Documents/design/rtl/tb_dcot_equivalence.sv line 325
+# Stopped at C:/Users/zengruize/Documents/design/rtl/tb_dcot_equivalence.sv line 325
+# file6b09090
+# PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30
+# file6c2b190
+# 0
+# 12001
+RUN_PASS PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30 csv=C:/Users/zengruize/Documents/design/results/rtl_equivalence_trace.csv lines=12001
+# End time: 07:25:40 on Jul 13,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30
+CSV=C:\Users\zengruize\Documents\design\results\rtl_equivalence_trace.csv
+SHA256_MANIFEST=C:\Users\zengruize\Documents\design\results\equivalence\SHA256SUMS.txt
+SHA256_FILE_COUNT=70
+FULL_REGRESSION_PASS=1
+[31;1mGet-FileHash: [0mC:\Users\zengruize\Documents\design\verification\theory\generate_theory_sha256_manifest.ps1:32[0m
+[31;1m[0m[36;1mLine |[0m
+[31;1m[0m[36;1m[36;1m  32 | [0m     $Hash = ([36;1mGet-FileHash -LiteralPath $File.FullName `[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m     | [31;1m              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m     | [31;1mThe process cannot access the file[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m     | [31;1m'C:\Users\zengruize\Documents\design\results\theory_validation\run_theory_validation_all_20260713.log' because[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m[31;1m[36;1m[31;1m[36;1m     | [31;1mit is being used by another process.[0m
+
+THEORY_VALIDATION_FIRST_FAILURE=CCM FRF cached validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude
+THEORY_VALIDATION_FINAL_REGRESSION_PASS=0
+THEORY_VALIDATION_PASS=0
+{����ʹ�� assert
+Theory validation suite failed; first failure: CCM FRF cached validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude
+
+���� run_theory_validation_all (�� 165 ��)
+assert(summary.pass, 'TheoryValidation:SuiteFailed', ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+}
+ERROR: MATLAB error Exit Status: 0x00000001

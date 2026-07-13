@@ -1,0 +1,17 @@
+CCM FRF full single-tone sweep
+loads_A=50,60,80,100
+frequencies_kHz=0.5,1,2,5,10,20,30,40,60,80
+injection_peak_A=1
+point_count=40
+warmup_method=fresh 0.8 ms zero-injection warm-up per point
+maximum_measurement_extensions=0
+wall_time_s=4414.424
+ccm_fail_count=0
+ocp_detected_count=0
+reset_active_measurement_count=0
+data_quality_pass_count=4
+continuous_point_pass_count=0
+effective_frequency_limit_kHz=0
+first_failure=load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude
+CCM_FRF_EXECUTION_COMPLETE=1
+CCM_FRF_PASS=0

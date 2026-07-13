@@ -2,6 +2,22 @@
 
 本项目采用 [语义化版本](https://semver.org/lang/zh-CN/) 管理发布版本。
 
+## [未发布] - research/theory-validation-i1
+
+### 研究验证
+
+- 在 `v1.0.1` 代码与 `v1.0.0` 模型证据基线上增加八项理论验证套件。
+- 冻结 `TON_COUNT_MAX=44→实际 Q 高 46 拍` 与
+  `MIN_OFF_TICKS=20→实际最短 Q 低 21 拍`，不改变发布控制语义。
+- 增加常值 `u`、事件频率、四相槽位、累积面积、模式边界、DCM 电荷
+  与 CCM FRF 的 CSV/JSON/MAT/PNG 证据及统一 Markdown 报告。
+- 前六项理论验证 PASS；CCM FRF 完成 40/40 点后从 50 A、0.5 kHz
+  首点即不满足联合科学判据，统一入口据实 FAIL，最终完整回归仍 PASS。
+- FRF 40 个点逐点动态核验原始 8 拍启动复位，释放误差与释放后
+  reset 活跃样本数均为 0。
+- 研究结果独立存放在 `results/theory_validation/`；发布模型、RTL 和
+  `VERSION=1.0.1` 保持不变。
+
 ## [1.0.1] - 2026-07-12
 
 ### 文档

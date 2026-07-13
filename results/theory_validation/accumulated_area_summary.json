@@ -1,0 +1,95 @@
+{
+  "test": "accumulated S4 area",
+  "repository_version": "1.0.1",
+  "git_head": "f6d703d342f0749e9976326a6414f1500d83e27d",
+  "constants": {
+    "Ts_logic_s": 4.1666666666666668E-9,
+    "Tu_s": 2.0833333333333335E-8,
+    "AT": 2.0E+6,
+    "reset_ticks_per_case": 8,
+    "tail_ticks_per_case": 25,
+    "M_min": 70,
+    "M_max": 220
+  },
+  "recording": {
+    "case_count": 151,
+    "S4_update_rows": 21895,
+    "window": "first complete accumulator cycle after reset",
+    "update_condition": "state_previous=4 and state_now=0"
+  },
+  "area_relation": {
+    "relation": "(M-1)*u < AT <= M*u",
+    "threshold_relation": "Apre < p*AT/4 <= Apost, p=1..4",
+    "threshold_crossing_row_count": 604,
+    "maximum_threshold_ordinal_error": 0,
+    "maximum_threshold_overshoot_counts": 21180,
+    "maximum_threshold_overshoot_over_u": 0.7621029128184309,
+    "maximum_accumulator_error": 0,
+    "minimum_crossing_overshoot_counts": 0,
+    "maximum_crossing_overshoot_counts": 196,
+    "minimum_clear_delay_ticks": 2,
+    "maximum_clear_delay_ticks": 2
+  },
+  "native_live_rtl": {
+    "total_mismatches": 0,
+    "unknown_count": 0
+  },
+  "checks": [
+    {
+      "name": "all_first_cycle_S4_updates_recorded",
+      "pass": true
+    },
+    {
+      "name": "native_accumulator_equals_k_times_u",
+      "pass": true
+    },
+    {
+      "name": "native_and_RTL_accumulators_equal",
+      "pass": true
+    },
+    {
+      "name": "strictly_below_AT_before_first_cross",
+      "pass": true
+    },
+    {
+      "name": "first_cross_relation",
+      "pass": true
+    },
+    {
+      "name": "four_thresholds_per_M_recorded",
+      "pass": true
+    },
+    {
+      "name": "each_threshold_area_relation",
+      "pass": true
+    },
+    {
+      "name": "each_threshold_ordinal_formula",
+      "pass": true
+    },
+    {
+      "name": "each_threshold_overshoot_below_u",
+      "pass": true
+    },
+    {
+      "name": "registered_clear_two_clocks_later",
+      "pass": true
+    },
+    {
+      "name": "no_unknown_values",
+      "pass": true
+    }
+  ],
+  "first_difference": {
+    "M_target": -1,
+    "sample": -1,
+    "update_index": -1,
+    "signal": "",
+    "actual_value": null,
+    "expected_value": null
+  },
+  "first_difference_sample": -1,
+  "first_difference_M": -1,
+  "pass": true,
+  "status": "PASS"
+}

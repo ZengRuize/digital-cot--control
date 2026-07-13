@@ -1,0 +1,12 @@
+Stage A baseline reproduction (before research branch implementation)
+repository_head=f6d703d342f0749e9976326a6414f1500d83e27d
+version=1.0.1
+validation_baseline=v1.0.0
+command=.\verification\run_full_regression.ps1
+NATIVE_RTL_TOTAL_MISMATCH=0
+JOINT_COSIM_TOTAL_MISMATCH=0
+JOINT_COSIM_UNKNOWN_COUNT=0
+AB_MAX_DV_MV=0
+AB_Q_MISMATCH=0
+FINAL_MODEL_AUDIT_PASS=1
+FULL_REGRESSION_PASS=1

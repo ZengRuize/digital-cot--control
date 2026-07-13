@@ -1,0 +1,12 @@
+2026-07-12 FRF smoke attempt 4
+command: matlab -batch "... validate_ccm_frf('Smoke',true) ..."
+exit_code: 1
+failure:
+  Resume-equivalence probe 2 could not change StartTime while the two-run
+  array was compiled with Fast Restart.
+architecture_decision:
+  after three operating-point interface failures, abandon the brittle
+  optimization.  Every frequency/load point will preserve the released
+  t=0 startup reset and execute a fresh 0.8 ms zero-injection warm-up
+  before the sinusoid.  No control, threshold, reset, or solver parameter
+  is changed.

@@ -1,0 +1,15 @@
+2026-07-12 FRF smoke attempt 3
+command: matlab -batch "... validate_ccm_frf('Smoke',true) ..."
+exit_code: 1
+failure:
+  CcmFrf:ResumeProbeSimulationFailed
+  Stop time was less than or equal to the ModelOperatingPoint snapshot
+  time (0.8 ms).
+root_cause:
+  the R2024b operating point retains snapshotTime=0.8 ms.  The resumed
+  probe incorrectly requested StartTime=0 and StopTime=20 us.
+hypothesis_under_test_next:
+  resume at the absolute snapshot time, use StopTime=0.8 ms+duration, and
+  keep the original startup-reset path selected.  This follows the native
+  Simulink continuation semantics and requires no reset override.
+control_or_model_parameter_changes: none

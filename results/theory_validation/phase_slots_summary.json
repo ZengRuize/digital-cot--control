@@ -1,0 +1,82 @@
+{
+  "test": "four-phase accumulator slots",
+  "repository_version": "1.0.1",
+  "git_head": "f6d703d342f0749e9976326a6414f1500d83e27d",
+  "constants": {
+    "Ts_logic_s": 4.1666666666666668E-9,
+    "Tu_s": 2.0833333333333335E-8,
+    "AT": 2.0E+6,
+    "reset_ticks_per_case": 8,
+    "tail_ticks_per_case": 25,
+    "M_min": 70,
+    "M_max": 220
+  },
+  "phase_order": [
+    4,
+    3,
+    2,
+    1
+  ],
+  "formula": {
+    "Mp": "ceil(p*AT/(4*u))",
+    "Sp": "Mp(p)-Mp(p-1), M0=0",
+    "phase": "5-p"
+  },
+  "sweep": {
+    "case_count": 151,
+    "row_count": 604,
+    "maximum_slot_spread": 1,
+    "maximum_abs_Mp_error": 0,
+    "maximum_abs_Sp_error": 0,
+    "minimum_set_rise_count": 4
+  },
+  "native_live_rtl": {
+    "total_mismatches": 0,
+    "unknown_count": 0
+  },
+  "checks": [
+    {
+      "name": "four_rows_per_M",
+      "pass": true
+    },
+    {
+      "name": "phase_order_4_3_2_1",
+      "pass": true
+    },
+    {
+      "name": "Mp_equals_ceiling_formula",
+      "pass": true
+    },
+    {
+      "name": "Sp_equals_adjacent_Mp_difference",
+      "pass": true
+    },
+    {
+      "name": "slot_spread_at_most_one",
+      "pass": true
+    },
+    {
+      "name": "registered_threshold_and_set_delays",
+      "pass": true
+    },
+    {
+      "name": "four_events_three_periods_each",
+      "pass": true
+    },
+    {
+      "name": "native_live_RTL_equal",
+      "pass": true
+    }
+  ],
+  "first_difference": {
+    "M_target": -1,
+    "sample": -1,
+    "signal": "",
+    "actual_value": null,
+    "expected_value": null
+  },
+  "first_difference_sample": -1,
+  "first_difference_M": -1,
+  "pass": true,
+  "status": "PASS"
+}

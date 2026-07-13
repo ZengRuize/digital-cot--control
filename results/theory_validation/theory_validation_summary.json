@@ -1,0 +1,250 @@
+{
+  "schema_version": "1.0",
+  "suite": "four-phase DCOT theory validation",
+  "repository_version": "1.0.1",
+  "validation_baseline_version": "v1.0.0",
+  "branch": "research/theory-validation-i1",
+  "commit_before": "f6d703d342f0749e9976326a6414f1500d83e27d",
+  "started_at": "2026-07-13T09:41:55+08:00",
+  "finished_at": "2026-07-13T10:01:07+08:00",
+  "duration_s": 1152.8057306,
+  "stage_a_baseline": {
+    "evidence_file": "results/theory_validation/stage_a_baseline_reproduction.log",
+    "head": "f6d703d342f0749e9976326a6414f1500d83e27d",
+    "full_regression_pass": true
+  },
+  "frozen_semantics": {
+    "TON_COUNT_MAX": 44,
+    "actual_q_high_ticks": 46,
+    "MIN_OFF_TICKS": 20,
+    "actual_minimum_q_low_ticks": 21,
+    "logic_clock_hz": 2.4E+8,
+    "accumulator_update_ticks": 5,
+    "accumulator_threshold": 2.0E+6,
+    "phase_order": "4->3->2->1"
+  },
+  "protected_tree_audit": {
+    "pass": true,
+    "baseline_commit": "f6d703d342f0749e9976326a6414f1500d83e27d",
+    "tracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design\" diff --name-only f6d703d342f0749e9976326a6414f1500d83e27d -- model rtl",
+    "untracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design\" ls-files --others --exclude-standard -- model rtl",
+    "tracked_changed_files": [],
+    "untracked_files": [],
+    "changed_files": [],
+    "tracked_command_exit_code": 0,
+    "untracked_command_exit_code": 0,
+    "first_failure": ""
+  },
+  "scope_guards": {
+    "evidence_kind": "frozen-baseline Git audit",
+    "release_model_or_rtl_changed": false,
+    "controller_retuned": false,
+    "slx_xml_edited_directly": false
+  },
+  "scope_declaration": {
+    "component_mismatch_added": false,
+    "random_noise_or_jitter_added": false,
+    "temperature_or_aging_added": false,
+    "monte_carlo_or_pvt_added": false,
+    "ai_or_ml_added": false
+  },
+  "options": {
+    "RunFinalRegression": true,
+    "RunQTimingRtl": true
+  },
+  "tests": [
+    {
+      "id": "q_timing",
+      "script": "verification/theory/validate_q_timing.m",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_q_timing();\"",
+      "exact_logic": true,
+      "status": "PASS",
+      "pass": true,
+      "started_at": "2026-07-13T09:42:02+08:00",
+      "completed_at": "2026-07-13T09:42:23+08:00",
+      "duration_s": 20.654159,
+      "summary_file": "results/theory_validation/q_timing_summary.json",
+      "first_failure": "",
+      "error_identifier": "",
+      "error_message": ""
+    },
+    {
+      "id": "event_frequency",
+      "script": "verification/theory/validate_event_frequency.m",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_event_frequency();\"",
+      "exact_logic": true,
+      "status": "PASS",
+      "pass": true,
+      "started_at": "2026-07-13T09:42:23+08:00",
+      "completed_at": "2026-07-13T09:43:55+08:00",
+      "duration_s": 92.5710788,
+      "summary_file": "results/theory_validation/event_frequency_summary.json",
+      "first_failure": "",
+      "error_identifier": "",
+      "error_message": ""
+    },
+    {
+      "id": "phase_slots",
+      "script": "verification/theory/validate_phase_slots.m",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_phase_slots();\"",
+      "exact_logic": true,
+      "status": "PASS",
+      "pass": true,
+      "started_at": "2026-07-13T09:43:55+08:00",
+      "completed_at": "2026-07-13T09:43:59+08:00",
+      "duration_s": 3.2985161,
+      "summary_file": "results/theory_validation/phase_slots_summary.json",
+      "first_failure": "",
+      "error_identifier": "",
+      "error_message": ""
+    },
+    {
+      "id": "accumulated_area",
+      "script": "verification/theory/validate_accumulated_area.m",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_accumulated_area();\"",
+      "exact_logic": true,
+      "status": "PASS",
+      "pass": true,
+      "started_at": "2026-07-13T09:43:59+08:00",
+      "completed_at": "2026-07-13T09:44:03+08:00",
+      "duration_s": 4.1717391,
+      "summary_file": "results/theory_validation/accumulated_area_summary.json",
+      "first_failure": "",
+      "error_identifier": "",
+      "error_message": ""
+    },
+    {
+      "id": "mode_boundary",
+      "script": "verification/theory/validate_mode_boundary.m",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_mode_boundary();\"",
+      "exact_logic": false,
+      "status": "PASS",
+      "pass": true,
+      "started_at": "2026-07-13T09:44:03+08:00",
+      "completed_at": "2026-07-13T09:53:56+08:00",
+      "duration_s": 592.7360947,
+      "summary_file": "results/theory_validation/mode_boundary_summary.json",
+      "first_failure": "",
+      "error_identifier": "",
+      "error_message": ""
+    },
+    {
+      "id": "dcm_charge",
+      "script": "verification/theory/validate_dcm_charge.m",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_dcm_charge();\"",
+      "exact_logic": false,
+      "status": "PASS",
+      "pass": true,
+      "started_at": "2026-07-13T09:53:56+08:00",
+      "completed_at": "2026-07-13T09:53:57+08:00",
+      "duration_s": 1.4790093,
+      "summary_file": "results/theory_validation/dcm_charge_summary.json",
+      "first_failure": "",
+      "error_identifier": "",
+      "error_message": ""
+    },
+    {
+      "id": "ccm_frf",
+      "script": "verification/theory/validate_ccm_frf.m",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_ccm_frf();\"",
+      "exact_logic": false,
+      "status": "FAIL",
+      "pass": false,
+      "started_at": "2026-07-13T09:53:57+08:00",
+      "completed_at": "2026-07-13T09:53:57+08:00",
+      "duration_s": 0.1841993,
+      "summary_file": "results/theory_validation/ccm_frf_summary.json",
+      "first_failure": "CCM FRF cached validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude",
+      "error_identifier": "",
+      "error_message": "CCM FRF cached validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude"
+    }
+  ],
+  "commands": [
+    {
+      "id": "q_timing_rtl",
+      "command": "pwsh -NoProfile -File \"C:\\Users\\zengruize\\Documents\\design\\verification\\theory\\run_q_timing_rtl.ps1\"",
+      "pass": true,
+      "output_tail": "# //  and exempt from disclosure under the Freedom of Information Act,\n# //  5 U.S.C. Section 552. Furthermore, this information\n# //  is prohibited from disclosure under the Trade Secrets Act,\n# //  18 U.S.C. Section 1905.\n# //\n# Q_TIMING_RTL_PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8\n# Break at C:/Users/zengruize/Documents/design/verification/theory/tb_q_timing.sv line 269\n# Stopped at C:/Users/zengruize/Documents/design/verification/theory/tb_q_timing.sv line 269\n# file6bbea60\n# PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8\n# file6ce87d0\n# 0\nQ_TIMING_MODELSIM_PASS PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8 csv=C:/Users/zengruize/Documents/design/results/theory_validation/q_timing_rtl.csv lines=141\n# End time: 09:42:01 on Jul 13,2026, Elapsed time: 0:00:02\n# Errors: 0, Warnings: 0\nQ_TIMING_RTL_PASS=1\nPASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8\nCSV=C:\\Users\\zengruize\\Documents\\design\\results\\theory_validation\\q_timing_rtl.csv\nLOG=C:\\Users\\zengruize\\Documents\\design\\results\\theory_validation\\q_timing_modelsim.log\n"
+    },
+    {
+      "id": "q_timing",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_q_timing();\"",
+      "pass": true,
+      "output_tail": ""
+    },
+    {
+      "id": "event_frequency",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_event_frequency();\"",
+      "pass": true,
+      "output_tail": ""
+    },
+    {
+      "id": "phase_slots",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_phase_slots();\"",
+      "pass": true,
+      "output_tail": ""
+    },
+    {
+      "id": "accumulated_area",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_accumulated_area();\"",
+      "pass": true,
+      "output_tail": ""
+    },
+    {
+      "id": "mode_boundary",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_mode_boundary();\"",
+      "pass": true,
+      "output_tail": ""
+    },
+    {
+      "id": "dcm_charge",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_dcm_charge();\"",
+      "pass": true,
+      "output_tail": ""
+    },
+    {
+      "id": "ccm_frf",
+      "command": "matlab -batch \"addpath('verification/theory'); validate_ccm_frf();\"",
+      "pass": false,
+      "output_tail": "CCM FRF cached validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude"
+    },
+    {
+      "id": "final_full_regression",
+      "command": "pwsh -NoProfile -File \"C:\\Users\\zengruize\\Documents\\design\\verification\\run_full_regression.ps1\"",
+      "pass": true,
+      "output_tail": "  ? Package resolution correct (+sage, +mbd inside SATK)\n\nMCP Server\n  ? matlab-mcp-core-server.exe found: C:\\Users\\zengruize\\.matlab\\agentic-toolkits\\bin\\matlab-mcp-core-server.exe\n\nMCP Connectivity\n  ? shareMATLABSession available (MATLAB-side MCP components installed)\n  ? MATLAB connector running (port 31522)\n\n===============================================\nResult: PASS\n\nFINAL_MODEL_AUDIT_FORBIDDEN_NATIVE=0\nFINAL_MODEL_AUDIT_FORBIDDEN_RTL=0\nFINAL_MODEL_AUDIT_PARAMETER_MISMATCH=0\nFINAL_MODEL_AUDIT_PASS=1\nSHA256_MANIFEST=C:\\Users\\zengruize\\Documents\\design\\results\\equivalence\\SHA256SUMS.txt\nSHA256_FILE_COUNT=70\nFULL_REGRESSION_PASS=1\n"
+    }
+  ],
+  "full_regression": {
+    "status": "PASS",
+    "pass": true,
+    "exit_code": 0,
+    "metrics": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "FINAL_MODEL_AUDIT_PASS": 1,
+      "FULL_REGRESSION_PASS": 1,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DI_A": 0,
+      "AB_JSON_PASS": 1
+    },
+    "first_failure": ""
+  },
+  "orchestrator": {
+    "status": "FAIL",
+    "pass": false,
+    "first_failure": "CCM FRF cached validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude"
+  },
+  "first_failure": {
+    "stage": "ccm_frf",
+    "location": "verification/theory/validate_ccm_frf.m",
+    "identifier": "",
+    "message": "CCM FRF cached validation failed: load=50_A,f=500_Hz,reasons=data_quality+ci_not_converged+magnitude"
+  },
+  "status": "FAIL",
+  "pass": false
+}

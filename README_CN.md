@@ -8,6 +8,17 @@
 
 当前稳定版本为 `v1.0.1`。Web 端研究安排可优先读取 [标准仓库首页](README.md)、[机器可读项目清单](PROJECT_MANIFEST.json) 和 [科研交接文档](docs/RESEARCH_HANDOFF_CN.md)；版本变化记录见 [CHANGELOG.md](CHANGELOG.md)。
 
+`research/theory-validation-i1` 分支在不改变发布 RTL、最终闭环模型或
+46/21 拍语义的前提下增加理论验证层。分类、单项入口和复现方法见
+[理论验证说明](verification/theory/README_CN.md)；机器可读汇总与完整报告
+分别位于 `results/theory_validation/theory_validation_summary.json` 和
+`results/theory_validation/THEORY_VALIDATION_REPORT.md`。
+本轮前六项理论关系 PASS；CCM FRF 已完整执行 40/40 点，但从
+50 A、0.5 kHz 首点即不满足数据质量、置信区间收敛与幅值联合判据，
+因此统一入口按证据标为 FAIL。该科研结论不影响最终完整回归 PASS。
+40 个 FRF 单音工况均动态验证原始 8 拍启动复位：释放误差 0 ns，
+释放后 reset 活跃样本数为 0。
+
 ## 最终模型入口
 
 | 文件 | 用途 |

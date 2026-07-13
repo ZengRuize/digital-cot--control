@@ -1,0 +1,1 @@
+PASS high=46 low=21 set=2 ocp_high=10 reset_high=17 reset_hold=8
