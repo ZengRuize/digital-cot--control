@@ -1,0 +1,2330 @@
+{
+  "schema_version": "1.2",
+  "audit_id": "transient_event_charge_i3_a1",
+  "phase": "A1_TEMPORARY_HARNESS_AND_INSTRUMENTATION_GATE",
+  "generated_at": "2026-07-16T08:47:13.621Z",
+  "finished_at": "2026-07-16T08:49:02.912Z",
+  "project_root": "C:/Users/zengruize/Documents/design_i3",
+  "execution_status": "PASS",
+  "scientific_state": "NOT_RUN_DUE_TO_GATE",
+  "lifecycle_state": "FINAL",
+  "instrumentation_pass": true,
+  "first_failure": "",
+  "run_id": "r13c9af462bc248c6",
+  "options": {
+    "smoke": true,
+    "force_rerun": true
+  },
+  "invocation": "addpath('verification/transient_event_charge_i3'); validate_instrumentation_equivalence_i3('Smoke',true,'ForceRerun',true);",
+  "criteria": {
+    "declared_before_simulation": true,
+    "q_values": "bit exact and timebase exact",
+    "physical_values": "prefer bit exact; maximum allowed is 64*eps(scale)",
+    "scale_definition": "max(1,max(abs(minimal)),max(abs(full))) independently per signal",
+    "roundoff_multiplier": 64,
+    "tolerance_not_adapted_after_results": true,
+    "timebase": "exact vector equality for every common signal",
+    "logging_behavior_change_action": "IMPLEMENTATION_FAIL and do not enter A2"
+  },
+  "metrics": {
+    "TRANSIENT_I3_INSTRUMENTATION_Q_MISMATCH": 0,
+    "MAX_DV_MV": 0,
+    "MAX_DI_A": 0,
+    "TIMEBASE_MATCH": 1,
+    "RELEASE_MODEL_UNCHANGED": 1,
+    "INSTRUMENTATION_PASS": 1
+  },
+  "run_lock": {
+    "path": "C:/Users/zengruize/Documents/design_i3/results/transient_event_charge_i3/instrumentation_equivalence.lock",
+    "exclusive_acquired": true,
+    "fail_closed_on_contention": true,
+    "run_id": "r13c9af462bc248c6",
+    "pid": 2696,
+    "acquired_at": "2026-07-16T08:47:13.549Z",
+    "mechanism": "java.nio.channels.FileChannel.tryLock",
+    "release_on_function_cleanup_registered": true
+  },
+  "provenance": {
+    "a1_scripts": {
+      "prepare_transient_harness_i3": {
+        "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/prepare_transient_harness_i3.m",
+        "sha256": "6b7bab3ce157dc062ca2443438fe42cf58e5e40e18f01e19157cff51611a228a",
+        "bytes": 27864,
+        "mtime_epoch_ms": 1.784190401756E+12,
+        "mtime_local": "16-7月-2026 16:26:41"
+      },
+      "validate_instrumentation_equivalence_i3": {
+        "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/validate_instrumentation_equivalence_i3.m",
+        "sha256": "03cacc268969831392b93686d8a125c5f0fd6efd6f0705f3167a4f118e6d703c",
+        "bytes": 57225,
+        "mtime_epoch_ms": 1.784191593191E+12,
+        "mtime_local": "16-7月-2026 16:46:33"
+      }
+    }
+  },
+  "release_model": {
+    "before": {
+      "path": "C:/Users/zengruize/Documents/design_i3/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784177285882E+12,
+      "mtime_local": "16-7月-2026 12:48:05"
+    },
+    "after": {
+      "path": "C:/Users/zengruize/Documents/design_i3/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784177285882E+12,
+      "mtime_local": "16-7月-2026 12:48:05"
+    },
+    "unchanged": true,
+    "published_model_saved": false
+  },
+  "cleanup": {
+    "run_start_unknown_scan": [],
+    "owned_post_run": {
+      "run_id": "r13c9af462bc248c6",
+      "policy": "exact canonical paths recorded by this run ownership manifest; each step isolated and all errors aggregated",
+      "before": [],
+      "before_count": 0,
+      "deleted_paths": [],
+      "deleted_count": 0,
+      "deletion_errors": [],
+      "after": [],
+      "after_count": 0,
+      "cleaned_after_run": true
+    },
+    "post_run_unknown_scan": [],
+    "cleaned_after_run": true,
+    "deletion_policy": "delete only exact canonical paths in this run ownership manifest; unknown prefix matches are reported and rejected, never deleted"
+  },
+  "harnesses": {
+    "minimal": {
+      "mode": "minimal",
+      "model_name": "transient_i3_r13c9af462bc248c6_minimal",
+      "temporary_root": "C:/Users/zengruize/AppData/Local/Temp/transient_i3_r13c9af462bc248c6_minimal_root",
+      "temporary_copy_created": true,
+      "temporary_copy_cleaned_after_run": true,
+      "structure": {
+        "normalized_sha256": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3",
+        "block_count": 1581,
+        "connection_count": 1231,
+        "dialog_parameter_value_count": 28035,
+        "solver_parameter_count": 14,
+        "state_count": 51,
+        "stateful_block_count": 51,
+        "state_count_kind": "declared_stateful_block_proxy_not_compiled_state_count",
+        "state_count_definition": "count of blocks with declared Simulink state-bearing BlockType; state absence is additionally proved by the structural edit audit",
+        "coverage": "all block DialogParameters values plus MaskType/MaskValues/MaskVariables/ReferenceBlock/LinkStatus, block type, port shape, all connections and model solver configuration",
+        "normalization_excludes": "root model name, line names, port streaming marks and port logging properties only",
+        "normalization_canonicalizes": "SPS-generated GotoTag instance IDs by the normalized block-path membership of each shared tag"
+      },
+      "structural_edit_audit": {
+        "pass": true,
+        "added_blocks": [
+          "I3_Load_Command_Sum|Sum",
+          "delta_i_A|Inport"
+        ],
+        "removed_blocks": [],
+        "added_connections": [
+          "I3_Load_Command_Sum:1>Controlled Current Source1:1",
+          "Load_Profile_No_Function:1>I3_Load_Command_Sum:1",
+          "delta_i_A:1>I3_Load_Command_Sum:2"
+        ],
+        "removed_connections": [
+          "Load_Profile_No_Function:1>Controlled Current Source1:1"
+        ],
+        "added_block_types": [
+          "Sum",
+          "Inport"
+        ],
+        "added_stateful_or_workspace_sink_count": 0,
+        "monitoring_added_block_count": 0,
+        "monitoring_feedback_branch_added": false,
+        "proof": "only root Inport and feed-forward Sum are added; the one released profile-to-load edge is replaced by three feed-forward load edges; all monitoring is port streaming only"
+      },
+      "root_inport_count": 1,
+      "root_inport": "delta_i_A",
+      "load_profile_preserved": true,
+      "load_profile_component_definition": "load_I1..load_I5 fixed equal; original profile output remains summand 1",
+      "final_command_logged_directly": true,
+      "release_model_saved_or_modified": false,
+      "logged_element_names": [
+        "i3_q1",
+        "i3_q2",
+        "i3_q3",
+        "i3_q4",
+        "i3_load_command",
+        "i3_il1_raw",
+        "i3_il2_raw",
+        "i3_il3_raw",
+        "i3_il4_raw",
+        "i3_vout"
+      ],
+      "logged_element_count": 10
+    },
+    "full": {
+      "mode": "full",
+      "model_name": "transient_i3_r13c9af462bc248c6_full",
+      "temporary_root": "C:/Users/zengruize/AppData/Local/Temp/transient_i3_r13c9af462bc248c6_full_root",
+      "temporary_copy_created": true,
+      "temporary_copy_cleaned_after_run": true,
+      "structure": {
+        "normalized_sha256": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3",
+        "block_count": 1581,
+        "connection_count": 1231,
+        "dialog_parameter_value_count": 28035,
+        "solver_parameter_count": 14,
+        "state_count": 51,
+        "stateful_block_count": 51,
+        "state_count_kind": "declared_stateful_block_proxy_not_compiled_state_count",
+        "state_count_definition": "count of blocks with declared Simulink state-bearing BlockType; state absence is additionally proved by the structural edit audit",
+        "coverage": "all block DialogParameters values plus MaskType/MaskValues/MaskVariables/ReferenceBlock/LinkStatus, block type, port shape, all connections and model solver configuration",
+        "normalization_excludes": "root model name, line names, port streaming marks and port logging properties only",
+        "normalization_canonicalizes": "SPS-generated GotoTag instance IDs by the normalized block-path membership of each shared tag"
+      },
+      "structural_edit_audit": {
+        "pass": true,
+        "added_blocks": [
+          "I3_Load_Command_Sum|Sum",
+          "delta_i_A|Inport"
+        ],
+        "removed_blocks": [],
+        "added_connections": [
+          "I3_Load_Command_Sum:1>Controlled Current Source1:1",
+          "Load_Profile_No_Function:1>I3_Load_Command_Sum:1",
+          "delta_i_A:1>I3_Load_Command_Sum:2"
+        ],
+        "removed_connections": [
+          "Load_Profile_No_Function:1>Controlled Current Source1:1"
+        ],
+        "added_block_types": [
+          "Sum",
+          "Inport"
+        ],
+        "added_stateful_or_workspace_sink_count": 0,
+        "monitoring_added_block_count": 0,
+        "monitoring_feedback_branch_added": false,
+        "proof": "only root Inport and feed-forward Sum are added; the one released profile-to-load edge is replaced by three feed-forward load edges; all monitoring is port streaming only"
+      },
+      "root_inport_count": 1,
+      "root_inport": "delta_i_A",
+      "load_profile_preserved": true,
+      "load_profile_component_definition": "load_I1..load_I5 fixed equal; original profile output remains summand 1",
+      "final_command_logged_directly": true,
+      "release_model_saved_or_modified": false,
+      "logged_element_names": [
+        "i3_A",
+        "i3_Vtr",
+        "i3_iave",
+        "i3_ocp",
+        "i3_pwm_reset",
+        "i3_q1",
+        "i3_q2",
+        "i3_q3",
+        "i3_q4",
+        "i3_set",
+        "i3_state",
+        "i3_ton_reset",
+        "i3_u_k_iramp",
+        "i3_new_set1",
+        "i3_off_counter1",
+        "i3_new_set2",
+        "i3_off_counter2",
+        "i3_new_set3",
+        "i3_off_counter3",
+        "i3_new_set4",
+        "i3_off_counter4",
+        "i3_ton_counter1",
+        "i3_ton_counter2",
+        "i3_ton_counter3",
+        "i3_ton_counter4",
+        "i3_vtr1_compare",
+        "i3_vtr2_compare",
+        "i3_vtr3_compare",
+        "i3_vtr4_compare",
+        "i3_il2_adc",
+        "i3_il4_adc",
+        "i3_load_command",
+        "i3_il1_raw",
+        "i3_il2_raw",
+        "i3_il3_raw",
+        "i3_il4_raw",
+        "i3_load_measured",
+        "i3_il1_adc",
+        "i3_il3_adc",
+        "i3_vout"
+      ],
+      "logged_element_count": 40
+    },
+    "structure_match": true,
+    "only_intended_difference": "streaming logging marks; all block edits, names and logging cadence settings are identical",
+    "forbidden_monitor_blocks_added": false,
+    "added_state_or_feedback_path": false
+  },
+  "input": {
+    "profile": "fixed smoke cut 50 A to 100 A at 100 A/us",
+    "base_load_A": 50,
+    "final_load_A": 100,
+    "delta_final_A": 50,
+    "slope_A_per_us": 100,
+    "cut_start_s": 3E-5,
+    "rise_time_s": 5E-7,
+    "stop_time_s": 4E-5,
+    "max_step_s": 2E-9,
+    "logic_sample_s": 4.1666666666666668E-9,
+    "physical_logging_decimation": 1,
+    "digital_logging_decimation": 1,
+    "dataset_time_s": [
+      0,
+      3E-5,
+      3.05E-5,
+      4E-5
+    ],
+    "dataset_delta_i_A": [
+      0,
+      0,
+      50,
+      50
+    ],
+    "dataset_sha256": "0ac30e80e961965ed358b0af19d98dbb51a065341b71f105a7318a6e141dee16",
+    "interpolation": "linear between supplied Dataset knots",
+    "root_inport_mapping": "Dataset element 1 -> delta_i_A port 1",
+    "initial_state_definition": "released model initialization with identical model-workspace overrides",
+    "model_workspace_variables": {
+      "load_I1": 50,
+      "load_I2": 50,
+      "load_I3": 50,
+      "load_I4": 50,
+      "load_I5": 50,
+      "load_slope": 1.0E+8,
+      "load_t1": 0.0012,
+      "load_t2": 0.001405,
+      "load_t3": 0.001609,
+      "load_t4": 0.001814,
+      "load_stop_time": 4E-5,
+      "Ts_ctrl": 4E-8,
+      "Ts_logic": 4.1666666666666668E-9,
+      "powergui_Ts": 2E-9,
+      "max_step_cont": 2E-9
+    },
+    "external_dataset_identical": true
+  },
+  "simulations": {
+    "minimal_elapsed_s": 12.6766976,
+    "full_elapsed_s": 9.2550672,
+    "total_elapsed_s": 21.9317648,
+    "api_contract": "Simulink.SimulationInput -> sim -> Simulink.SimulationOutput",
+    "simulation_command_set_param_used": false,
+    "initial_conditions_identical": true
+  },
+  "monitoring": {
+    "direct_sources": [
+      {
+        "name": "i3_vout",
+        "block_relative_path": "Voltage Measurement",
+        "source_identifier": "released stable SID SID=33",
+        "port": 1,
+        "domain": "physical",
+        "cadence": "2 ns maximum solver step; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_load_command",
+        "block_relative_path": "I3_Load_Command_Sum",
+        "source_identifier": "temporary root command sum",
+        "port": 1,
+        "domain": "physical",
+        "cadence": "2 ns maximum solver step; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_load_measured",
+        "block_relative_path": "IL_Measurement5",
+        "source_identifier": "released stable SID SID=513",
+        "port": 1,
+        "domain": "physical",
+        "cadence": "2 ns maximum solver step; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il1_raw",
+        "block_relative_path": "IL_Measurement1",
+        "source_identifier": "released stable SID SID=374",
+        "port": 1,
+        "domain": "physical",
+        "cadence": "2 ns maximum solver step; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il1_adc",
+        "block_relative_path": "Normalize_IL1_Back_To_sfix14",
+        "source_identifier": "released stable SID SID=643",
+        "port": 1,
+        "domain": "adc",
+        "cadence": "released ADC/ZOH sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il2_raw",
+        "block_relative_path": "IL_Measurement2",
+        "source_identifier": "released stable SID SID=375",
+        "port": 1,
+        "domain": "physical",
+        "cadence": "2 ns maximum solver step; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il2_adc",
+        "block_relative_path": "From28",
+        "source_identifier": "released stable SID SID=349",
+        "port": 1,
+        "domain": "adc",
+        "cadence": "released ADC/ZOH sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il3_raw",
+        "block_relative_path": "IL_Measurement3",
+        "source_identifier": "released stable SID SID=376",
+        "port": 1,
+        "domain": "physical",
+        "cadence": "2 ns maximum solver step; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il3_adc",
+        "block_relative_path": "Normalize_IL3_Back_To_sfix14",
+        "source_identifier": "released stable SID SID=644",
+        "port": 1,
+        "domain": "adc",
+        "cadence": "released ADC/ZOH sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il4_raw",
+        "block_relative_path": "IL_Measurement4",
+        "source_identifier": "released stable SID SID=377",
+        "port": 1,
+        "domain": "physical",
+        "cadence": "2 ns maximum solver step; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_il4_adc",
+        "block_relative_path": "From30",
+        "source_identifier": "released stable SID SID=351",
+        "port": 1,
+        "domain": "adc",
+        "cadence": "released ADC/ZOH sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_q1",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 1",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_q2",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 2",
+        "port": 2,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_q3",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 3",
+        "port": 3,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_q4",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 4",
+        "port": 4,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": true,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_state",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 5",
+        "port": 5,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_iave",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 6",
+        "port": 6,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_A",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 7",
+        "port": 7,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_Vtr",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 8",
+        "port": 8,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_set",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 9",
+        "port": 9,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_ton_reset",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 10",
+        "port": 10,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_ocp",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 11",
+        "port": 11,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_pwm_reset",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native",
+        "source_identifier": "native core output 12",
+        "port": 12,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_u_k_iramp",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/K_Iramp_Reg",
+        "source_identifier": "unique native core block K_Iramp_Reg",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_vtr1_compare",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/Vtr1_Compare",
+        "source_identifier": "unique native core block Vtr1_Compare",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_new_set1",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase1/New_Set",
+        "source_identifier": "PWM_Latch_Phase1/New_Set unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_off_counter1",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase1/Off_Counter_Reg",
+        "source_identifier": "PWM_Latch_Phase1/Off_Counter_Reg unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_ton_counter1",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/TON_Gen_Phase1/Counter_Reg",
+        "source_identifier": "TON_Gen_Phase1/Counter_Reg optional unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": false,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_vtr2_compare",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/Vtr2_Compare",
+        "source_identifier": "unique native core block Vtr2_Compare",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_new_set2",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase2/New_Set",
+        "source_identifier": "PWM_Latch_Phase2/New_Set unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_off_counter2",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase2/Off_Counter_Reg",
+        "source_identifier": "PWM_Latch_Phase2/Off_Counter_Reg unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_ton_counter2",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/TON_Gen_Phase2/Counter_Reg",
+        "source_identifier": "TON_Gen_Phase2/Counter_Reg optional unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": false,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_vtr3_compare",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/Vtr3_Compare",
+        "source_identifier": "unique native core block Vtr3_Compare",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_new_set3",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase3/New_Set",
+        "source_identifier": "PWM_Latch_Phase3/New_Set unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_off_counter3",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase3/Off_Counter_Reg",
+        "source_identifier": "PWM_Latch_Phase3/Off_Counter_Reg unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_ton_counter3",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/TON_Gen_Phase3/Counter_Reg",
+        "source_identifier": "TON_Gen_Phase3/Counter_Reg optional unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": false,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_vtr4_compare",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/Vtr4_Compare",
+        "source_identifier": "unique native core block Vtr4_Compare",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_new_set4",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase4/New_Set",
+        "source_identifier": "PWM_Latch_Phase4/New_Set unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_off_counter4",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/PWM_Latch_Phase4/Off_Counter_Reg",
+        "source_identifier": "PWM_Latch_Phase4/Off_Counter_Reg unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": true,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      },
+      {
+        "name": "i3_ton_counter4",
+        "block_relative_path": "DCOT_Verilog_Equivalent_4Phase/DCOT_Logic_Native/TON_Gen_Phase4/Counter_Reg",
+        "source_identifier": "TON_Gen_Phase4/Counter_Reg optional unique-child assertion",
+        "port": 1,
+        "domain": "logic",
+        "cadence": "native signal sample hits; streaming decimation 1",
+        "required": false,
+        "available": true,
+        "minimal_common": false,
+        "direct_or_derived": "direct"
+      }
+    ],
+    "derived_sources": [
+      {
+        "name": "iSigma",
+        "direct_or_derived": "derived",
+        "inputs": "i3_il1_raw..i3_il4_raw",
+        "definition": "sum of four raw phase currents on their exact shared timebase",
+        "available": true
+      },
+      {
+        "name": "next_threshold_and_distance",
+        "direct_or_derived": "derived",
+        "inputs": "i3_A",
+        "definition": "next member of [0.5e6,1e6,1.5e6,2e6] and max(next-A,0)",
+        "available": true
+      },
+      {
+        "name": "M_inst",
+        "direct_or_derived": "derived",
+        "inputs": "i3_u_k_iramp",
+        "definition": "ceil(2e6/u); u<=0 is invalid and explicitly counted",
+        "available": true
+      },
+      {
+        "name": "code_boundary_distance",
+        "direct_or_derived": "derived",
+        "inputs": "i3_u_k_iramp,M_inst",
+        "definition": "i2 formula: min(u-ceil(T/M),ceil(T/(M-1))-u), clamped at zero; upper distance Inf for M<=1",
+        "available": true
+      },
+      {
+        "name": "q_age_off_age_min_off_remaining",
+        "direct_or_derived": "derived",
+        "inputs": "i3_q1..i3_q4",
+        "definition": "consecutive high/low logic samples; remaining uses frozen effective minimum low interval of 21 ticks",
+        "available": true
+      },
+      {
+        "name": "accepted_rejected_set_events",
+        "direct_or_derived": "derived",
+        "inputs": "i3_set,i3_new_set1..i3_new_set4",
+        "definition": "continuous set-high region is one event; accepted iff matching New_Set is high anywhere in the region",
+        "available": true
+      },
+      {
+        "name": "simultaneously_on_count",
+        "direct_or_derived": "derived",
+        "inputs": "i3_q1..i3_q4",
+        "definition": "sum of four Boolean Q signals at each shared logic sample",
+        "available": true
+      }
+    ],
+    "required_direct_available": true,
+    "full_schema_complete": true,
+    "minimal_schema_exact": true,
+    "full_log_schema": {
+      "label": "full",
+      "actual_count": 40,
+      "expected_count": 40,
+      "actual_names_unique": true,
+      "expected_names_unique": true,
+      "missing_names": [],
+      "unexpected_names": [],
+      "exact_match": true
+    },
+    "minimal_log_schema": {
+      "label": "minimal",
+      "actual_count": 10,
+      "expected_count": 10,
+      "actual_names_unique": true,
+      "expected_names_unique": true,
+      "missing_names": [],
+      "unexpected_names": [],
+      "exact_match": true
+    },
+    "raw_type_schema": [
+      {
+        "name": "i3_A",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "int32",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Signed",
+            "WordLength": 23,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_Vtr",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "uint8",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Unsigned",
+            "WordLength": 4,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_iave",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "int16",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Signed",
+            "WordLength": 14,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_ocp",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "uint8",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Unsigned",
+            "WordLength": 4,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_pwm_reset",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "uint8",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Unsigned",
+            "WordLength": 4,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_q1",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_q2",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_q3",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_q4",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_set",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "uint8",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Unsigned",
+            "WordLength": 4,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_state",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "uint8",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Unsigned",
+            "WordLength": 3,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_ton_reset",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "uint8",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Unsigned",
+            "WordLength": 4,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_u_k_iramp",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "int32",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Signed",
+            "WordLength": 17,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_new_set1",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_off_counter1",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_new_set2",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_off_counter2",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_new_set3",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_off_counter3",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_new_set4",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_off_counter4",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_ton_counter1",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_ton_counter2",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_ton_counter3",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_ton_counter4",
+        "schema": {
+          "data_class": "uint16",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_vtr1_compare",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_vtr2_compare",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_vtr3_compare",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_vtr4_compare",
+        "schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_il2_adc",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            1001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            1001,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "int16",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Signed",
+            "WordLength": 14,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_il4_adc",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            1001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            1001,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "int16",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Signed",
+            "WordLength": 14,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_load_command",
+        "schema": {
+          "data_class": "double",
+          "data_size": [
+            32078,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            32078,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_il1_raw",
+        "schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_il2_raw",
+        "schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_il3_raw",
+        "schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_il4_raw",
+        "schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_load_measured",
+        "schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      },
+      {
+        "name": "i3_il1_adc",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            1001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            1001,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "int16",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Signed",
+            "WordLength": 14,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_il3_adc",
+        "schema": {
+          "data_class": "embedded.fi",
+          "data_size": [
+            1001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            1001,
+            1
+          ],
+          "is_fixed_point": true,
+          "stored_integer_class": "int16",
+          "numerictype": {
+            "DataTypeMode": "Fixed-point: binary point scaling",
+            "Signedness": "Signed",
+            "WordLength": 14,
+            "FractionLength": 0,
+            "Slope": 1,
+            "Bias": 0
+          },
+          "fimath": "RoundingMethod: Nearest\n        OverflowAction: Saturate\n           ProductMode: FullPrecision\n               SumMode: FullPrecision"
+        }
+      },
+      {
+        "name": "i3_vout",
+        "schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        }
+      }
+    ],
+    "logic_validation": {
+      "pass": true,
+      "logic_signal_count": 29,
+      "reference_signal": "i3_q1",
+      "sample_count": 9601,
+      "expected_Ts_logic_s": 4.1666666666666668E-9,
+      "maximum_cadence_error_s": 4.4163172904206148E-21,
+      "cadence_tolerance_s": 5.6843418860808015E-14,
+      "all_logic_timebases_exact": true,
+      "boolean_signal_names": [
+        "i3_q1",
+        "i3_q2",
+        "i3_q3",
+        "i3_q4",
+        "i3_new_set1",
+        "i3_new_set2",
+        "i3_new_set3",
+        "i3_new_set4",
+        "i3_vtr1_compare",
+        "i3_vtr2_compare",
+        "i3_vtr3_compare",
+        "i3_vtr4_compare"
+      ],
+      "u_update_rule": "u may change only when state changes 3 -> 4",
+      "u_change_count": 1067,
+      "u_min_counts": 0,
+      "u_max_counts": 34073,
+      "packed_set_min": 0,
+      "packed_set_max": 8,
+      "packed_set_phase_bit_order": "phase1=bit0, phase2=bit1, phase3=bit2, phase4=bit3",
+      "off_counter_required_range": "integer 0..20"
+    },
+    "original_streaming_marks_cleared": true,
+    "direct_decimation": 1,
+    "digital_cadence": "every native signal sample hit"
+  },
+  "comparison": {
+    "common_signals": [
+      {
+        "name": "i3_load_command",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            32078,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            32078,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            32078,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            32078,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 32078,
+        "sample_count_full": 32078,
+        "max_abs_difference": 0,
+        "scale": 100,
+        "predeclared_tolerance": 9.0949470177292824E-13,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_q1",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 9601,
+        "sample_count_full": 9601,
+        "max_abs_difference": 0,
+        "scale": 1,
+        "predeclared_tolerance": 1.4210854715202004E-14,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_q2",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 9601,
+        "sample_count_full": 9601,
+        "max_abs_difference": 0,
+        "scale": 1,
+        "predeclared_tolerance": 1.4210854715202004E-14,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_q3",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 9601,
+        "sample_count_full": 9601,
+        "max_abs_difference": 0,
+        "scale": 1,
+        "predeclared_tolerance": 1.4210854715202004E-14,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_q4",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "logical",
+          "data_size": [
+            9601,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            9601,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 9601,
+        "sample_count_full": 9601,
+        "max_abs_difference": 0,
+        "scale": 1,
+        "predeclared_tolerance": 1.4210854715202004E-14,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_vout",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 20001,
+        "sample_count_full": 20001,
+        "max_abs_difference": 0,
+        "scale": 1,
+        "predeclared_tolerance": 1.4210854715202004E-14,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_il1_raw",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 20001,
+        "sample_count_full": 20001,
+        "max_abs_difference": 0,
+        "scale": 35.107422069064164,
+        "predeclared_tolerance": 4.5474735088646412E-13,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_il2_raw",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 20001,
+        "sample_count_full": 20001,
+        "max_abs_difference": 0,
+        "scale": 36.245543120081756,
+        "predeclared_tolerance": 4.5474735088646412E-13,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_il3_raw",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 20001,
+        "sample_count_full": 20001,
+        "max_abs_difference": 0,
+        "scale": 35.643656982191267,
+        "predeclared_tolerance": 4.5474735088646412E-13,
+        "within_tolerance": true
+      },
+      {
+        "name": "i3_il4_raw",
+        "timebase_exact": true,
+        "raw_schema_exact": true,
+        "raw_value_bit_exact": true,
+        "minimal_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "full_raw_schema": {
+          "data_class": "double",
+          "data_size": [
+            20001,
+            1
+          ],
+          "data_ndims": 2,
+          "time_class": "double",
+          "time_size": [
+            20001,
+            1
+          ],
+          "is_fixed_point": false,
+          "stored_integer_class": "",
+          "numerictype": {},
+          "fimath": ""
+        },
+        "sample_count_minimal": 20001,
+        "sample_count_full": 20001,
+        "max_abs_difference": 0,
+        "scale": 35.738963052481559,
+        "predeclared_tolerance": 4.5474735088646412E-13,
+        "within_tolerance": true
+      }
+    ],
+    "timebase_match": true,
+    "q_mismatch_count": 0,
+    "max_dv_V": 0,
+    "max_di_A": 0,
+    "vout_bit_identical": true,
+    "raw_currents_bit_identical": true,
+    "vout_within_predeclared_tolerance": true,
+    "raw_currents_within_predeclared_tolerance": true,
+    "load_command_exact": true
+  },
+  "derived_summary": {
+    "iSigma_sample_count": 20001,
+    "next_threshold_sample_count": 9601,
+    "M_inst_sample_count": 9601,
+    "M_inst_invalid_u_zero_or_nonpositive_count": 12,
+    "q_timing_sample_count": 9601,
+    "set_event_count": 95,
+    "accepted_set_event_count": 95,
+    "rejected_set_event_count": 0,
+    "maximum_simultaneously_on_count": 1,
+    "set_event_counting_rule": "each continuous high region is one event; high ticks are not events"
+  },
+  "ownership_manifest": {
+    "path": "results/transient_event_charge_i3/instrumentation_equivalence_ownership.json",
+    "sha256": "0491c8f881fe8606da3005753fc41a216c6e98be74954b9bbb1cd808ac00be04",
+    "bytes": 2741,
+    "run_id": "r13c9af462bc248c6",
+    "owner_count": 2
+  },
+  "trace_artifact": {
+    "path": "results/transient_event_charge_i3/instrumentation_equivalence_trace.mat",
+    "sha256": "ee22cd860cddd9597e4cacf2dda2d66e1b4885d602438eedfbcbb85ce56d6094",
+    "bytes": 5.162805E+6,
+    "mtime_epoch_ms": 1.784191742872E+12,
+    "normative_for_gate": false,
+    "purpose": "compact direct and deterministically derived trace"
+  },
+  "cache": {
+    "validation_policy": "reuse only FINAL/PASS/pass with matching Smoke, release identity, trace, ownership manifest, A1 scripts, cache signature and zero cleanup residuals",
+    "inputs": {
+      "signature_version": "1",
+      "smoke": true,
+      "release_sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "release_bytes": 540834,
+      "release_mtime_epoch_ms": 1.784177285882E+12,
+      "prepare_script_sha256": "6b7bab3ce157dc062ca2443438fe42cf58e5e40e18f01e19157cff51611a228a",
+      "prepare_script_bytes": 27864,
+      "validate_script_sha256": "03cacc268969831392b93686d8a125c5f0fd6efd6f0705f3167a4f118e6d703c",
+      "validate_script_bytes": 57225,
+      "trace_sha256": "ee22cd860cddd9597e4cacf2dda2d66e1b4885d602438eedfbcbb85ce56d6094",
+      "trace_bytes": 5.162805E+6,
+      "ownership_sha256": "0491c8f881fe8606da3005753fc41a216c6e98be74954b9bbb1cd808ac00be04",
+      "ownership_bytes": 2741,
+      "cleanup_after_count": 0,
+      "unknown_residual_count": 0,
+      "structure_sha256": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3"
+    },
+    "signature_sha256": "175903d24a8d18cc468ba2b67c195cf877e8083ff22ee8f7d8fadf6e268b2551",
+    "reusable": true
+  }
+}

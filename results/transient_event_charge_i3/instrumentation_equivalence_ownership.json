@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0",
+  "run_id": "r13c9af462bc248c6",
+  "created_at": "2026-07-16T08:48:37.050Z",
+  "finalized_at": "2026-07-16T08:49:02.634Z",
+  "project_root": "C:\\Users\\zengruize\\Documents\\design_i3",
+  "lock": {
+    "path": "C:/Users/zengruize/Documents/design_i3/results/transient_event_charge_i3/instrumentation_equivalence.lock",
+    "exclusive_acquired": true,
+    "fail_closed_on_contention": true,
+    "run_id": "r13c9af462bc248c6",
+    "pid": 2696,
+    "acquired_at": "2026-07-16T08:47:13.549Z",
+    "mechanism": "java.nio.channels.FileChannel.tryLock",
+    "release_on_function_cleanup_registered": true
+  },
+  "owners": [
+    {
+      "run_id": "r13c9af462bc248c6",
+      "mode": "minimal",
+      "model_name": "transient_i3_r13c9af462bc248c6_minimal",
+      "project_root": "C:\\Users\\zengruize\\Documents\\design_i3",
+      "temporary_root": "C:\\Users\\zengruize\\AppData\\Local\\Temp\\transient_i3_r13c9af462bc248c6_minimal_root",
+      "temporary_model": "C:\\Users\\zengruize\\AppData\\Local\\Temp\\transient_i3_r13c9af462bc248c6_minimal_root\\transient_i3_r13c9af462bc248c6_minimal.slx",
+      "slxc_path": "C:\\Users\\zengruize\\Documents\\design_i3\\transient_i3_r13c9af462bc248c6_minimal.slxc",
+      "varcache_path": "C:\\Users\\zengruize\\Documents\\design_i3\\slprj\\sim\\varcache\\transient_i3_r13c9af462bc248c6_minimal"
+    },
+    {
+      "run_id": "r13c9af462bc248c6",
+      "mode": "full",
+      "model_name": "transient_i3_r13c9af462bc248c6_full",
+      "project_root": "C:\\Users\\zengruize\\Documents\\design_i3",
+      "temporary_root": "C:\\Users\\zengruize\\AppData\\Local\\Temp\\transient_i3_r13c9af462bc248c6_full_root",
+      "temporary_model": "C:\\Users\\zengruize\\AppData\\Local\\Temp\\transient_i3_r13c9af462bc248c6_full_root\\transient_i3_r13c9af462bc248c6_full.slx",
+      "slxc_path": "C:\\Users\\zengruize\\Documents\\design_i3\\transient_i3_r13c9af462bc248c6_full.slxc",
+      "varcache_path": "C:\\Users\\zengruize\\Documents\\design_i3\\slprj\\sim\\varcache\\transient_i3_r13c9af462bc248c6_full"
+    }
+  ],
+  "cleanup": {
+    "run_start_unknown_scan": [],
+    "owned_post_run": {
+      "run_id": "r13c9af462bc248c6",
+      "policy": "exact canonical paths recorded by this run ownership manifest; each step isolated and all errors aggregated",
+      "before": [],
+      "before_count": 0,
+      "deleted_paths": [],
+      "deleted_count": 0,
+      "deletion_errors": [],
+      "after": [],
+      "after_count": 0,
+      "cleaned_after_run": true
+    },
+    "post_run_unknown_scan": [],
+    "cleaned_after_run": true,
+    "deletion_policy": "delete only exact canonical paths in this run ownership manifest; unknown prefix matches are reported and rejected, never deleted"
+  }
+}
