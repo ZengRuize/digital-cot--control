@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "stage": "D_STATIC_INCREMENTAL_SLOPE",
+  "job_id": 5,
+  "tag": "ccm_frf_i2_stage_D_static",
+  "state_at_submission": "running",
+  "submitted_utc": "2026-07-14T16:20:08.782+08:00",
+  "job_storage_location": "C:\\Users\\zengruize\\AppData\\Roaming\\MathWorks\\MATLAB\\local_cluster_jobs\\R2024b",
+  "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+  "branch": "research/ccm-frf-diagnostics-i2",
+  "auto_attach_files": false,
+  "signature_sha256": "41b0d46c4e08b70eac522cc046a70693ec8d584a454246d6ad4c53bbb9168f8a",
+  "checkpoint_policy": "one immutable content-addressed MAT per operating point"
+}

@@ -1,0 +1,24 @@
+CCM FRF diagnostics i2 - amplitude stage failure evidence
+Start local: 2026-07-15 07:36:05 +08:00
+Failure local: 2026-07-15 10:13:29 +08:00
+Invocation: validate_frf_amplitude_sweep_i2()
+Error identifier: FRFDiag:AmplitudeAnalysisSchema
+First failed case: L50_F500_A0.25
+Published checkpoints retained: 4
+Checkpoint folder: results/ccm_frf_diagnostics_i2/cache/ac/5c66ba5efa468b01/
+
+Root cause:
+The generated analysis struct contains exactly code_trace, cycles, run and
+update_trace. fieldnames returned a column vector, while the validator's
+expected literal was a row vector. isequal therefore rejected identical
+field sets solely because of orientation. The update-trace field-set check
+contained the same latent orientation issue.
+
+Disposition:
+No checkpoint or historical evidence was deleted. The validator comparison
+is normalised to column vectors. Because the validator participates in the
+stage source signature, the corrected run receives a new signature and will
+regenerate the cases instead of misrepresenting old provenance.
+
+Frozen invariants remain: Q high 46 clocks, minimum Q low 21 clocks, 2 ns
+power-stage sampling, and model/ plus rtl/ unchanged from b5b3fc1.

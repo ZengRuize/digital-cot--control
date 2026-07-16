@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "stage": "B_CONVERGENCE_128",
+  "job_id": 4,
+  "tag": "ccm_frf_i2_stage_B_convergence",
+  "state_at_submission": "queued",
+  "submitted_utc": "2026-07-14T07:56:44.382Z",
+  "job_storage_location": "C:\\Users\\zengruize\\AppData\\Roaming\\MathWorks\\MATLAB\\local_cluster_jobs\\R2024b",
+  "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+  "branch": "research/ccm-frf-diagnostics-i2",
+  "auto_attach_files": false,
+  "payload_signature_sha256": "25e86eab083e2f215e9fcd1341aa8c27cfaac130dcd797d2a53b2994c766822d",
+  "aggregate_signature_sha256": "7e22f9b068c455cc58f1ac27a7cf0aa7613021243d33ef373e0790b0128012b7",
+  "checkpoint_policy": "one immutable content-addressed MAT per case"
+}

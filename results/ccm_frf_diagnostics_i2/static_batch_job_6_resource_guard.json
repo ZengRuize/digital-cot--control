@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "job_id": 6,
+  "state_before_cancel": "running",
+  "state_after_cancel": "finished",
+  "classification": "RESOURCE_GUARD_CANCELLED_TO_PROTECT_LONG_CONVERGENCE_JOB",
+  "reason": "available physical memory fell below 2 GiB while Job 4 private memory exceeded 10 GiB",
+  "published_content_addressed_artifact_count_before_cancel": 3,
+  "evidence_preserved": true,
+  "scientific_classification": "NOT_APPLICABLE"
+}

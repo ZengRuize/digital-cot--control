@@ -1,0 +1,28 @@
+CCM FRF diagnostics i2 - amplitude-stage orchestration stall evidence
+Invocation: validate_frf_amplitude_sweep_i2()
+Last progress local: 2026-07-16 05:01:20 +08:00
+Stall detected local: 2026-07-16 06:42:01 +08:00
+Stall confirmed local: 2026-07-16 07:00:55 +08:00
+Classification: ORCHESTRATION_STALL_AFTER_CONTENT_ADDRESSED_CHECKPOINTS
+Error identifier: FRFDiag:AmplitudeOrchestrationStall
+
+Observed state at confirmation:
+- Current-signature case checkpoints: 48/60
+- Total case checkpoints including the four retained old-signature failure artifacts: 52
+- Completed aggregate groups: 11/15
+- Published compact traces: 44/60
+- Last completed case: L100_F2000_A0.5
+- No atomic-save partial file, new MATLAB failure file, worker error file, or
+  resource-guard file was present.
+- MATLAB client PID 25664 and worker PIDs 26204/58288 were alive and
+  responding, but accumulated almost no CPU after the last checkpoint.
+
+Disposition:
+This is an orchestration failure, not PASS, MODEL_FAIL, or scientific
+INCONCLUSIVE evidence. All 48 current-signature checkpoints and every prior
+failure record are retained. Recovery must use the identical validator source
+signature and the frozen two-worker configuration so cached payloads are
+reused and only the remaining 12 cases are simulated.
+
+Frozen invariants remain: Q high 46 clocks, minimum Q low 21 clocks, 2 ns
+power-stage sampling, and model/ plus rtl/ unchanged from b5b3fc1.

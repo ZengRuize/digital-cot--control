@@ -19,6 +19,26 @@
 40 个 FRF 单音工况均动态验证原始 8 拍启动复位：释放误差 0 ns，
 释放后 reset 活跃样本数为 0。
 
+`research/ccm-frf-diagnostics-i2` 分支在固定提交 `b5b3fc1` 的发布模型与
+RTL 上新增 CCM FRF 诊断层，不改 46/21 拍语义、VREF、增益、阈值、OCP、
+功率级参数或 2 ns 离散化。该套件将结果严格划分为 `PASS`、
+`MODEL_FAIL`、`INCONCLUSIVE`，分列 acceptance-prefix 与 physical-model
+上限，并执行 32/64/128 周期收敛、五档扰动幅值与频率码统计、静态局部
+斜率及 M0/M1 模型比较。分类和复现入口见
+[CCM FRF i2 说明](verification/ccm_frf_diagnostics_i2/README_CN.md)，最终
+证据目录为 `results/ccm_frf_diagnostics_i2/`；历史 b5b3fc1 失败证据保持
+不变。
+
+i2 最终执行状态为 **PASS**，科学结论为
+`MODEL_FAIL_AT_PRIMARY_ELIGIBLE_POINTS`。128 周期低频收敛点中 6/12 通过
+固定数据质量门；幅值扫描 25/60 点质量合格，区域计数为 `LINEAR=0`、
+`CROSS_CODE=2`、`STRONG_NONLINEAR=10`，全部 60 个工况中 48 个保持
+`INCONCLUSIVE`。12 个主验收点中 M0 有 1 个 `MODEL_FAIL`，M1 的 12 点均为
+`INCONCLUSIVE`；两模型 acceptance-prefix limit 均为 0 Hz，physical-model
+limit 均未建立。当前证据不能把偏差唯一归因于频率码量化，因果状态为
+`MISMATCH_REMAINS_WITH_CODE_QUANTIZATION_CONFOUNDING`。最终发布回归仍为
+`FULL_REGRESSION_PASS=1`，原生/RTL 及闭环 A/B 差异均为 0。
+
 ## 最终模型入口
 
 | 文件 | 用途 |

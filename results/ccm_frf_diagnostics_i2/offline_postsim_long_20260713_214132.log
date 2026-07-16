@@ -1,0 +1,27 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31521)
+
+===============================================
+Result: PASS
+
+ addpath('verification/ccm_frf_diagnostics_i2'); c=ccm_frf_diag_config(); p=ccm_frf_diag_parameters(c); q=load('results/ccm_frf_diagnostics_i2/cache/extent_long_raw_20260713_182935.mat','logsout'); o=Simulink.SimulationOutput; o.logsout=q.logsout; m=struct('load_A',50,'frequency_Hz',500,'amplitude_peak_A',1,'discard_cycles',5,'measure_cycles',128,'stop_time_s',0.2668016,'measure_start_s',0.0108,'measure_stop_s',0.2668,'logging_guard_s',1.6e-6,'input_sample_s',40e-9); o=ccm_frf_diag_postprocess(o," dynamic_reduced\,m,\OFFLINE_L50_F500_A1\,c,p,\C:/Users/zengruize/Documents/design/results/ccm_frf_diagnostics_i2/cache/offline_postsim_long_20260713_214132.mat\);
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+{����: �ַ���δ������ֹ��
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "allowlist_id": "ccm-frf-i2-convergence-legacy-20260713T232831+0800",
+  "immutable_notice": "One-time exact-hash attestation. These files did not contain embedded generation provenance and must never be generalized by filename, size, timestamp, or case_id alone.",
+  "origin": "LEGACY_ATTESTED",
+  "generation_provenance_embedded": false,
+  "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+  "legacy_signature_schema_version": 4,
+  "legacy_signature_json_sha256": "63c6a80ffbf5643fabaf16e84a57ac0346e6d2cf66e7e75d7cd3bbecf454bf86",
+  "formal_log": {
+    "path": "results/ccm_frf_diagnostics_i2/diagnostics_i2_stage_run_20260713_232831.log",
+    "sha256": "9f86bad1f173462799c943a6a961ce610efbc002ef870fdbdd99b580549da5db"
+  },
+  "frozen_contract": {
+    "stage": "convergence",
+    "mode": "dynamic_reduced",
+    "frequency_Hz": 500,
+    "amplitude_peak_A": 1,
+    "discard_cycles": 5,
+    "measure_cycles": 128,
+    "ton_count_max": 44,
+    "q_high_ticks": 46,
+    "min_off_ticks": 20,
+    "effective_min_q_low_ticks": 21,
+    "logic_sample_s": 4.166666666666667e-9,
+    "powergui_sample_s": 2e-9,
+    "maximum_step_s": 2e-9,
+    "code_logged_state_phase": 2,
+    "code_timestamp_correction_ticks": 2,
+    "code_registered_update_state_phase": 0
+  },
+  "numeric_sources": [
+    {
+      "path": "model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20"
+    },
+    {
+      "path": "model/init_four_phase_dcot.m",
+      "sha256": "e7ff640c3561e15cc3d53120464a2979963a716abdea31d3b5f293a6eb5ba1c8"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_config.m",
+      "sha256": "2be0195d8df6d70455b8efdc58078f9005c854d94d4a06afcd7a53c65de70011"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_parameters.m",
+      "sha256": "fa656207eb1458cdb4a435940d444e16f8264b2dad45cee93e77f20494f42400"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_prepare_model.m",
+      "sha256": "96cc7188e3478b5665a70d8ddba597e0db3f1e717d5b51950acec6b37d306620"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_make_input.m",
+      "sha256": "871e6317c08dec622fa2376d163641b6b079ecfa33eedb2cc4292940808bc4b3"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_series.m",
+      "sha256": "7fd4708c63bde61652e085f44e77f0b97a77969cc07d09ac150b79d0818bbd47"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_extract_code_trace.m",
+      "sha256": "44da5d0366286958678e11b2131727d5786bc3ea1d8dd3d07a0a7e9d72d0fde7"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_analyse_dynamic.m",
+      "sha256": "0b36f56f508c895f43f08ddf11db56a77c1074c351ca4ec598ea3425bf810ee0"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_harmonic_fit.m",
+      "sha256": "c1a2b7840bb2e6327682c83ed60f42859993044d8f11eed17734c4e3ae61a009"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_response_stats.m",
+      "sha256": "745075652aba5838ed092d8066dc9f8f368006955fdfd2db3979020bb9adac46"
+    },
+    {
+      "path": "verification/ccm_frf_diagnostics_i2/ccm_frf_diag_wrap_degrees.m",
+      "sha256": "d95f0b3f521749949edec873ff50894a7b319983b14a3f174ac1e2eced233b21"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "results/ccm_frf_diagnostics_i2/cache/postsim_artifacts/tpaf564a76_9be2_4f49_8615_f88a4054bcc9.mat",
+      "sha256": "d8b0e6287887c07d3e92537cbda635f05cc0979cc77b32768771062bf4e56e65",
+      "case_id": "L50_F500_A1",
+      "load_A": 50,
+      "frequency_Hz": 500,
+      "amplitude_peak_A": 1,
+      "discard_cycles": 5,
+      "measure_cycles": 128
+    },
+    {
+      "path": "results/ccm_frf_diagnostics_i2/cache/postsim_artifacts/tp4ab9e5f5_0a27_449f_8d4f_57df0b217ce2.mat",
+      "sha256": "9db4205202de224b88019afff33347263aecd00fe0a2bc9a54ece3cc167a0215",
+      "case_id": "L60_F500_A1",
+      "load_A": 60,
+      "frequency_Hz": 500,
+      "amplitude_peak_A": 1,
+      "discard_cycles": 5,
+      "measure_cycles": 128
+    },
+    {
+      "path": "results/ccm_frf_diagnostics_i2/cache/postsim_artifacts/tpafc88b20_e6ee_470c_b903_e75fe918b546.mat",
+      "sha256": "65a25e3f57062f578a657c2a639361b7692c4973447ea29f710d2557dd0669f5",
+      "case_id": "L80_F500_A1",
+      "load_A": 80,
+      "frequency_Hz": 500,
+      "amplitude_peak_A": 1,
+      "discard_cycles": 5,
+      "measure_cycles": 128
+    }
+  ]
+}

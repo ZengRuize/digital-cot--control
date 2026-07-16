@@ -22,3 +22,11 @@ VERSION text eol=lf
 *.png binary
 *.jpg binary
 *.wlf binary
+
+# Preserve generated CCM FRF i2 evidence byte-for-byte for SHA256 replay.
+results/ccm_frf_diagnostics_i2/** -text !eol
+results/ccm_frf_diagnostics_i2/*.csv binary
+results/ccm_frf_diagnostics_i2/**/*.csv binary
+results/ccm_frf_diagnostics_i2/SHA256SUMS.txt binary
+results/ccm_frf_diagnostics_i2/*.log binary
+results/ccm_frf_diagnostics_i2/**/*.log binary

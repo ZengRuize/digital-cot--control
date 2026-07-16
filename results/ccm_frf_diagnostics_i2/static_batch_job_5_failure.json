@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "job_id": 5,
+  "state": "finished",
+  "error_identifier": "FRFDiag:PostprocessArtifact",
+  "error_message": "Worker-side postprocess did not publish an artifact for C:\\Users\\zengruize\\Documents\\design\\results\\ccm_frf_diagnostics_i2\\cache\\sc\\41b0d46c4e08b70e\\STATIC_B50_L49.5_f5cae41af5c46c9d.",
+  "classification": "CHECKPOINT_PATH_PARSE_FAIL_AFTER_VALID_ARTIFACT_PUBLICATION",
+  "root_cause": "fileparts treated decimal case-ID suffix as an extension",
+  "published_content_addressed_artifact_count": 11,
+  "evidence_preserved": true,
+  "scientific_classification": "NOT_APPLICABLE"
+}

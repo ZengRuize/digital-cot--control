@@ -17,7 +17,7 @@
 # vmap work C:/Users/zengruize/Documents/design/sim/modelsim/work_equivalence
 # Modifying modelsim.ini
 # Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
-# Start time: 09:54:00 on Jul 13,2026
+# Start time: 09:39:59 on Jul 16,2026
 # vlog -sv -work work C:/Users/zengruize/Documents/design/rtl/dcot_state_5cycle.v C:/Users/zengruize/Documents/design/rtl/dcot_average_current_4phase.v C:/Users/zengruize/Documents/design/rtl/dcot_control_4phase.v C:/Users/zengruize/Documents/design/rtl/dcot_pulse_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_ton_gen.v C:/Users/zengruize/Documents/design/rtl/dcot_pwm_latch.v C:/Users/zengruize/Documents/design/rtl/dcot_4phase_top.v C:/Users/zengruize/Documents/design/rtl/dcot_4phase_cosim_wrapper.v C:/Users/zengruize/Documents/design/rtl/tb_dcot_equivalence.sv
 # -- Compiling module dcot_state_5cycle
 # -- Compiling module dcot_average_current_4phase
@@ -31,10 +31,10 @@
 #
 # Top level modules:
 # 	tb_dcot_equivalence
-# End time: 09:54:00 on Jul 13,2026, Elapsed time: 0:00:00
+# End time: 09:39:59 on Jul 16,2026, Elapsed time: 0:00:00
 # Errors: 0, Warnings: 0
 # vsim -quiet work.tb_dcot_equivalence "+CYCLES=12000" "+SEED=324508639" "+CSV=C:/Users/zengruize/Documents/design/results/rtl_equivalence_trace.csv" "+STATUS=C:/Users/zengruize/Documents/design/results/rtl_equivalence_status.txt"
-# Start time: 09:54:00 on Jul 13,2026
+# Start time: 09:39:59 on Jul 16,2026
 # ** Note: (vsim-3812) Design is being optimized...
 # //  ModelSim SE-64 10.6d Feb 24 2018
 # //
@@ -52,10 +52,10 @@
 # PASS tb_dcot_equivalence cycles=12000 random=11488 negative=10783 q_edges=29,29,30,30
 # Break at C:/Users/zengruize/Documents/design/rtl/tb_dcot_equivalence.sv line 325
 # Stopped at C:/Users/zengruize/Documents/design/rtl/tb_dcot_equivalence.sv line 325
-# file6cbc300
+# filedf13780
 # PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30
-# file6d4eab0
+# file6c89310
 # 0
 # 12001
-# End time: 09:54:02 on Jul 13,2026, Elapsed time: 0:00:02
+# End time: 09:40:01 on Jul 16,2026, Elapsed time: 0:00:02
 # Errors: 0, Warnings: 0

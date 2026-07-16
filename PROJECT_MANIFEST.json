@@ -25,7 +25,12 @@
     "theory_validation_runner": "verification/theory/run_theory_validation_all.m",
     "theory_validation_report": "results/theory_validation/THEORY_VALIDATION_REPORT.md",
     "theory_validation_summary": "results/theory_validation/theory_validation_summary.json",
-    "theory_validation_hash_manifest": "results/theory_validation/SHA256SUMS.txt"
+    "theory_validation_hash_manifest": "results/theory_validation/SHA256SUMS.txt",
+    "ccm_frf_diagnostics_i2_readme": "verification/ccm_frf_diagnostics_i2/README_CN.md",
+    "ccm_frf_diagnostics_i2_runner": "verification/ccm_frf_diagnostics_i2/run_ccm_frf_diagnostics_i2.m",
+    "ccm_frf_diagnostics_i2_report": "results/ccm_frf_diagnostics_i2/FRF_DIAGNOSTICS_REPORT.md",
+    "ccm_frf_diagnostics_i2_summary": "results/ccm_frf_diagnostics_i2/diagnostics_summary.json",
+    "ccm_frf_diagnostics_i2_hash_manifest": "results/ccm_frf_diagnostics_i2/SHA256SUMS.txt"
   },
   "source_references": {
     "digital_logic": "E:/Desktop/02_电源设计/8phase",
@@ -157,6 +162,77 @@
       "report": "results/theory_validation/THEORY_VALIDATION_REPORT.md",
       "summary": "results/theory_validation/theory_validation_summary.json",
       "sha256_manifest": "results/theory_validation/SHA256SUMS.txt"
+    }
+  },
+  "ccm_frf_diagnostics_i2": {
+    "branch": "research/ccm-frf-diagnostics-i2",
+    "repository_version": "1.0.1",
+    "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+    "released_model_and_rtl_are_frozen": true,
+    "historical_failure_evidence_is_immutable": true,
+    "frozen_semantics": {
+      "ton_count_max": 44,
+      "effective_q_high_ticks": 46,
+      "minimum_off_ticks_parameter": 20,
+      "effective_minimum_q_low_ticks": 21,
+      "powergui_sample_s": 2e-9
+    },
+    "diagnostic_scope": {
+      "states": ["PASS", "MODEL_FAIL", "INCONCLUSIVE"],
+      "loads_A": [50, 60, 80, 100],
+      "frequencies_Hz": [500, 1000, 2000],
+      "convergence_cycles": [32, 64, 128],
+      "amplitudes_peak_A": [0.25, 0.5, 1, 2, 4],
+      "static_offsets_A": [0.25, 0.5, 1, 2, 4],
+      "separate_acceptance_prefix_and_physical_model_limits": true,
+      "models": ["M0_fixed_Km", "M1_static_incremental_Km"]
+    },
+    "results": {
+      "execution_status": "PASS",
+      "scientific_state": "MODEL_FAIL_AT_PRIMARY_ELIGIBLE_POINTS",
+      "causality_evidence_state": "MISMATCH_REMAINS_WITH_CODE_QUANTIZATION_CONFOUNDING",
+      "convergence_128cycle_quality_pass": 6,
+      "convergence_128cycle_total": 12,
+      "amplitude_sweep_quality_pass": 25,
+      "amplitude_sweep_total": 60,
+      "amplitude_regions": {
+        "linear": 0,
+        "cross_code": 2,
+        "strong_nonlinear": 10,
+        "inconclusive": 48
+      },
+      "primary_acceptance_128cycle": {
+        "M0_pass_model_fail_inconclusive": [0, 1, 11],
+        "M1_pass_model_fail_inconclusive": [0, 0, 12]
+      },
+      "acceptance_prefix_limit_Hz": {
+        "M0": 0,
+        "M1": 0
+      },
+      "physical_model_limit": {
+        "M0": "NOT_ESTABLISHED",
+        "M1": "NOT_ESTABLISHED"
+      },
+      "first_scientific_failure": {
+        "source": "convergence_128_cycles",
+        "load_A": 50,
+        "frequency_Hz": 500,
+        "amplitude_peak_A": 1,
+        "M0_state": "MODEL_FAIL",
+        "M1_state": "INCONCLUSIVE"
+      },
+      "full_regression_pass": true,
+      "frequency_code_trace_deep_valid_cases": 60
+    },
+    "artifacts": {
+      "report": "results/ccm_frf_diagnostics_i2/FRF_DIAGNOSTICS_REPORT.md",
+      "summary": "results/ccm_frf_diagnostics_i2/diagnostics_summary.json",
+      "convergence": "results/ccm_frf_diagnostics_i2/frf_convergence.csv",
+      "amplitude_sweep": "results/ccm_frf_diagnostics_i2/frf_amplitude_sweep.csv",
+      "frequency_code_occupancy": "results/ccm_frf_diagnostics_i2/frequency_code_occupancy.csv",
+      "local_static_slope": "results/ccm_frf_diagnostics_i2/local_static_slope.csv",
+      "model_comparison": "results/ccm_frf_diagnostics_i2/model_comparison.csv",
+      "sha256_manifest": "results/ccm_frf_diagnostics_i2/SHA256SUMS.txt"
     }
   },
   "model_constraints": {

@@ -1,0 +1,40 @@
+JOB_ID=6
+STATE_BEFORE_CANCEL=running
+STATE_AFTER_CANCEL=finished
+PUBLISHED_ARTIFACTS_BEFORE_CANCEL=3
+DIARY_BEFORE_CANCEL_BEGIN
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L46 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L46_9a77f6d60d2c86f5
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L48 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L48_319d5d3ee0b96206
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L49 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L49_11ca63eab783ca21
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L49.5 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L49.5_f5cae41af5c46c9d
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L49.75 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L49.75_72492dcca34f2593
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L50 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L50_45699e5e60241e43
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L50.25 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L50.25_94c9bb1a26f491ac
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L50.5 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L50.5_19456956973808a5
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L51 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L51_e8e7a86942c6d3ea
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L52 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L52_1288fcbf8e929595
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L54 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L54_6e69fb76624a2b8e
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+STATIC_SLOPE_SIM_START base_A=50 missing_loads=[46 48 49 49.5 49.75 50 50.25 50.5 51 52 54] checkpoint_reused=0/11
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+
+DIARY_BEFORE_CANCEL_END
+DIARY_AFTER_CANCEL_BEGIN
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L46 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L46_9a77f6d60d2c86f5
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L48 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L48_319d5d3ee0b96206
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L49 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L49_11ca63eab783ca21
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L49.5 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L49.5_f5cae41af5c46c9d
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L49.75 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L49.75_72492dcca34f2593
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L50 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L50_45699e5e60241e43
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L50.25 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L50.25_94c9bb1a26f491ac
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L50.5 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L50.5_19456956973808a5
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L51 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L51_e8e7a86942c6d3ea
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L52 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L52_1288fcbf8e929595
+STATIC_SLOPE_CASE_MISS case=STATIC_B50_L54 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\sc\b1384fbbabbad4c4\STATIC_B50_L54_6e69fb76624a2b8e
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+STATIC_SLOPE_SIM_START base_A=50 missing_loads=[46 48 49 49.5 49.75 50 50.25 50.5 51 52 54] checkpoint_reused=0/11
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+
+DIARY_AFTER_CANCEL_END

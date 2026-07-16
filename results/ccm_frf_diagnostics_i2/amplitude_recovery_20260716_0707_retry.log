@@ -1,0 +1,124 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+FRF_AMPLITUDE_CASE_HIT case=L50_F500_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F500_A0.25_041a32d536f1fd10.ecbb5354ec889b0af83b0322596f4d0f402f37c2aced50662c698b9af3b814c0.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F500_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F500_A0.25_101dc2337b11a3b1.e4bc1ebdc111835528ec8ff8f80ab6ed93d07f3772d6e36fe2b6d8d538ed1a26.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F500_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F500_A0.25_d551cd9cfb425445.f834cc8e205c4f841407f650a136c4d647a8d91e132d0def5595dfe89218ecec.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F500_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F500_A0.25_a4d4dd52e3fd4494.92f96d2dc423fce251c26431ac808d84ae38e2a8970a19e1f9003c9adf7eaca7.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=500 amplitude_A=0.25 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\a73a518dc67672e0\F500_A0_25.e116cff0e5a640d49fbde00f3eef306ba44ae8921c2016ff7a48ec8b0e6203de.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F500_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F500_A0.5_ccae8fb1dcbb4ac5.20232fe0e2d11af5ca2a169bf8658214afe51b03b88c1361834bfaf114f68d78.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F500_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F500_A0.5_4dc1aa2cf90164a2.8356e52eefbb0e92b1ffe075def407cb2a8003f1b7bdacbfd9ae67e3f5c12999.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F500_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F500_A0.5_653bd935167353a1.a62a56cc7d05848c4c8c74a664f225c97122fde2a0480b384b498a9b3a328d9f.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F500_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F500_A0.5_498204fd98850866.23aa2419c6ea8eb34aa3e91df93d86756daf11c014f00d8427e2c9e87a5f91f1.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=500 amplitude_A=0.5 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\74b844c38493aa76\F500_A0_5.bd6910b2936f1fe7e108ff98cb4ad3fc0507698daa768264c55b82d239ca0678.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F500_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F500_A1_a4d604287de6b6bf.5d4cc0b78abf879595ce5b318653353d185e54ae459c14358d0e5b5278b6aca2.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F500_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F500_A1_7b706c855f28c548.5fb085934b8e2ab37df91d349f769c93b7d65313fb6e213792ee334029c36c13.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F500_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F500_A1_120447fee4a6d2d3.6bd59797f3f782b4119d3c2db154fba95301aadc8c322cf7c729318140adc7d5.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F500_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F500_A1_22a7ce87aadf66fd.e766e303f89b3189b45869381ce32b545c52a15294e602457ca6ac1e44dcf8e0.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=500 amplitude_A=1 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\279f1412d1c64704\F500_A1.bc54f604c8f1b924f89d512268f9fa3dc8606a61a1c979b9c425966e00b45ed8.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F500_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F500_A2_1d2a6900d4464b82.a7aee331386dfd2dddac4cbc058af80f0ac52fc57b28f7d59e9653343004ada1.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F500_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F500_A2_6629335ad27b9f7f.3647c45d805c09635560f83c01778d089f03a2d37d5f47731778cff6b504e545.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F500_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F500_A2_fd0605b231cacf94.877c344b88383432de4f1de36a1d5ca418c4365f67ed2030a57f37c8de9df927.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F500_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F500_A2_433fb2e0e9038ad1.eaac95ac95593150264aed73a305ad194025b0a31d6c8db72288b40e0e436ff7.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=500 amplitude_A=2 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\cc0cf2644d83ada2\F500_A2.6e41a7f93fa64be628673363d5c7364688ee8ce923c6673a251a1b22a11c1102.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F500_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F500_A4_5a52cbb322dee8b0.fb95ce2f2430fe57dd71f64d2141fd3126732e232c5d3861e7638ba67b3bbbf0.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F500_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F500_A4_6cecd26aff08db24.0e0dc0c9f86abb521f1a1fb2e7bb23ce5bfd5d24d267225506c707847ec254f8.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F500_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F500_A4_8b3468488e6cf5ed.de313dbbd5c54393000b25c00cebd36255546c1d8720fd13456c91c15397f76c.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F500_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F500_A4_38b82e8b220fed4c.b9977600324e089ab6b26c5fef07b36740ee5de3724be6ad98ab2ea1f1102465.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=500 amplitude_A=4 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\babd959ea5645949\F500_A4.281440eeff7067c4d8f681be73b42666d0769fbab879bf765ef52e69afeacd88.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F1000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F1000_A0.25_b54dd32a9a588d30.1b07f6be36d9577d1d7ba6965181110c6e0940455ac599d0143387e71218feae.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F1000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F1000_A0.25_196c63ecab975c2d.9dc40a2db5987cee3055fa497b2ddbf8215f710eb94207a223562d612f626e98.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F1000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F1000_A0.25_8487326a3b56e7c7.285f76581500fa1a534e122136a0377cde30d1bad6e3964d180db45f6844383a.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F1000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F1000_A0.25_15aee3a33a025ee1.bdcc0d57a05932df83d473cfc56616ba164ef54b327a53c9b6c62631078777ce.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=1000 amplitude_A=0.25 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\ab27c27d9ed47428\F1000_A0_25.63b5e523052e6cbbb024b5886506584b133842a4742f2cab08e9821643a8c4b5.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F1000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F1000_A0.5_00327a745f6f1571.2019751e8fa7bd57e42656e2cabc1598ebfea66ae43c79b92c2be1e4dbc61977.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F1000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F1000_A0.5_89a2b90df5544500.cabf2743b599d0ef17085371d3d2467e0f1bb140bc7d1069b8cafcd67081b6bf.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F1000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F1000_A0.5_75ee1c1991b67b4b.d4d174d8113acae146e127ebc74c830c8bcf4ddfc64c75882d8e478bb218148c.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F1000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F1000_A0.5_b1b3f6c7216161db.19169f88dffc74a255e92cf50cc29811c9119bfc3843c80ec3555d3f3f51859f.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=1000 amplitude_A=0.5 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\25f5b4ebc1fd14b4\F1000_A0_5.1b1d78bcbeafafbbb20d4fc1486caf6689107982d2d8a61082630845fa255ed3.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F1000_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F1000_A1_ba242db7af90388a.bf683e03b5bd9c9299d7ad00f5c051366c640add35e808aa7cec355310574a34.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F1000_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F1000_A1_83d90bdf6ca6c6cd.a506f948ce13dcaa70bf44d3ebbddf13eede97706b8a0cb2a6bc0380e0ce048d.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F1000_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F1000_A1_8048da1f6848244f.d8f1a71a0e65cabaf634cc779fc8374e8cacf33f48533a51c6ec8e42554d77a8.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F1000_A1 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F1000_A1_13111ae9f8ccb568.f1514d096fefe3b333c654b409dace9b63506086e04394efb58a54574b85eb11.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=1000 amplitude_A=1 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\e3e192a55f383dc2\F1000_A1.0433f188174848685a234d681f00982ee02fd9657b5509a65b54ff02111c949a.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F1000_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F1000_A2_70f95b4cd8bb3dcd.165fb4a9b26bf7e2de9b9295c199fe2754dfc219502204fa4bedc354842c1756.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F1000_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F1000_A2_00d288788690001f.4ef0ed4c038813b9b9776f09209825b6d83a872d1746e7819fab69b0e0e5c5f2.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F1000_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F1000_A2_5358b74444ddffb3.236feb70cac74368ae27b7ffe73b89dc2cabc216e6ee98a1b3204b6582a69d04.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F1000_A2 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F1000_A2_f5a5e4d5af31ef67.d82ec900f62d13d41d637f433f989f43baf5e61dbde05a7fe982b82080b4e5c3.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=1000 amplitude_A=2 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\7b242eeb22ff78d0\F1000_A2.ba04bab49092631ef30852df5f05157c9d38037857838573fe76914e29e73c1c.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F1000_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F1000_A4_0d509148ae287850.ca9650f5d123dbd3c1717aeda0703b326b5927c154673f6ffc158940cd997f5d.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F1000_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F1000_A4_1c73bcbe9f59ed3c.87a569f757522688cc7b967ba9f83095879f0c9cdf6c13cadf1f8e972c0dfb97.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F1000_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F1000_A4_f1b4be4b6287bc69.fb49af382c9b17792f233ff6f7453f7e0973c003d52ebdf973461142caa3e5fa.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F1000_A4 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F1000_A4_011e90e6d5b27cfc.9c06e1bb42416d8f1d2f0217f7826cac33e492441992c75e4f73cd626109bf39.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=1000 amplitude_A=4 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\d7d4adc2d7ec8566\F1000_A4.d2b89827513fdf302ffc892d98c612d4372ac1523bc126fc3b547ca713e91205.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F2000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A0.25_fa32192c632cdde1.830ef8c11d5accfdb5bd1a930bc6c121ecc7877911930e7108dffd9665f312b8.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F2000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A0.25_799cbfd2f67293f6.11c4034f6b8517934325b740a8ea474a0714733793c941cfb66f9f00b5f8d1a8.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F2000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A0.25_e638ec22c7f59c54.a3854167529215ec6f9274fdf8efbd497689da87ffa16ab8c880faa6458e4316.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F2000_A0.25 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A0.25_a8b41cf796661ca9.8463b4d28395c44262a657b6829276fc311b8c7a612bd02b3f6f5c2db054d57f.mat
+FRF_AMPLITUDE_AGGREGATE_HIT f_Hz=2000 amplitude_A=0.25 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\f7a796504f5e9b22\F2000_A0_25.7bea6b002ce398d92b6098352ac93446cf04a02ff6e78f47d5c55d501a0aa815.mat
+FRF_AMPLITUDE_CASE_HIT case=L50_F2000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A0.5_2990abfbe2c3a840.8c0dbe85c59856dd3852dc44a8d54d5f3eec6b78145ad6838e1eaaf243ca24a1.mat
+FRF_AMPLITUDE_CASE_HIT case=L60_F2000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A0.5_1c67157c999c160e.50bca4ea1113770f11e5f349c56f8c57081128cdbb0daf12572905b1253719da.mat
+FRF_AMPLITUDE_CASE_HIT case=L80_F2000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A0.5_3746cabe672bf009.6b605786615f19ba1108eaa2326cfb5594492edc794bd0216df60d48ac94506d.mat
+FRF_AMPLITUDE_CASE_HIT case=L100_F2000_A0.5 source=GENERATED path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A0.5_e90dd6beda163bdf.f2f7785f67c68001819704ddb9cc891947cd92a7fa6c1a65e8c982313a755784.mat
+FRF_AMPLITUDE_AGGREGATE_PUBLISHED f_Hz=2000 amplitude_A=0.5 elapsed_s=0.000 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\1aa401525b7837ef\F2000_A0_5.2a9471a148750977d4b70e1071aba9a6938276275e70b1dc4533c8e5b6627875.mat
+FRF_AMPLITUDE_CASE_MISS case=L50_F2000_A1 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A1_1aa73d630095169f
+FRF_AMPLITUDE_CASE_MISS case=L60_F2000_A1 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A1_ad7ca18205e4574e
+FRF_AMPLITUDE_CASE_MISS case=L80_F2000_A1 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A1_90d9a76c02fcaef4
+FRF_AMPLITUDE_CASE_MISS case=L100_F2000_A1 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A1_1c33359d8ae21b6d
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+FRF_AMPLITUDE_SIM_START f_Hz=2000 amplitude_A=1 missing_loads=[50 60 80 100] checkpoint_reused=0/4
+正在使用 'Processes' 配置文件启动并行池(parpool)...
+保留 ID 为 1 的作业，因为它们包含崩溃转储文件。
+您可以使用 'delete(myCluster.Jobs)' 来删除使用配置文件 Processes 创建的所有作业。要创建 'myCluster'，请使用 'myCluster = parcluster('Processes')'。
+已连接到具有 2 个工作进程的并行池。
+FRF_AMPLITUDE_CASE_PUBLISHED case=L50_F2000_A1 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A1_1aa73d630095169f.239f3d9454beddf13a81115c4ba101e90d40da8dab2a99c278beb6640b208232.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L60_F2000_A1 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A1_ad7ca18205e4574e.93f2c0427beb0b9d15e7158188c2dd2c5c6c6e997559da8aa3d22df257297474.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L80_F2000_A1 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A1_90d9a76c02fcaef4.be035a7a4bd28d385ecc4c961201923894ec709b12fd3d53ac7a4a087f88c2ec.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L100_F2000_A1 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A1_1c33359d8ae21b6d.71ab6de08ca627a7bd092607ab2842e668c7a98b0cd2cb16c662bada3944f264.mat
+FRF_AMPLITUDE_AGGREGATE_PUBLISHED f_Hz=2000 amplitude_A=1 elapsed_s=1793.344 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\d160b86f1fc8b1cd\F2000_A1.cb051cb52f7a6f423eac9720dc3c830385a046e27493883f9980400c35729fb1.mat
+FRF_AMPLITUDE_CASE_MISS case=L50_F2000_A2 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A2_526982004ed3eb16
+FRF_AMPLITUDE_CASE_MISS case=L60_F2000_A2 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A2_c55f4c3b4689dac0
+FRF_AMPLITUDE_CASE_MISS case=L80_F2000_A2 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A2_58b43d353283c90d
+FRF_AMPLITUDE_CASE_MISS case=L100_F2000_A2 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A2_74bda24513bf747a
+FRF_AMPLITUDE_SIM_START f_Hz=2000 amplitude_A=2 missing_loads=[50 60 80 100] checkpoint_reused=0/4
+[警告: 已附加的文件将被忽略。要查看附加了哪些文件，请查看并行池的 'AttachedFiles' 属性。] 
+FRF_AMPLITUDE_CASE_PUBLISHED case=L50_F2000_A2 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A2_526982004ed3eb16.9c1901c0c590a77c739446f5cea4c9613f50224455c29e456ebaccf5ec656774.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L60_F2000_A2 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A2_c55f4c3b4689dac0.4388e42d140ca002fe7ceb7d7b0d0774a5e52a7e066ea172afe0d9a6d242644f.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L80_F2000_A2 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A2_58b43d353283c90d.6e90c48cc1df87c9f783f8dd91ad57113e8b1890f005084cceecef5e84a297dd.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L100_F2000_A2 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A2_74bda24513bf747a.4ee1b8830720b0bee9e8bfd74957705b17cdb122b62d6cd1793a979379d82f69.mat
+FRF_AMPLITUDE_AGGREGATE_PUBLISHED f_Hz=2000 amplitude_A=2 elapsed_s=1660.439 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\ec4c5591e0e15ad6\F2000_A2.8a1ae4c89558a562aed5a42077cb6af77ed0702c0caa7dbb444a0ec7d332978b.mat
+FRF_AMPLITUDE_CASE_MISS case=L50_F2000_A4 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A4_510012aee97b1b29
+FRF_AMPLITUDE_CASE_MISS case=L60_F2000_A4 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A4_d5ba83df7812bf53
+FRF_AMPLITUDE_CASE_MISS case=L80_F2000_A4 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A4_665dfbaf934d0297
+FRF_AMPLITUDE_CASE_MISS case=L100_F2000_A4 target=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A4_8cda3fe20ba36caf
+FRF_AMPLITUDE_SIM_START f_Hz=2000 amplitude_A=4 missing_loads=[50 60 80 100] checkpoint_reused=0/4
+[警告: 已附加的文件将被忽略。要查看附加了哪些文件，请查看并行池的 'AttachedFiles' 属性。] 
+FRF_AMPLITUDE_CASE_PUBLISHED case=L50_F2000_A4 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L50_F2000_A4_510012aee97b1b29.3d88fccb82aa1d45a7d65aabf640ac61bd897ac944bf6a2a28a8c06debdc66ae.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L60_F2000_A4 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L60_F2000_A4_d5ba83df7812bf53.00d4229f1d53d9d11aea5626a59102a5055378b147078cc70ffa6e2bb31350a9.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L80_F2000_A4 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L80_F2000_A4_665dfbaf934d0297.4688edc6d73ff22aa6c71a2fad70b49750b91430e1c53802a468dec3abd4573b.mat
+FRF_AMPLITUDE_CASE_PUBLISHED case=L100_F2000_A4 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\ac\c9f4220353a6c631\L100_F2000_A4_8cda3fe20ba36caf.8bb1ce46408f9e801fc0268527c17d0cde10466562a138dbda7a071e549b5d72.mat
+FRF_AMPLITUDE_AGGREGATE_PUBLISHED f_Hz=2000 amplitude_A=4 elapsed_s=1692.794 path=C:\Users\zengruize\Documents\design\results\ccm_frf_diagnostics_i2\cache\aa\e5fd90937f8d43f4\F2000_A4.c9558915b0526915ceb89fc88be989e0fcd25d9bd38e43d0477f096f627490f9.mat
+FRF_AMPLITUDE_SWEEP_PASS=1
+FRF_AMPLITUDE_QUALITY_PASS=25/60
+FRF_FREQUENCY_CODE_EVENT_COUNT=1243292
+使用 'Processes' 配置文件的并行池正在关闭。

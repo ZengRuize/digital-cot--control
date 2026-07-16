@@ -2,9 +2,30 @@
 
 本项目采用 [语义化版本](https://semver.org/lang/zh-CN/) 管理发布版本。
 
-## [未发布] - research/theory-validation-i1
+## [未发布]
 
-### 研究验证
+### research/ccm-frf-diagnostics-i2
+
+- 基于提交 `b5b3fc1` 增加 CCM FRF i2 诊断套件，将结果严格区分为
+  `PASS`、`MODEL_FAIL` 与 `INCONCLUSIVE`，数据质量失败不用于宣布模型失效。
+- 增加 50/60/80/100 A、0.5/1/2 kHz 的 32/64/128 周期低频收敛诊断，
+  同时使用命令负载和实测物理负载计算 FRF。
+- 增加 0.25/0.5/1/2/4 A peak 扰动扫描、逐 S4 `u[k]`/`M[k]`、频率码
+  占用率、事件间隔、THD、coherence、置信区间和响应比例性证据。
+- 增加静态局部差分输出阻抗及 M0 固定 Km、M1 独立静态增量 Km 比较，
+  分别报告 acceptance-prefix limit 与 physical-model limit。
+- 最终执行 `PASS`，科学结论为 `MODEL_FAIL_AT_PRIMARY_ELIGIBLE_POINTS`：
+  128 周期低频点质量合格 6/12，幅值扫描质量合格 25/60；主验收 M0 为
+  `0/1/11`（PASS/MODEL_FAIL/INCONCLUSIVE），M1 为 `0/0/12`。
+- M0/M1 acceptance-prefix limit 均为 0 Hz，physical-model limit 均未建立；
+  当前因果证据为 `MISMATCH_REMAINS_WITH_CODE_QUANTIZATION_CONFOUNDING`，
+  不把频率码量化或连续模型结构单独宣告为已证实根因。
+- 最终 `FULL_REGRESSION_PASS=1`，12 路原生/RTL、联合仿真、闭环 Q/内部
+  状态、Vout 与相电流差异继续为 0。
+- 失败和资源保护日志保持可追溯；`model/`、`rtl/`、46/21 拍语义、
+  功率级参数及 `VERSION=1.0.1` 保持不变。
+
+### research/theory-validation-i1
 
 - 在 `v1.0.1` 代码与 `v1.0.0` 模型证据基线上增加八项理论验证套件。
 - 冻结 `TON_COUNT_MAX=44→实际 Q 高 46 拍` 与

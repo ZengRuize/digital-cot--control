@@ -1,0 +1,29 @@
+CCM FRF diagnostics i2 - final trace-audit contract failure evidence
+Failure local: 2026-07-16 09:28:10 +08:00
+Invocation: run_ccm_frf_diagnostics_i2('RunDiagnostics',false)
+Error identifier: FRFDiag:FinalStatus
+
+Passed before the final assertion:
+- Diagnostic execution status: PASS
+- Scientific state: MODEL_FAIL_AT_PRIMARY_ELIGIBLE_POINTS
+- Frozen model/RTL and Git audit: PASS
+- Final full regression: PASS
+- Pre-report and final SHA256 verification: PASS
+
+Failed factor:
+- required_outputs_present=false
+- frequency_code_traces/*.mat=false
+- 60/60 files failed only schema_v4
+- every other per-file trace gate passed 60/60
+
+Direct MAT inspection:
+- updateTrace.schema_version = uint32(4)
+- traceSignature.schema_version = double(5)
+
+Root cause and disposition:
+The audit conflated the trace payload schema with the independently versioned
+content-addressed signature schema. The payload remains v4; the current frozen
+signature contract is v5. The audit will retain the v4 payload requirement and
+compare the signature version against signatureBase.schema_version. No trace,
+simulation result, scientific classification, acceptance threshold, released
+model, or RTL is changed.

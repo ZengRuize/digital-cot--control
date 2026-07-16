@@ -1,0 +1,38 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31521)
+
+===============================================
+Result: PASS
+
+FRF_DIAGNOSTICS_FROZEN_MODEL_RTL_PRE_DIAGNOSTIC=1
+FRF_DIAGNOSTICS_FROZEN_HISTORICAL_CCM_FRF_PRE_DIAGNOSTIC=1
+FRF_DIAGNOSTICS_STAGE=A_THREE_STATE
+FRF_THREE_STATE_PASS=1
+FRF_THREE_STATE_MODEL_FAIL_COUNT=0
+FRF_THREE_STATE_INCONCLUSIVE_COUNT=40
+FRF_ACCEPTANCE_PREFIX_LIMIT_KHZ=0
+FRF_PHYSICAL_MODEL_LIMIT_STATUS=NOT_ESTABLISHED
+FRF_DIAGNOSTICS_STAGE=B_CONVERGENCE_128
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+FRF_CONVERGENCE_SIM_START f_Hz=500 loads=[50 60 80 100] measure_cycles=128
+����ʹ�� 'Processes' �����ļ��������г�(parpool)...
+���� ID Ϊ 1 ����ҵ����Ϊ���ǰ�������ת���ļ���
+������ʹ�� 'delete(myCluster.Jobs)' ��ɾ��ʹ�������ļ� Processes ������������ҵ��Ҫ���� 'myCluster'����ʹ�� 'myCluster = parcluster('Processes')'��
+�����ӵ����� 2 ���������̵Ĳ��гء�

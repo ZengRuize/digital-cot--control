@@ -1,0 +1,8 @@
+JOB_ID=3
+STATE=finished
+TASK_STATE=finished
+ERROR_IDENTIFIER=MATLAB:run:FileNotFound
+ERROR_MESSAGE=未找到 C:\Users\zengruize\AppData\Local\Temp\82c1-100e-1f9c-9d89\model\init_four_phase_dcot.m。
+DIARY_BEGIN
+
+DIARY_END

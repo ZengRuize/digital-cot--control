@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "job_id": 3,
+  "state": "finished",
+  "error_identifier": "MATLAB:run:FileNotFound",
+  "error_message": "未找到 C:\\Users\\zengruize\\AppData\\Local\\Temp\\82c1-100e-1f9c-9d89\\model\\init_four_phase_dcot.m。",
+  "classification": "STARTUP_ENVIRONMENT_FAIL_BEFORE_SIMULATION",
+  "evidence_preserved": true
+}

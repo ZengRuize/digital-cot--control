@@ -10,6 +10,29 @@ validation layer while keeping the released RTL/models and the actual
 Six theory checks pass; the completed 40-point CCM FRF check reports a
 scientific FAIL from 0.5 kHz, while the final release regression remains PASS.
 
+The `research/ccm-frf-diagnostics-i2` branch adds a non-invasive diagnostic
+layer for that CCM FRF result. It separates `PASS`, `MODEL_FAIL`, and
+`INCONCLUSIVE`; reports acceptance-prefix and physical-model limits
+independently; and adds 32/64/128-cycle convergence, five-amplitude frequency
+code analysis, local static slopes, and M0/M1 comparison. The released
+`model/` and `rtl/` trees remain frozen to commit `b5b3fc1`. Reproduction and
+result indexing are under
+[`verification/ccm_frf_diagnostics_i2/`](verification/ccm_frf_diagnostics_i2/),
+with final evidence under `results/ccm_frf_diagnostics_i2/`.
+
+The i2 workflow completes with execution **PASS** and scientific state
+`MODEL_FAIL_AT_PRIMARY_ELIGIBLE_POINTS`. At 128 cycles, 6/12 low-frequency
+points meet the fixed data-quality gates. The amplitude sweep has 25/60
+quality-qualified points (`LINEAR=0`, `CROSS_CODE=2`,
+`STRONG_NONLINEAR=10`, with 48 total `INCONCLUSIVE` conditions). M0 has one
+`MODEL_FAIL` among the 12 primary acceptance points; all 12 M1 primary points
+remain `INCONCLUSIVE`. The acceptance-prefix limit is 0 Hz for both models,
+and neither physical-model limit is established. This does not isolate code
+quantization as the sole cause: the final causal state is
+`MISMATCH_REMAINS_WITH_CODE_QUANTIZATION_CONFOUNDING`. The release regression
+still reports `FULL_REGRESSION_PASS=1` with zero native/RTL and closed-loop A/B
+mismatch.
+
 ## Web / GPT research entry points
 
 1. [PROJECT_MANIFEST.json](PROJECT_MANIFEST.json) — machine-readable parameters, artifacts, results, constraints, and next research topics.
@@ -18,6 +41,7 @@ scientific FAIL from 0.5 kHz, while the final release regression remains PASS.
 4. [CHANGELOG.md](CHANGELOG.md) — semantic version history.
 5. [SHA256SUMS.txt](results/equivalence/SHA256SUMS.txt) — release artifact integrity.
 6. [Theory validation index (Chinese)](verification/theory/README_CN.md) — Q timing, event/slot/area proofs, mode boundary, DCM charge, and CCM FRF; aggregate evidence is under `results/theory_validation/`.
+7. [CCM FRF diagnostics i2 index (Chinese)](verification/ccm_frf_diagnostics_i2/README_CN.md) — tri-state classification, convergence, frequency-code occupancy, local static slopes, and M0/M1 comparison.
 
 ## Primary models
 
