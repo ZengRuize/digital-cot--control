@@ -1,0 +1,398 @@
+{
+  "schema_version": "1.1",
+  "audit_id": "transient_event_charge_i3_a0",
+  "phase": "A0_BASELINE_AND_TRACEABILITY_AUDIT",
+  "generated_at": "2026-07-16T14:32:10+08:00",
+  "finished_at": "2026-07-16T14:32:14+08:00",
+  "generation_model_baseline": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+  "i2_evidence_commit": "250850a9b45374a399371c41f46d411525c039d5",
+  "i3_start_commit": "250850a9b45374a399371c41f46d411525c039d5",
+  "i3_evidence_commit": "PENDING_FINAL_COMMIT",
+  "pass": true,
+  "execution_status": "PASS",
+  "scientific_state": "NOT_RUN_DUE_TO_GATE",
+  "first_failure": "",
+  "lifecycle_state": "FINAL",
+  "expected_branch": "research/transient-event-charge-i3",
+  "current_branch": "research/transient-event-charge-i3",
+  "current_head": "250850a9b45374a399371c41f46d411525c039d5",
+  "branch_matches": true,
+  "current_head_equals_start_commit": true,
+  "start_commit_is_ancestor": true,
+  "frozen_semantics": {
+    "TON_COUNT_MAX": 44,
+    "registered_q_high_ticks": 46,
+    "MIN_OFF_TICKS": 20,
+    "minimum_q_low_ticks": 21,
+    "powergui_sample_s": 2E-9,
+    "maximum_step_s": 2E-9
+  },
+  "automation": {
+    "id": "transient-event-charge-i3",
+    "creation_recorded": true,
+    "lifecycle_state_at_a0": "CREATED"
+  },
+  "worktree_isolation": {
+    "original_workspace": "C:\\Users\\zengruize\\Documents\\design",
+    "audit_workspace": "C:\\Users\\zengruize\\Documents\\design_i3",
+    "protected_user_file": "model/four_phase_dcot.slx",
+    "original_worktree_hash_expected": "1bf2e33b82bd74b7c6a777c0d195632de03a7672",
+    "generation_baseline_blob_hash_expected": "9b4adecbeb0677ee185986c6d29e8f0399962565",
+    "reason": "The original workspace contains a user modification to model/four_phase_dcot.slx; i3 uses the design_i3 worktree and must not modify or restore the original file.",
+    "original_file_touched_by_i3": false,
+    "original_worktree_hash_observed": "1bf2e33b82bd74b7c6a777c0d195632de03a7672",
+    "generation_baseline_blob_hash_observed": "9b4adecbeb0677ee185986c6d29e8f0399962565",
+    "original_hash_command_exit_code": 0,
+    "baseline_hash_command_exit_code": 0,
+    "original_worktree_hash_matches": true,
+    "generation_baseline_blob_hash_matches": true,
+    "pass": true
+  },
+  "protected_scopes": [
+    {
+      "id": "release_model_and_rtl",
+      "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+      "paths": [
+        "model",
+        "rtl"
+      ],
+      "coverage": [
+        "committed_tracked",
+        "baseline_to_worktree_tracked",
+        "staged",
+        "unstaged",
+        "untracked"
+      ],
+      "commands": {
+        "committed": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2 HEAD -- \"model\" \"rtl\"",
+        "baseline_to_worktree": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2 -- \"model\" \"rtl\"",
+        "staged": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --cached --name-only -- \"model\" \"rtl\"",
+        "unstaged": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only -- \"model\" \"rtl\"",
+        "untracked": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" ls-files --others --exclude-standard -- \"model\" \"rtl\""
+      },
+      "command_exit_codes": {
+        "committed": 0,
+        "baseline_to_worktree": 0,
+        "staged": 0,
+        "unstaged": 0,
+        "untracked": 0
+      },
+      "changed_files": {
+        "committed_tracked": [],
+        "baseline_to_worktree_tracked": [],
+        "staged": [],
+        "unstaged": [],
+        "untracked": []
+      },
+      "all_changed_files": [],
+      "pass": true,
+      "first_failure": ""
+    },
+    {
+      "id": "theory_validation_evidence",
+      "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+      "paths": [
+        "results/theory_validation"
+      ],
+      "coverage": [
+        "committed_tracked",
+        "baseline_to_worktree_tracked",
+        "staged",
+        "unstaged",
+        "untracked"
+      ],
+      "commands": {
+        "committed": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2 HEAD -- \"results/theory_validation\"",
+        "baseline_to_worktree": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2 -- \"results/theory_validation\"",
+        "staged": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --cached --name-only -- \"results/theory_validation\"",
+        "unstaged": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only -- \"results/theory_validation\"",
+        "untracked": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" ls-files --others --exclude-standard -- \"results/theory_validation\""
+      },
+      "command_exit_codes": {
+        "committed": 0,
+        "baseline_to_worktree": 0,
+        "staged": 0,
+        "unstaged": 0,
+        "untracked": 0
+      },
+      "changed_files": {
+        "committed_tracked": [],
+        "baseline_to_worktree_tracked": [],
+        "staged": [],
+        "unstaged": [],
+        "untracked": []
+      },
+      "all_changed_files": [],
+      "pass": true,
+      "first_failure": ""
+    },
+    {
+      "id": "ccm_frf_diagnostics_i2_evidence",
+      "baseline_commit": "250850a9b45374a399371c41f46d411525c039d5",
+      "paths": [
+        "results/ccm_frf_diagnostics_i2"
+      ],
+      "coverage": [
+        "committed_tracked",
+        "baseline_to_worktree_tracked",
+        "staged",
+        "unstaged",
+        "untracked"
+      ],
+      "commands": {
+        "committed": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only 250850a9b45374a399371c41f46d411525c039d5 HEAD -- \"results/ccm_frf_diagnostics_i2\"",
+        "baseline_to_worktree": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only 250850a9b45374a399371c41f46d411525c039d5 -- \"results/ccm_frf_diagnostics_i2\"",
+        "staged": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --cached --name-only -- \"results/ccm_frf_diagnostics_i2\"",
+        "unstaged": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" diff --name-only -- \"results/ccm_frf_diagnostics_i2\"",
+        "untracked": "git -C \"C:\\Users\\zengruize\\Documents\\design_i3\" ls-files --others --exclude-standard -- \"results/ccm_frf_diagnostics_i2\""
+      },
+      "command_exit_codes": {
+        "committed": 0,
+        "baseline_to_worktree": 0,
+        "staged": 0,
+        "unstaged": 0,
+        "untracked": 0
+      },
+      "changed_files": {
+        "committed_tracked": [],
+        "baseline_to_worktree_tracked": [],
+        "staged": [],
+        "unstaged": [],
+        "untracked": []
+      },
+      "all_changed_files": [],
+      "pass": true,
+      "first_failure": ""
+    }
+  ],
+  "protected_trees_pass": true,
+  "regression": {
+    "pass": true,
+    "latest_log": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+    "selection": {
+      "rule": "if any run-id filename exists, ignore every legacy log; sort run-id candidates by UTC token and full run-id descending; filesystem mtime is not used",
+      "candidate_count": 4,
+      "new_format_candidate_count": 2,
+      "eligible_candidate_count": 2,
+      "legacy_ignored": true,
+      "legacy_ignored_count": 2,
+      "selected_filename": "a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "selected_format": "RUN_ID",
+      "selected_sort_key": "20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231",
+      "all_candidate_filenames": [
+        "a0_full_regression_20260716T0614108825930Z_c39340fd6922490e9d77628d3b5cacb0.log",
+        "a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+        "a0_full_regression_20260716_124840.log",
+        "a0_full_regression_20260716_132511_026.log"
+      ],
+      "eligible_candidate_filenames": [
+        "a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+        "a0_full_regression_20260716T0614108825930Z_c39340fd6922490e9d77628d3b5cacb0.log"
+      ]
+    },
+    "metrics": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "AB_MAX_DI_A": 0,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+      "A0_AB_METRICS_JSON_FRESH": 1,
+      "A0_AB_METRICS_JSON_BOUND": 1,
+      "A0_LOG_FALLBACK": 0,
+      "A0_FULL_REGRESSION_EXIT_CODE": 0,
+      "A0_HDL_COMPILE_ROOT_MARKER_COUNT": 2,
+      "A0_RTL_MANIFEST_FILE_COUNT": 11,
+      "A0_WRAPPER_PASS": 1,
+      "A0_RUN_COMPLETE": 1,
+      "FULL_REGRESSION_PASS": 1
+    },
+    "metric_occurrence_counts": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 1,
+      "NATIVE_RTL_UNKNOWN_COUNT": 1,
+      "JOINT_COSIM_TOTAL_MISMATCH": 1,
+      "JOINT_COSIM_UNKNOWN_COUNT": 1,
+      "AB_Q_MISMATCH": 1,
+      "AB_INTERNAL_MISMATCH": 1,
+      "AB_MAX_DV_MV": 1,
+      "AB_MAX_DI_A": 1,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 1,
+      "A0_AB_METRICS_JSON_FRESH": 1,
+      "A0_AB_METRICS_JSON_BOUND": 1,
+      "A0_LOG_FALLBACK": 1,
+      "A0_FULL_REGRESSION_EXIT_CODE": 1,
+      "A0_HDL_COMPILE_ROOT_MARKER_COUNT": 1,
+      "A0_RTL_MANIFEST_FILE_COUNT": 1,
+      "A0_WRAPPER_PASS": 1,
+      "A0_RUN_COMPLETE": 1,
+      "FULL_REGRESSION_PASS": 1
+    },
+    "metric_sources": {
+      "NATIVE_RTL_TOTAL_MISMATCH": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "NATIVE_RTL_UNKNOWN_COUNT": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "JOINT_COSIM_TOTAL_MISMATCH": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "JOINT_COSIM_UNKNOWN_COUNT": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "AB_Q_MISMATCH": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "AB_INTERNAL_MISMATCH": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "AB_MAX_DV_MV": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "AB_MAX_DI_A": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_AB_METRICS_JSON_FRESH": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_AB_METRICS_JSON_BOUND": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_LOG_FALLBACK": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_FULL_REGRESSION_EXIT_CODE": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_HDL_COMPILE_ROOT_MARKER_COUNT": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_RTL_MANIFEST_FILE_COUNT": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_WRAPPER_PASS": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "A0_RUN_COMPLETE": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log",
+      "FULL_REGRESSION_PASS": "results/transient_event_charge_i3/logs/a0_full_regression_20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231.log"
+    },
+    "ab_json_cross_evidence": {
+      "pass": true,
+      "expected_path": "results/equivalence/closed_loop_ab_metrics.json",
+      "logged_path": "results/equivalence/closed_loop_ab_metrics.json",
+      "path_marker_found": true,
+      "path_matches": true,
+      "logged_sha256": "0ac652fa29cf549ef524c7d101e2b60d13543ab09e14f11dee65d5b492ceab88",
+      "actual_sha256": "0ac652fa29cf549ef524c7d101e2b60d13543ab09e14f11dee65d5b492ceab88",
+      "sha256_marker_found": true,
+      "sha256_matches": true,
+      "logged_last_write_epoch_ms": 1.78418344402E+12,
+      "actual_last_write_epoch_ms": 1.78418344402E+12,
+      "last_write_marker_found": true,
+      "last_write_matches": true,
+      "logged_run_start_epoch_ms": 1.784183091431E+12,
+      "run_start_marker_found": true,
+      "logged_run_end_epoch_ms": 1.784183496222E+12,
+      "run_end_marker_found": true,
+      "freshness_order_valid": true,
+      "upper_time_bound_valid": true,
+      "json_exists": true,
+      "json_fields_found": true,
+      "json_pass": true,
+      "json_internal_mismatch": 0,
+      "json_max_di_A": 0,
+      "metrics_match_json": true,
+      "first_failure": ""
+    },
+    "run_provenance": {
+      "pass": true,
+      "marker_occurrence_counts": {
+        "A0_RUN_ID": 1,
+        "A0_GIT_HEAD": 1,
+        "A0_GIT_BRANCH": 1,
+        "A0_GIT_STATUS_PORCELAIN_SHA256": 1,
+        "A0_GIT_STATUS_PORCELAIN_ENTRY_COUNT": 1,
+        "A0_WRAPPER_SHA256": 1,
+        "A0_FULL_REGRESSION_SCRIPT_SHA256": 1,
+        "A0_HDL_COMPILE_DO_SHA256": 1,
+        "A0_AUDIT_SCRIPT_SHA256": 1,
+        "A0_CONFIG_SCRIPT_SHA256": 1,
+        "A0_JSON_WRITER_SCRIPT_SHA256": 1,
+        "A0_RTL_MANIFEST_SHA256": 1,
+        "A0_REGRESSION_RUN_START_UTC": 1,
+        "A0_REGRESSION_RUN_START_UTC_EPOCH_MS": 1,
+        "A0_REGRESSION_RUN_START_UTC_TICKS": 1,
+        "A0_REGRESSION_RUN_END_UTC": 1,
+        "A0_REGRESSION_RUN_END_UTC_EPOCH_MS": 1,
+        "A0_REGRESSION_RUN_END_UTC_TICKS": 1,
+        "A0_COMPILED_RTL_ROOT": 1,
+        "A0_AB_METRICS_JSON_PATH": 1,
+        "A0_AB_METRICS_JSON_SHA256": 1,
+        "A0_AB_METRICS_JSON_LAST_WRITE_UTC": 1,
+        "A0_AB_METRICS_JSON_LAST_WRITE_UTC_EPOCH_MS": 1
+      },
+      "logged_values": {
+        "A0_RUN_ID": "20260716T0624514317827Z_64770f8cfb474db195a4ffa8cc30e231",
+        "A0_GIT_HEAD": "250850a9b45374a399371c41f46d411525c039d5",
+        "A0_GIT_BRANCH": "research/transient-event-charge-i3",
+        "A0_GIT_STATUS_PORCELAIN_SHA256": "1e11ee8d6530b8b836f79f3ee91e1347e2087e88b392a49454f6d5a27182122d",
+        "A0_GIT_STATUS_PORCELAIN_ENTRY_COUNT": "24",
+        "A0_WRAPPER_SHA256": "c064e3dbfaba3a03da7c38eebe16602ee1bb811b53db89febd01efaa82d63420",
+        "A0_FULL_REGRESSION_SCRIPT_SHA256": "4d89abcd0c1ec4b049023bfa5778490d469b0c6f85bcbff09e97850d8f842151",
+        "A0_HDL_COMPILE_DO_SHA256": "a3cfc67a2da4ac24b74babb3bddbd3076ac4b4a114e8226aa8c15765d32f9403",
+        "A0_AUDIT_SCRIPT_SHA256": "87440be639c4e54d58d4786e79b0eb6bf0fd2aeaa3d33ebf415c910277733dbd",
+        "A0_CONFIG_SCRIPT_SHA256": "9e3a377b2eda1392a53ec9790c179e52b560bfe375a63f0a46269c5fbd71d390",
+        "A0_JSON_WRITER_SCRIPT_SHA256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+        "A0_RTL_MANIFEST_SHA256": "b30cfefb7ea4443e89c8474f4cccf200171bce4b49e7e7d627d3cebc94c89db0",
+        "A0_REGRESSION_RUN_START_UTC": "2026-07-16T06:24:51.4317827+00:00",
+        "A0_REGRESSION_RUN_START_UTC_EPOCH_MS": "1784183091431",
+        "A0_REGRESSION_RUN_START_UTC_TICKS": "639197798914317827",
+        "A0_REGRESSION_RUN_END_UTC": "2026-07-16T06:31:36.2221335+00:00",
+        "A0_REGRESSION_RUN_END_UTC_EPOCH_MS": "1784183496222",
+        "A0_REGRESSION_RUN_END_UTC_TICKS": "639197802962221335",
+        "A0_COMPILED_RTL_ROOT": "C:/Users/zengruize/Documents/design_i3/rtl",
+        "A0_AB_METRICS_JSON_PATH": "results/equivalence/closed_loop_ab_metrics.json",
+        "A0_AB_METRICS_JSON_SHA256": "0ac652fa29cf549ef524c7d101e2b60d13543ab09e14f11dee65d5b492ceab88",
+        "A0_AB_METRICS_JSON_LAST_WRITE_UTC": "2026-07-16T06:30:44.0202270+00:00",
+        "A0_AB_METRICS_JSON_LAST_WRITE_UTC_EPOCH_MS": "1784183444020"
+      },
+      "filename_matches_run_id": true,
+      "run_id_is_first_line": true,
+      "run_start_matches_run_id": true,
+      "logged_head_is_current_ancestor": true,
+      "branch_matches_current": true,
+      "bound_files": [
+        {
+          "marker": "A0_WRAPPER_SHA256",
+          "path": "verification/transient_event_charge_i3/run_a0_full_regression_i3.ps1",
+          "logged_sha256": "c064e3dbfaba3a03da7c38eebe16602ee1bb811b53db89febd01efaa82d63420",
+          "current_sha256": "c064e3dbfaba3a03da7c38eebe16602ee1bb811b53db89febd01efaa82d63420",
+          "pass": true
+        },
+        {
+          "marker": "A0_FULL_REGRESSION_SCRIPT_SHA256",
+          "path": "verification/run_full_regression.ps1",
+          "logged_sha256": "4d89abcd0c1ec4b049023bfa5778490d469b0c6f85bcbff09e97850d8f842151",
+          "current_sha256": "4d89abcd0c1ec4b049023bfa5778490d469b0c6f85bcbff09e97850d8f842151",
+          "pass": true
+        },
+        {
+          "marker": "A0_HDL_COMPILE_DO_SHA256",
+          "path": "verification/cosim_modelsim/hdlverifier_compile_design.do",
+          "logged_sha256": "a3cfc67a2da4ac24b74babb3bddbd3076ac4b4a114e8226aa8c15765d32f9403",
+          "current_sha256": "a3cfc67a2da4ac24b74babb3bddbd3076ac4b4a114e8226aa8c15765d32f9403",
+          "pass": true
+        },
+        {
+          "marker": "A0_AUDIT_SCRIPT_SHA256",
+          "path": "verification/transient_event_charge_i3/audit_protected_tree_i3.m",
+          "logged_sha256": "87440be639c4e54d58d4786e79b0eb6bf0fd2aeaa3d33ebf415c910277733dbd",
+          "current_sha256": "87440be639c4e54d58d4786e79b0eb6bf0fd2aeaa3d33ebf415c910277733dbd",
+          "pass": true
+        },
+        {
+          "marker": "A0_CONFIG_SCRIPT_SHA256",
+          "path": "verification/transient_event_charge_i3/transient_i3_config.m",
+          "logged_sha256": "9e3a377b2eda1392a53ec9790c179e52b560bfe375a63f0a46269c5fbd71d390",
+          "current_sha256": "9e3a377b2eda1392a53ec9790c179e52b560bfe375a63f0a46269c5fbd71d390",
+          "pass": true
+        },
+        {
+          "marker": "A0_JSON_WRITER_SCRIPT_SHA256",
+          "path": "verification/transient_event_charge_i3/transient_i3_write_json.m",
+          "logged_sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+          "current_sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+          "pass": true
+        }
+      ],
+      "rtl_manifest_current_file_count": 11,
+      "rtl_manifest_current_sha256": "b30cfefb7ea4443e89c8474f4cccf200171bce4b49e7e7d627d3cebc94c89db0",
+      "rtl_manifest_matches": true,
+      "expected_compiled_rtl_root": "C:/Users/zengruize/Documents/design_i3/rtl",
+      "actual_compile_marker_count": 2,
+      "actual_compiled_rtl_roots": [
+        "C:/Users/zengruize/Documents/design_i3/rtl",
+        "C:/Users/zengruize/Documents/design_i3/rtl"
+      ],
+      "compiled_rtl_root_matches": true,
+      "first_failure": ""
+    },
+    "missing_metrics": [],
+    "failed_metrics": [],
+    "first_failure": ""
+  }
+}
