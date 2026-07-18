@@ -1,0 +1,24 @@
+{
+  "schema_version": "A2-operating-point-replay-progress-v1",
+  "lifecycle_state": "CASES_COMPLETE",
+  "replay_key": "8238cc9a3c1450f3c702c80c9c64d793da5157c6db706ff8240040ab123ad31f",
+  "bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+  "model_name": "transient_i3_r6fc4c6b014086e57_full",
+  "target_count": 8,
+  "completed_count": 8,
+  "passed_count": 8,
+  "failed_count": 0,
+  "completed_case_ids": [
+    "L020_S4_B2",
+    "L020_S4_B4",
+    "L050_S0_B1",
+    "L050_S2_B1",
+    "L080_S1_B2",
+    "L080_S3_B4",
+    "L100_S0_B3",
+    "L100_S2_B2"
+  ],
+  "first_failure": "",
+  "operating_point_reuse_allowed": true,
+  "updated_at": "2026-07-18T08:25:20.717Z"
+}

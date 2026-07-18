@@ -1,0 +1,58 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+A2_REPLAY_CACHE_HIT=0
+A2_REPLAY_CASE_COUNT=1
+A2_REPLAY_PASSED_CASE_COUNT=1
+A2_REPLAY_LOGIC_SAMPLE_EXACT=1
+A2_REPLAY_LOGIC_EVENT_EXACT=1
+A2_REPLAY_MAX_VOUT_ERROR_MV=0
+A2_REPLAY_MAX_PHASE_CURRENT_ERROR_A=0
+A2_OPERATING_POINT_REUSE_ALLOWED=1
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+A2_REPLAY_CACHE_HIT=0
+A2_REPLAY_CASE_COUNT=1
+A2_REPLAY_PASSED_CASE_COUNT=1
+A2_REPLAY_LOGIC_SAMPLE_EXACT=1
+A2_REPLAY_LOGIC_EVENT_EXACT=1
+A2_REPLAY_MAX_VOUT_ERROR_MV=0
+A2_REPLAY_MAX_PHASE_CURRENT_ERROR_A=0
+A2_OPERATING_POINT_REUSE_ALLOWED=1
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+A2_REPLAY_CACHE_HIT=0
+A2_REPLAY_CASE_COUNT=1
+A2_REPLAY_PASSED_CASE_COUNT=1
+A2_REPLAY_LOGIC_SAMPLE_EXACT=1
+A2_REPLAY_LOGIC_EVENT_EXACT=1
+A2_REPLAY_MAX_VOUT_ERROR_MV=0
+A2_REPLAY_MAX_PHASE_CURRENT_ERROR_A=0
+A2_OPERATING_POINT_REUSE_ALLOWED=1

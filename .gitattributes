@@ -30,3 +30,12 @@ results/ccm_frf_diagnostics_i2/**/*.csv binary
 results/ccm_frf_diagnostics_i2/SHA256SUMS.txt binary
 results/ccm_frf_diagnostics_i2/*.log binary
 results/ccm_frf_diagnostics_i2/**/*.log binary
+
+# Preserve generated transient-event i3 evidence byte-for-byte for replay.
+results/transient_event_charge_i3/** -text !eol
+results/transient_event_charge_i3/*.csv binary
+results/transient_event_charge_i3/**/*.csv binary
+results/transient_event_charge_i3/*.json binary
+results/transient_event_charge_i3/**/*.json binary
+results/transient_event_charge_i3/*.log binary
+results/transient_event_charge_i3/**/*.log binary

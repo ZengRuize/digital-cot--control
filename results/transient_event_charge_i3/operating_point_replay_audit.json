@@ -1,0 +1,38 @@
+{
+  "schema_version": "A2-operating-point-replay-audit-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "operating_point_replay_state": "PASS",
+  "audited_at": "2026-07-18T08:33:24.790Z",
+  "bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+  "replay_key": "8238cc9a3c1450f3c702c80c9c64d793da5157c6db706ff8240040ab123ad31f",
+  "bank_report_sha256": "5a6f432a425e8698a3cd072febe5396acac88d731b1abe4805d3cca25b627ce1",
+  "replay_report_sha256": "84821d18651c29c1b43825db238bcdf3ca620bd969c5145aa2f0c53ecab918d4",
+  "snapshot_case_count": 80,
+  "snapshot_model_operating_point_count": 80,
+  "snapshot_load_count": 4,
+  "snapshot_exact_stratum_count": 80,
+  "replay_case_count": 8,
+  "maximum_snapshot_time_error_s": 0,
+  "maximum_logic_time_error_s": 1.3552527156068805E-20,
+  "maximum_physical_time_error_s": 1.3552527156068805E-20,
+  "maximum_vout_error_V": 0,
+  "maximum_phase_current_error_A": 0,
+  "metadata_self_hash_pass": true,
+  "request_hash_pass": true,
+  "trace_hash_pass": true,
+  "provenance_binding_pass": true,
+  "temporary_residual_count": 0,
+  "release_model": {
+    "path": "C:/Users/zengruize/Documents/design_i3/model/four_phase_dcot_native_bittrue.slx",
+    "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+    "bytes": 540834,
+    "mtime_epoch_ms": 1.784177285882E+12
+  },
+  "audit_script": {
+    "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/audit_operating_point_replay_i3.m",
+    "sha256": "b5f1f33f5b83c9c31c551c574e17403728519630954d9ccfa6f5020f60615562",
+    "bytes": 15116,
+    "mtime_epoch_ms": 1.78436353091E+12
+  }
+}

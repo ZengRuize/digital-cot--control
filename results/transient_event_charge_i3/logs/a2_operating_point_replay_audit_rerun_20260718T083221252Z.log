@@ -1,0 +1,31 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+A2_AUDIT_CHECKCODE_COUNT=0
+A2_AUDIT_SNAPSHOT_CASE_COUNT=80
+A2_AUDIT_REPLAY_CASE_COUNT=8
+A2_AUDIT_MAX_LOGIC_TIME_ERROR_S=1.3552527156068805e-20
+A2_AUDIT_MAX_PHYSICAL_TIME_ERROR_S=1.3552527156068805e-20
+A2_AUDIT_MAX_VOUT_ERROR_MV=0
+A2_AUDIT_MAX_PHASE_CURRENT_ERROR_A=0
+A2_AUDIT_TEMP_RESIDUAL_COUNT=0
+A2_OPERATING_POINT_AUDIT_PASS=1
