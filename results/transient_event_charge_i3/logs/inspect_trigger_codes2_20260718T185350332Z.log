@@ -1,0 +1,24 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ✓ MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ✓ Simulink installed and licensed
+
+MATLAB Environment
+  ✓ All 7 tool entry points on path
+  ✓ Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ✓ matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ✓ shareMATLABSession available (MATLAB-side MCP components installed)
+  ✓ MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+CASE=T020_080_R010_L020_S0_B1 vfb=[3919 3921] iave=[849 1198] dv_unique=3 di_unique=51
+CASE=T100_050_R010_L100_S0_B1 vfb=[3876 3879] iave=[4977 5293] dv_unique=4 di_unique=43

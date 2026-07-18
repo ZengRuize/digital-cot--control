@@ -1,0 +1,407 @@
+{
+  "schema_version": "H-trigger-latency-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "trigger_state": "MODEL_FAIL",
+  "smoke": false,
+  "resume": true,
+  "force_rerun": true,
+  "started_at": "2026-07-18T11:02:12.815Z",
+  "finished_at": "2026-07-18T11:04:56.419Z",
+  "validation_key": "995977067ab349346072d68ca94b2eddce73d7f6caba864a541aaa61f5c93cc3",
+  "source_run_key": "79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd",
+  "criteria": {
+    "declared_before_trigger_smoke": true,
+    "calibration_policy": "fixed S0_B1/S4_B4 cases; thresholds use only pre-command samples and are never updated from evaluation cases",
+    "baseline_reference_start_before_command_s": 1.5E-6,
+    "baseline_reference_stop_before_command_s": 5E-7,
+    "false_positive_window_before_command_s": 5E-7,
+    "voltage_slope_lag_logic_ticks": 5,
+    "current_moving_average_logic_ticks": 24,
+    "persistence_logic_ticks": 2,
+    "threshold_code_margin_counts": 1,
+    "maximum_combined_P95_latency_ns": 250,
+    "maximum_combined_latency_ns": 500,
+    "Cout_F": 0.00726,
+    "ESR_C_ohm": 9E-5,
+    "logic_sample_s": 4.1666666666666668E-9,
+    "physical_step_s": 2E-9,
+    "q_high_ticks": 46,
+    "minimum_q_low_ticks": 21,
+    "trigger_future_physical_signal_used": false,
+    "scoring_future_physical_signal_used": true,
+    "scoring_only_future_use": "physical load/current are used after detection only to quantify missed charge and a capacitor+ESR latency penalty; they never change a trigger decision or threshold"
+  },
+  "thresholds": {
+    "voltage_error_counts": 3,
+    "voltage_slope_counts": 2,
+    "current_change_counts": 155,
+    "thresholds_use_post_command_calibration_data": false,
+    "thresholds_updated_from_evaluation_data": false
+  },
+  "calibration_case_ids": [
+    "T020_080_R010_L020_S0_B1",
+    "T020_080_R010_L020_S4_B4",
+    "T020_080_R100_L020_S0_B1",
+    "T020_080_R100_L020_S4_B4",
+    "T050_100_R010_L050_S0_B1",
+    "T050_100_R010_L050_S4_B4",
+    "T050_100_R100_L050_S0_B1",
+    "T050_100_R100_L050_S4_B4",
+    "T100_050_R010_L100_S0_B1",
+    "T100_050_R010_L100_S4_B4",
+    "T100_050_R100_L100_S0_B1",
+    "T100_050_R100_L100_S4_B4",
+    "T080_020_R010_L080_S0_B1",
+    "T080_020_R010_L080_S4_B4",
+    "T080_020_R100_L080_S0_B1",
+    "T080_020_R100_L080_S4_B4"
+  ],
+  "calibration_case_count": 16,
+  "selected_case_count": 160,
+  "evaluation_case_count": 144,
+  "row_count": 640,
+  "data_quality_pass_count": 640,
+  "oracle_pass": true,
+  "calibration_pass": true,
+  "combined_miss_count": 0,
+  "combined_false_positive_episode_count": 26,
+  "combined_P95_latency_ns": 645.20833333332939,
+  "combined_max_latency_ns": 695.83333333332894,
+  "combined_pass": false,
+  "data_use_audit": {
+    "calibration_cases_are_fixed": true,
+    "full_evaluation_excludes_calibration_cases": true,
+    "thresholds_use_only_pre_command_calibration_samples": true,
+    "evaluation_cases_update_thresholds": false,
+    "voltage_trigger_inputs": "causal vfb code error and five-tick backward difference",
+    "current_trigger_inputs": "causal 24-tick moving average of iave code",
+    "combined_trigger_rule": "causal OR before two-tick persistence",
+    "future_vout_or_phase_current_used_for_trigger": false,
+    "physical_future_use": "scoring only: missed charge and capacitor+ESR latency penalty",
+    "Q_or_gate_generated_by_analysis": false
+  },
+  "calibration_evidence": [
+    {
+      "case_id": "T020_080_R010_L020_S0_B1",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 153.22916666666663,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T020_080_R010_L020_S4_B4",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 147.3125,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T020_080_R100_L020_S0_B1",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 153.22916666666663,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T020_080_R100_L020_S4_B4",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 147.3125,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T050_100_R010_L050_S0_B1",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 145.10416666666652,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T050_100_R010_L050_S4_B4",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 138.29166666666652,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T050_100_R100_L050_S0_B1",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 145.10416666666652,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T050_100_R100_L050_S4_B4",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 138.29166666666652,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T100_050_R010_L100_S0_B1",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 154.14583333333303,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T100_050_R010_L100_S4_B4",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 123.60416666666606,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T100_050_R100_L100_S0_B1",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 154.14583333333303,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T100_050_R100_L100_S4_B4",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 123.60416666666606,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T080_020_R010_L080_S0_B1",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 126.81249999999909,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T080_020_R010_L080_S4_B4",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 136.14583333333303,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T080_020_R100_L080_S0_B1",
+      "voltage_error_pre_max_counts": 2,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 126.81249999999909,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    },
+    {
+      "case_id": "T080_020_R100_L080_S4_B4",
+      "voltage_error_pre_max_counts": 1,
+      "voltage_slope_pre_max_counts": 1,
+      "current_change_pre_max_counts": 136.14583333333303,
+      "reference_sample_count": 240,
+      "false_positive_sample_count": 120
+    }
+  ],
+  "aggregate": [
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "ORACLE",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 0,
+      "false_positive_case_count": 0,
+      "mean_latency_ns": 0,
+      "P95_latency_ns": 0,
+      "maximum_latency_ns": 0,
+      "mean_missed_charge_uC": 0,
+      "maximum_missed_charge_uC": 0,
+      "mean_peak_degradation_mV": 0,
+      "maximum_peak_degradation_mV": 0
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "VOLTAGE",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 0,
+      "false_positive_case_count": 0,
+      "mean_latency_ns": 242.18750000000122,
+      "P95_latency_ns": 470.8333333333336,
+      "maximum_latency_ns": 570.8333333333394,
+      "mean_missed_charge_uC": 0.58085242154916106,
+      "maximum_missed_charge_uC": 1.5720307835729672,
+      "mean_peak_degradation_mV": 0.70742017169432858,
+      "maximum_peak_degradation_mV": 1.0197589453085281
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "CURRENT",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 0,
+      "false_positive_case_count": 0,
+      "mean_latency_ns": 1103.3854166666661,
+      "P95_latency_ns": 1911.4583333333296,
+      "maximum_latency_ns": 2045.8333333333346,
+      "mean_missed_charge_uC": 21.071226751706043,
+      "maximum_missed_charge_uC": 46.71347897975,
+      "mean_peak_degradation_mV": 5.7747766182344549,
+      "maximum_peak_degradation_mV": 11.137887966807206
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "COMBINED",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 0,
+      "false_positive_case_count": 0,
+      "mean_latency_ns": 204.16666666666669,
+      "P95_latency_ns": 437.49999999999835,
+      "maximum_latency_ns": 437.49999999999835,
+      "mean_missed_charge_uC": 0.46907988015137142,
+      "maximum_missed_charge_uC": 0.95954829444235379,
+      "mean_peak_degradation_mV": 0.60902414409095551,
+      "maximum_peak_degradation_mV": 1.0197589453085281
+    },
+    {
+      "dataset_split": "EVALUATION",
+      "detector": "ORACLE",
+      "case_count": 144,
+      "detected_count": 144,
+      "miss_count": 0,
+      "false_positive_episode_count": 0,
+      "false_positive_case_count": 0,
+      "mean_latency_ns": 0,
+      "P95_latency_ns": 0,
+      "maximum_latency_ns": 0,
+      "mean_missed_charge_uC": 0,
+      "maximum_missed_charge_uC": 0,
+      "mean_peak_degradation_mV": 0,
+      "maximum_peak_degradation_mV": 0
+    },
+    {
+      "dataset_split": "EVALUATION",
+      "detector": "VOLTAGE",
+      "case_count": 144,
+      "detected_count": 144,
+      "miss_count": 0,
+      "false_positive_episode_count": 0,
+      "false_positive_case_count": 0,
+      "mean_latency_ns": 299.36342592592604,
+      "P95_latency_ns": 661.25000000000307,
+      "maximum_latency_ns": 708.333333333336,
+      "mean_missed_charge_uC": 0.83448409485373942,
+      "maximum_missed_charge_uC": 2.2209610192524258,
+      "mean_peak_degradation_mV": 0.77068464015346216,
+      "maximum_peak_degradation_mV": 1.2776944653578635
+    },
+    {
+      "dataset_split": "EVALUATION",
+      "detector": "CURRENT",
+      "case_count": 144,
+      "detected_count": 144,
+      "miss_count": 0,
+      "false_positive_episode_count": 26,
+      "false_positive_case_count": 26,
+      "mean_latency_ns": 1191.3194444444448,
+      "P95_latency_ns": 2157.0833333333321,
+      "maximum_latency_ns": 2541.6666666666642,
+      "mean_missed_charge_uC": 24.356534108921252,
+      "maximum_missed_charge_uC": 59.299080131964892,
+      "mean_peak_degradation_mV": 6.2380972373378727,
+      "maximum_peak_degradation_mV": 13.362194140824514
+    },
+    {
+      "dataset_split": "EVALUATION",
+      "detector": "COMBINED",
+      "case_count": 144,
+      "detected_count": 144,
+      "miss_count": 0,
+      "false_positive_episode_count": 26,
+      "false_positive_case_count": 26,
+      "mean_latency_ns": 271.81712962963019,
+      "P95_latency_ns": 645.20833333332939,
+      "maximum_latency_ns": 695.83333333332894,
+      "mean_missed_charge_uC": 0.74788406097002791,
+      "maximum_missed_charge_uC": 2.2209610192524258,
+      "mean_peak_degradation_mV": 0.71345992943584824,
+      "maximum_peak_degradation_mV": 1.2776944653578635
+    }
+  ],
+  "scripts": {
+    "validate_trigger_latency_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/validate_trigger_latency_i3.m",
+      "sha256": "9cf07a033a74e85b0d9cff4337bb1a787a632ca252fc74bb43eaac4e3d14400b",
+      "bytes": 32080,
+      "mtime_epoch_ms": 1.784372386474E+12
+    },
+    "transient_i3_file_identity": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_file_identity.m",
+      "sha256": "74d6513ddfe74490eb59a8d280df6c57babc5cfe6f8327709acf6955be0c0e98",
+      "bytes": 877,
+      "mtime_epoch_ms": 1.784364565688E+12
+    },
+    "transient_i3_sha256_text": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_sha256_text.m",
+      "sha256": "d9d12a5de7aca782409076d1f2610dd9dc7b8cb2fb83dfc7a11c500c664f8af3",
+      "bytes": 500,
+      "mtime_epoch_ms": 1.784364565689E+12
+    },
+    "transient_i3_atomic_save_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_atomic_save_mat.m",
+      "sha256": "c504403373de83aa19ac7e0ac2bc17835d80ca7926f257bf1ce9f59cf1f6984d",
+      "bytes": 1073,
+      "mtime_epoch_ms": 1.78436456569E+12
+    },
+    "transient_i3_relative_path": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_relative_path.m",
+      "sha256": "862592e31ad9f3180ccb9194239de34d00b3f49fedff8e0332005a5592e1ca6a",
+      "bytes": 483,
+      "mtime_epoch_ms": 1.784364565691E+12
+    },
+    "transient_i3_timestamp_now": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_timestamp_now.m",
+      "sha256": "8ecd7d8b64154b35e07f47a5dd4d54f32470f393f74078d4586ec37354dd3021",
+      "bytes": 213,
+      "mtime_epoch_ms": 1.784364565692E+12
+    },
+    "transient_i3_write_json": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_write_json.m",
+      "sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+      "bytes": 1122,
+      "mtime_epoch_ms": 1.784181356981E+12
+    }
+  },
+  "first_failure": "T020_080_R010_L020_S0_B3/COMBINED: latency=516.666667 ns fp=0 miss=0",
+  "artifacts": {
+    "csv": {
+      "path": "results/transient_event_charge_i3/trigger_latency.csv",
+      "sha256": "d153048a7fd0f286fdb471b2c0c697ed402fa959f7581cbbdfb3d86ea55cf819",
+      "bytes": 102790
+    },
+    "mat": {
+      "path": "results/transient_event_charge_i3/trigger_latency.mat",
+      "sha256": "56bb9998fdab2f6b0c47a1cabc63906a3e97eb5a7693b2c12f7aebb36a878563",
+      "bytes": 183552
+    },
+    "png": {
+      "path": "results/transient_event_charge_i3/figures/trigger_latency.png",
+      "sha256": "dc24bbb658e43cf57894c211485afedc161b54c0dd959f935d3003f954f5b248",
+      "bytes": 108369
+    }
+  },
+  "pass": false
+}

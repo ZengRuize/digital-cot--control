@@ -1,0 +1,60 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ✓ MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ✓ Simulink installed and licensed
+
+MATLAB Environment
+  ✓ All 7 tool entry points on path
+  ✓ Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ✓ matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ✓ shareMATLABSession available (MATLAB-side MCP components installed)
+  ✓ MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+    {'schema_version'                }
+    {'lifecycle_state'               }
+    {'execution_status'              }
+    {'event_phase_effect_state'      }
+    {'smoke'                         }
+    {'resume'                        }
+    {'force_rerun'                   }
+    {'case_filter'                   }
+    {'started_at'                    }
+    {'finished_at'                   }
+    {'run_key'                       }
+    {'bank_key'                      }
+    {'specification'                 }
+    {'selection'                     }
+    {'additional_logic_input_logging'}
+    {'release_model'                 }
+    {'harness_structural_sha256'     }
+    {'scripts'                       }
+    {'case_count'                    }
+    {'passed_case_count'             }
+    {'failed_case_count'             }
+    {'first_failure'                 }
+    {'case_artifacts'                }
+    {'progress_artifact'             }
+    {'csv_artifact'                  }
+    {'timeline_csv_artifact'         }
+    {'catalog_artifact'              }
+    {'maximum_peak_deviation_mV'     }
+    {'maximum_phase_current_A'       }
+    {'total_accepted_set_count'      }
+    {'total_rejected_set_count'      }
+    {'ocp_case_count'                }
+    {'all_causal_timelines_pass'     }
+    {'cleanup_pass'                  }
+    {'pass'                          }
+
+{无法识别的字段名称 "artifacts"。
+} 

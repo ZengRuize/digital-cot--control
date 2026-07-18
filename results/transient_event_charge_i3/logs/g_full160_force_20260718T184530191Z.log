@@ -1,0 +1,30 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ✓ MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ✓ Simulink installed and licensed
+
+MATLAB Environment
+  ✓ All 7 tool entry points on path
+  ✓ Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ✓ matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ✓ shareMATLABSession available (MATLAB-side MCP components installed)
+  ✓ MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+G_BOUND_CACHE_HIT=0
+G_BOUND_SMOKE=0
+G_BOUND_CASE_COUNT=160
+G_BOUND_ORDERING_PASS_COUNT=160
+G_BOUND_RAW_ARCH_ABOVE_ACTUAL_COUNT=85
+G_BOUND_MAX_RAW_ARCH_EXCESS_MV=0.29779118420125705
+G_BOUND_STATE=PASS
+G_BOUND_PASS=1

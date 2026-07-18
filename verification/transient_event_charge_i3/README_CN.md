@@ -1,8 +1,9 @@
 # 四相数字 DCOT 切载事件、电荷与可达域验证 i3
 
-本目录当前完成 A0–A2 基线/监测/快照重放门，以及 B–D 事件扫频、
-因果时间线和电荷恒等式门。E–I 尚未完成，不能把已通过的 execution gate
-解释为预测器、可达下界、触发器或动作原语的科学通过。
+本目录当前完成 A0–H：A0–A2 基线/监测/快照重放，B–D 事件扫频、
+因果时间线和电荷恒等式，E–F 预测器/消融，G 可达下界以及 H 确定性
+触发器。I 动作原语尚未完成；各阶段 execution 与 scientific 状态必须
+分别读取，不能用已通过的执行门掩盖 H 的科学失败。
 
 ## A0 冻结基线
 
@@ -144,3 +145,43 @@ accepted Q 及 accepted/rejected 计数为零误差。D0 峰值 MAE 为
 case 通过，且 full D2 的改善同时包含事件日程与功率物理，因此
 `predictor_state=PASS`，但 `event_phase_effect_state` 仍保守记录为
 `INCONCLUSIVE`，不把相关性写成独立因果证明。
+
+## G 物理/架构可达下界
+
+```matlab
+addpath('verification/transient_event_charge_i3');
+r = validate_reachable_bound_i3( ...
+    'Smoke', false, 'ForceRerun', false, 'Resume', true);
+```
+
+Physics LB 在事件起点立即施加有利的四相最大斜率，单相投影不超过
+`34.5 A`；Architecture LB 使用冻结的精确 DCOT Q 日程，并保留 46/21 拍、
+OCP、10 ns 门驱、死区与体二极管路径。首次正式 smoke 前固定排序容差为
+`0.35 mV`。全量 160/160 满足带该数值容差的
+`physics_LB <= architecture_LB <= actual_peak`，最大原始
+`architecture_LB-actual_peak` 为 `0.2977912 mV`，缓存复验
+`CACHE_HIT=1`，因此 `reachable_bound_state=PASS`。
+
+首轮 smoke 暴露了峰值落在积分窗口首样点时 MATLAB 标量 `trapz` 的实现边界；
+该失败日志保留，统一把单样点零宽度区间定义为 `0 C`，未修改容差、模型或
+下界物理定义，修正后 `checkcode=0`。
+
+## H 确定性触发器
+
+```matlab
+addpath('verification/transient_event_charge_i3');
+r = validate_trigger_latency_i3( ...
+    'Smoke', false, 'ForceRerun', false, 'Resume', true);
+```
+
+阈值只由固定的 16 个 `S0_B1/S4_B4` calibration case 的命令前样本确定；
+完整科学评估排除这些 case，使用其余 144 个 case，且不允许评估数据更新阈值。
+比较 `ORACLE`、`VOLTAGE`、`CURRENT` 和 `COMBINED`。触发器只读取因果的
+VFB/iave 数字码；未来物理负载/电流仅用于事后计算相对 ORACLE 的缺失电荷和
+电容+ESR 延迟罚分，不参与触发决定，也不产生 Q/gate。
+
+H execution 为 `PASS`，缓存复验 `CACHE_HIT=1`，但固定判据下科学状态为
+`MODEL_FAIL`：144 个独立评估 case 中 COMBINED 无漏检，却有 26 个命令前
+误触发 episode，P95/最大延迟为 `645.2083/695.8333 ns`，超过 smoke 前固定的
+`250/500 ns`。该失败不通过调阈值或放宽门槛规避。I 的任务门控只要求
+E/G 均 PASS，因此 H 失败证据保留，但不阻止按规范进入 I。

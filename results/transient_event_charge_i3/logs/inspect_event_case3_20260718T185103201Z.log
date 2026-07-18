@@ -1,0 +1,138 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ✓ MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ✓ Simulink installed and licensed
+
+MATLAB Environment
+  ✓ All 7 tool entry points on path
+  ✓ Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ✓ matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ✓ shareMATLABSession available (MATLAB-side MCP components installed)
+  ✓ MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+          case_id: 'T020_080_R010_L020_S0_B1'
+    transition_id: 'T020_080'
+     content_hash: '1eed89881d4fefff56716276448d7a2f8eba25b48393b5426a7c9bdb179a72fb'
+             path: 'results/transient_event_charge_i3/event_case_bank/79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd/cases/T020_080_R010_L020_S0_B1_1eed89881d4fefff56716276448d7a2f8eba25b48393b5426a7c9bdb179a72fb.mat'
+           sha256: '606fd2ccc0db1ab6fd1eac7eb131dd9b3679aab4d753dd994e9e19798cc4ca5c'
+            bytes: 2034835
+             pass: 1
+     cache_reused: 0
+
+    {'event_case'}
+
+    {'metadata'}
+    {'timeline'}
+    {'metrics' }
+    {'trace'   }
+
+    {'physical'                  }
+    {'adc'                       }
+    {'logic'                     }
+    {'time_origin_s'             }
+    {'source_first_logged_time_s'}
+    {'schema_version'            }
+
+    {'time_s'      }
+    {'q1'          }
+    {'q2'          }
+    {'q3'          }
+    {'q4'          }
+    {'state'       }
+    {'iave'        }
+    {'A'           }
+    {'Vtr'         }
+    {'set'         }
+    {'ton_reset'   }
+    {'ocp'         }
+    {'pwm_reset'   }
+    {'u_k_iramp'   }
+    {'vtr1_compare'}
+    {'vtr2_compare'}
+    {'vtr3_compare'}
+    {'vtr4_compare'}
+    {'new_set1'    }
+    {'new_set2'    }
+    {'new_set3'    }
+    {'new_set4'    }
+    {'off_counter1'}
+    {'off_counter2'}
+    {'off_counter3'}
+    {'off_counter4'}
+    {'vfb_logic'   }
+    {'il1_logic'   }
+    {'il2_logic'   }
+    {'il3_logic'   }
+    {'il4_logic'   }
+
+    {'time_s'}
+    {'il1_A' }
+    {'il2_A' }
+    {'il3_A' }
+    {'il4_A' }
+
+    {'vout_V'         }
+    {'load_command_A' }
+    {'load_measured_A'}
+    {'il1_A'          }
+    {'il2_A'          }
+    {'il3_A'          }
+    {'il4_A'          }
+
+                         case_id: "T020_080_R010_L020_S0_B1"
+                t_load_command_s: 2.0000e-06
+       t_load_command_detected_s: 2.0020e-06
+         t_load_physical_start_s: 2.0020e-06
+    t_first_voltage_adc_change_s: 2.0333e-06
+    t_first_current_adc_change_s: 2.0300e-06
+          t_first_post_step_S0_s: 2.0417e-06
+           t_first_post_step_u_s: 2.0583e-06
+        first_post_step_u_counts: 20369
+          t_first_post_step_S4_s: 2.0583e-06
+       t_first_threshold_cross_s: 2.4375e-06
+                   t_first_set_s: 2.4458e-06
+            t_first_accepted_Q_s: 2.4500e-06
+            first_accepted_phase: 4
+          t_first_rejected_set_s: NaN
+                  t_first_peak_s: 1.0794e-05
+             t_current_catchup_s: 2.0460e-06
+              accepted_set_count: 71
+              rejected_set_count: 0
+          pipeline_sequence_pass: 1
+               data_quality_pass: 1
+               causal_chain_pass: 1
+                            pass: 1
+                         failure: ""
+              definition_version: "C-causal-timeline-v1"
+
+                          baseline_vout_V: 0.9970
+                        first_peak_vout_V: 0.9694
+                   first_peak_deviation_V: 0.0276
+                        first_peak_time_s: 1.0794e-05
+                 settling_absolute_time_s: NaN
+             settling_time_from_command_s: NaN
+                          settling_band_V: 0.0020
+                 settling_filter_window_s: 2.0000e-07
+                     peak_search_window_s: 1.0000e-05
+                                   IAE_Vs: 3.1861e-07
+                                  q_def_C: 2.9437e-04
+                                  q_exc_C: 2.1003e-04
+                  maximum_phase_current_A: 32.0487
+                       accepted_set_count: 71
+                       rejected_set_count: 0
+              phase_overlap_episode_count: 0
+                 phase_overlap_duration_s: 0
+    maximum_simultaneously_on_phase_count: 1
+                                  ocp_any: 0
+                           direction_sign: 1
+

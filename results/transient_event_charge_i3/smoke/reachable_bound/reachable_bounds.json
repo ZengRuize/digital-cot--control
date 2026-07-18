@@ -1,0 +1,190 @@
+{
+  "schema_version": "G-reachable-bound-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "reachable_bound_state": "PASS",
+  "smoke": true,
+  "resume": true,
+  "force_rerun": true,
+  "started_at": "2026-07-18T10:44:35.500Z",
+  "finished_at": "2026-07-18T10:44:58.171Z",
+  "validation_key": "b1c7acb0b8a8df6fe0e1333dfc1c70a88ef41024da48147f78a0027e1023bc70",
+  "source_run_key": "79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd",
+  "criteria": {
+    "declared_before_bound_smoke": true,
+    "ordering_tolerance_V": 0.00035,
+    "Vin_V": 12,
+    "L_H": 2E-7,
+    "DCR_ohm": 0.01,
+    "Ron_HS_ohm": 0.001,
+    "Ron_LS_ohm": 0.001,
+    "Rd_body_ohm": 0.1,
+    "Vfd_body_V": 0,
+    "Cout_F": 0.00726,
+    "ESR_C_ohm": 9E-5,
+    "Tdead_s": 1E-8,
+    "physical_step_s": 2E-9,
+    "peak_window_s": 1E-5,
+    "OCP_limit_A": 35,
+    "OCP_margin_A": 0.5,
+    "maximum_bound_phase_current_A": 34.5,
+    "q_high_ticks": 46,
+    "minimum_q_low_ticks": 21,
+    "physics_bound_control": "earliest favourable all-phase slew followed by ideal load tracking; per-phase current projected below OCP margin",
+    "architecture_bound_control": "exact recorded accepted/rejected DCOT Q schedule with frozen gate driver/dead-time/body-diode paths and OCP projection",
+    "future_vout_or_phase_current_used": false,
+    "empirical_fit_terms": 0
+  },
+  "scripts": {
+    "validate_reachable_bound_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/validate_reachable_bound_i3.m",
+      "sha256": "fb5a9e2ac7ab655d01f50721225de765e8abdfa9a637c1fa79196388cbded12b",
+      "bytes": 23128,
+      "mtime_epoch_ms": 1.784371413288E+12
+    },
+    "transient_i3_file_identity": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_file_identity.m",
+      "sha256": "74d6513ddfe74490eb59a8d280df6c57babc5cfe6f8327709acf6955be0c0e98",
+      "bytes": 877,
+      "mtime_epoch_ms": 1.784364565688E+12
+    },
+    "transient_i3_sha256_text": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_sha256_text.m",
+      "sha256": "d9d12a5de7aca782409076d1f2610dd9dc7b8cb2fb83dfc7a11c500c664f8af3",
+      "bytes": 500,
+      "mtime_epoch_ms": 1.784364565689E+12
+    },
+    "transient_i3_atomic_save_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_atomic_save_mat.m",
+      "sha256": "c504403373de83aa19ac7e0ac2bc17835d80ca7926f257bf1ce9f59cf1f6984d",
+      "bytes": 1073,
+      "mtime_epoch_ms": 1.78436456569E+12
+    },
+    "transient_i3_relative_path": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_relative_path.m",
+      "sha256": "862592e31ad9f3180ccb9194239de34d00b3f49fedff8e0332005a5592e1ca6a",
+      "bytes": 483,
+      "mtime_epoch_ms": 1.784364565691E+12
+    },
+    "transient_i3_timestamp_now": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_timestamp_now.m",
+      "sha256": "8ecd7d8b64154b35e07f47a5dd4d54f32470f393f74078d4586ec37354dd3021",
+      "bytes": 213,
+      "mtime_epoch_ms": 1.784364565692E+12
+    },
+    "transient_i3_write_json": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_write_json.m",
+      "sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+      "bytes": 1122,
+      "mtime_epoch_ms": 1.784181356981E+12
+    }
+  },
+  "case_count": 16,
+  "data_quality_pass_count": 16,
+  "ordering_pass_count": 16,
+  "raw_architecture_above_actual_count": 8,
+  "maximum_raw_architecture_excess_mV": 0.22869903271161007,
+  "minimum_controllable_residual_mV": 0,
+  "maximum_controllable_residual_mV": 0.22060749071683983,
+  "group_summary": [
+    {
+      "transition_id": "T020_080",
+      "slew_A_per_us": 10,
+      "case_count": 2,
+      "physics_LB_mean_mV": 0.15172561781578997,
+      "architecture_LB_mean_mV": 27.567477128107534,
+      "actual_peak_mean_mV": 27.731999087629632,
+      "controllable_residual_mean_mV": 0.16452195952210147,
+      "ordering_pass_count": 2
+    },
+    {
+      "transition_id": "T020_080",
+      "slew_A_per_us": 100,
+      "case_count": 2,
+      "physics_LB_mean_mV": 0.161866095403862,
+      "architecture_LB_mean_mV": 29.833130510779238,
+      "actual_peak_mean_mV": 29.925481256067421,
+      "controllable_residual_mean_mV": 0.092350745288183322,
+      "ordering_pass_count": 2
+    },
+    {
+      "transition_id": "T050_100",
+      "slew_A_per_us": 10,
+      "case_count": 2,
+      "physics_LB_mean_mV": 0.0084371997089438544,
+      "architecture_LB_mean_mV": 23.803304583932594,
+      "actual_peak_mean_mV": 23.814111123390823,
+      "controllable_residual_mean_mV": 0.036449240599645272,
+      "ordering_pass_count": 2
+    },
+    {
+      "transition_id": "T050_100",
+      "slew_A_per_us": 100,
+      "case_count": 2,
+      "physics_LB_mean_mV": 0.00844546415690317,
+      "architecture_LB_mean_mV": 25.079313492578471,
+      "actual_peak_mean_mV": 25.09930236545005,
+      "controllable_residual_mean_mV": 0.019988872871579133,
+      "ordering_pass_count": 2
+    },
+    {
+      "transition_id": "T080_020",
+      "slew_A_per_us": 10,
+      "case_count": 2,
+      "physics_LB_mean_mV": 0.20702278743417457,
+      "architecture_LB_mean_mV": 28.031824393156157,
+      "actual_peak_mean_mV": 27.905235768915404,
+      "controllable_residual_mean_mV": 0,
+      "ordering_pass_count": 2
+    },
+    {
+      "transition_id": "T080_020",
+      "slew_A_per_us": 100,
+      "case_count": 2,
+      "physics_LB_mean_mV": 3.836287989852416,
+      "architecture_LB_mean_mV": 30.157602635936421,
+      "actual_peak_mean_mV": 30.156325376123505,
+      "controllable_residual_mean_mV": 0.035770599053353,
+      "ordering_pass_count": 2
+    },
+    {
+      "transition_id": "T100_050",
+      "slew_A_per_us": 10,
+      "case_count": 2,
+      "physics_LB_mean_mV": 0.05380341622740481,
+      "architecture_LB_mean_mV": 23.769348566311187,
+      "actual_peak_mean_mV": 23.638887315451939,
+      "controllable_residual_mean_mV": 0,
+      "ordering_pass_count": 2
+    },
+    {
+      "transition_id": "T100_050",
+      "slew_A_per_us": 100,
+      "case_count": 2,
+      "physics_LB_mean_mV": 1.1271399857851749,
+      "architecture_LB_mean_mV": 25.03705467413009,
+      "actual_peak_mean_mV": 25.027983314869552,
+      "controllable_residual_mean_mV": 0,
+      "ordering_pass_count": 2
+    }
+  ],
+  "first_failure": "",
+  "artifacts": {
+    "csv": {
+      "path": "results/transient_event_charge_i3/smoke/reachable_bound/reachable_bounds.csv",
+      "sha256": "4f7ed0a5398a55a1ce850726f09c79beeb818660031f67186066aff9786a1125",
+      "bytes": 4531
+    },
+    "mat": {
+      "path": "results/transient_event_charge_i3/smoke/reachable_bound/reachable_bounds.mat",
+      "sha256": "3b7f2d8f9207a6431be38aa4f07cad167463d6118208a4d8fc8fd8d1a1c47e50",
+      "bytes": 58648
+    },
+    "png": {
+      "path": "results/transient_event_charge_i3/smoke/reachable_bound/figures/reachable_bounds.png",
+      "sha256": "8b6ee1caea59c2c0d73fb3b321d71ea3ac2ccae816eb876ce8cad3b81a67a9c6",
+      "bytes": 59364
+    }
+  },
+  "pass": true
+}

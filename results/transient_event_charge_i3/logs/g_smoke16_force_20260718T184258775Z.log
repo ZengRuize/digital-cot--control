@@ -1,0 +1,41 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ✓ MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ✓ Simulink installed and licensed
+
+MATLAB Environment
+  ✓ All 7 tool entry points on path
+  ✓ Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ✓ matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ✓ shareMATLABSession available (MATLAB-side MCP components installed)
+  ✓ MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+{错误使用 matlab.internal.math.getdimarg
+维度参数必须是处于索引范围内的正整数标量。
+
+出错 trapz>getDimArg (第 90 行)
+    dim = matlab.internal.math.getdimarg(dim);
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 trapz (第 44 行)
+    dim = min(ndims(y)+1, getDimArg(dim));
+                          ^^^^^^^^^^^^^^
+出错 validate_reachable_bound_i3>boundPeak (第 378 行)
+charge = trapz(result.time_s(mask), max(gap(mask), 0));
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_reachable_bound_i3>evaluateBound (第 231 行)
+physicsPeak = boundPeak(physics, eventCase.metrics.baseline_vout_V, ...
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_reachable_bound_i3 (第 71 行)
+    rows(index) = evaluateBound(eventCase, criteria);
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
