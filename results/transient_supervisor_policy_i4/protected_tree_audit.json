@@ -1,0 +1,163 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-a0-v1",
+  "lifecycle_state": "FINAL",
+  "phase": "A0_PROTECTED_TREE_AND_TRACEABILITY",
+  "generated_at": "2026-07-18T16:11:48.352Z",
+  "finished_at": "2026-07-18T16:11:52.559Z",
+  "base_commit": "a23eb614021970c7816881a22677421019e0df11",
+  "expected_branch": "research/transient-supervisor-policy-i4",
+  "frozen_semantics": {
+    "TON_COUNT_MAX": 44,
+    "registered_q_high_ticks": 46,
+    "MIN_OFF_TICKS": 20,
+    "minimum_q_low_ticks": 21,
+    "powergui_sample_s": 2E-9,
+    "maximum_step_s": 2E-9
+  },
+  "pass": true,
+  "execution_status": "PASS",
+  "first_failure": "",
+  "current_head": "a23eb614021970c7816881a22677421019e0df11",
+  "current_branch": "research/transient-supervisor-policy-i4",
+  "branch_is_correct": true,
+  "base_is_descendant_of_a23eb61": true,
+  "ancestor_command_exit_code": 0,
+  "ancestor_command_output": "",
+  "protected_scopes": [
+    {
+      "id": "model",
+      "baseline_commit": "a23eb614021970c7816881a22677421019e0df11",
+      "paths": [
+        "model"
+      ],
+      "tracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" diff --name-only a23eb614021970c7816881a22677421019e0df11 -- \"model\"",
+      "untracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" ls-files --others --exclude-standard -- \"model\"",
+      "tracked_command_exit_code": 0,
+      "untracked_command_exit_code": 0,
+      "tracked_files": [],
+      "untracked_files": [],
+      "all_changed_files": [],
+      "diff_count": 0,
+      "pass": true,
+      "first_failure": ""
+    },
+    {
+      "id": "rtl",
+      "baseline_commit": "a23eb614021970c7816881a22677421019e0df11",
+      "paths": [
+        "rtl"
+      ],
+      "tracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" diff --name-only a23eb614021970c7816881a22677421019e0df11 -- \"rtl\"",
+      "untracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" ls-files --others --exclude-standard -- \"rtl\"",
+      "tracked_command_exit_code": 0,
+      "untracked_command_exit_code": 0,
+      "tracked_files": [],
+      "untracked_files": [],
+      "all_changed_files": [],
+      "diff_count": 0,
+      "pass": true,
+      "first_failure": ""
+    },
+    {
+      "id": "i1",
+      "baseline_commit": "a23eb614021970c7816881a22677421019e0df11",
+      "paths": [
+        "results/theory_validation"
+      ],
+      "tracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" diff --name-only a23eb614021970c7816881a22677421019e0df11 -- \"results/theory_validation\"",
+      "untracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" ls-files --others --exclude-standard -- \"results/theory_validation\"",
+      "tracked_command_exit_code": 0,
+      "untracked_command_exit_code": 0,
+      "tracked_files": [],
+      "untracked_files": [],
+      "all_changed_files": [],
+      "diff_count": 0,
+      "pass": true,
+      "first_failure": ""
+    },
+    {
+      "id": "i2",
+      "baseline_commit": "a23eb614021970c7816881a22677421019e0df11",
+      "paths": [
+        "results/ccm_frf_diagnostics_i2"
+      ],
+      "tracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" diff --name-only a23eb614021970c7816881a22677421019e0df11 -- \"results/ccm_frf_diagnostics_i2\"",
+      "untracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" ls-files --others --exclude-standard -- \"results/ccm_frf_diagnostics_i2\"",
+      "tracked_command_exit_code": 0,
+      "untracked_command_exit_code": 0,
+      "tracked_files": [],
+      "untracked_files": [],
+      "all_changed_files": [],
+      "diff_count": 0,
+      "pass": true,
+      "first_failure": ""
+    },
+    {
+      "id": "i3_normative",
+      "baseline_commit": "a23eb614021970c7816881a22677421019e0df11",
+      "paths": [
+        "results/transient_event_charge_i3"
+      ],
+      "tracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" diff --name-only a23eb614021970c7816881a22677421019e0df11 -- \"results/transient_event_charge_i3\"",
+      "untracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" ls-files --others --exclude-standard -- \"results/transient_event_charge_i3\"",
+      "tracked_command_exit_code": 0,
+      "untracked_command_exit_code": 0,
+      "tracked_files": [],
+      "untracked_files": [],
+      "all_changed_files": [],
+      "diff_count": 0,
+      "pass": true,
+      "first_failure": ""
+    },
+    {
+      "id": "i3_supporting_code",
+      "baseline_commit": "a23eb614021970c7816881a22677421019e0df11",
+      "paths": [
+        "verification/transient_event_charge_i3"
+      ],
+      "tracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" diff --name-only a23eb614021970c7816881a22677421019e0df11 -- \"verification/transient_event_charge_i3\"",
+      "untracked_command": "git -C \"C:\\Users\\zengruize\\Documents\\design_i4\" ls-files --others --exclude-standard -- \"verification/transient_event_charge_i3\"",
+      "tracked_command_exit_code": 0,
+      "untracked_command_exit_code": 0,
+      "tracked_files": [],
+      "untracked_files": [],
+      "all_changed_files": [],
+      "diff_count": 0,
+      "pass": true,
+      "first_failure": ""
+    }
+  ],
+  "model_diff": 0,
+  "rtl_diff": 0,
+  "i1_diff": 0,
+  "i2_diff": 0,
+  "i3_normative_diff": 0,
+  "i3_supporting_code_diff": 0,
+  "i3_normative_sha256": {
+    "policy": "normative integrity is the exact Git-protected tree and the exact SHA256SUMS blob at a23eb614; absent manifest entries that were not tracked by the base commit are reported as non-normative cache incompleteness and do not create a diff",
+    "manifest_relative_path": "results/transient_event_charge_i3/SHA256SUMS.txt",
+    "base_manifest_blob": "9e3e17e68a1cce578ed8b3802075d857336ee251",
+    "current_manifest_blob": "9e3e17e68a1cce578ed8b3802075d857336ee251",
+    "manifest_blob_matches": true,
+    "manifest_entry_count": 663,
+    "existing_entry_count": 533,
+    "missing_entry_count": 130,
+    "missing_tracked_entry_count": 0,
+    "missing_entry_preview": [
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L020_S0_B1_410fc624f7e9477ad18179e89d2f51103ff565bb71c40d7f412430d91b7641c4.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L020_S1_B2_db6d0802f8bcb2ea56972efc406d9c934f19486ae01e089805d0787813f34c54.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L020_S2_B3_a823efad81ea92781b2f05217378c0a3fa47ec874584166a6371946fb0eef58f.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L020_S3_B4_f48cf1cc41de64b1536996641a078d12566522bcd3d4ed220071a6ddf96addfe.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L020_S4_B4_176baa8b3004bde2689e8409f18a7f927168e3dd9d317acb65b448bf7310ecaa.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L050_S0_B1_10795ad390c0cd7f0cc5336999ca687c5cd7c8e94e9f27fcf4951c2fd943af3d.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L050_S1_B2_695e4653f71b913d24eeb4006bfce0d96d95b9192cf58727cbbbd80829093f8b.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L050_S2_B3_97b427f22bfee1fd95c2dfa40108aad55d567ab386a8611362d178c58f39e985.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L050_S3_B4_194fe1d6e7bb9a9dca871c9750b1f88bb37e906339177687430bd0aa75076dd7.mat",
+      "results/transient_event_charge_i3/action_snapshot_bank/a777a0f87177727d6e82efc1bba2613f67abb7ecee8ed016ed227a37dbd7085b/cases/L050_S4_B4_f738013abcc6627f80a257b10b079939d52c02cefb469de3258797a17a92af0c.mat"
+    ],
+    "runtime_manifest_complete": false,
+    "runtime_manifest_state": "INCONCLUSIVE_NON_NORMATIVE_CACHE_ABSENT",
+    "normative_pass": true
+  },
+  "protected_trees_pass": true
+}

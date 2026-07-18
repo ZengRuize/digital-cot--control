@@ -1,0 +1,48 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31516)
+
+===============================================
+Result: PASS
+
+TRANSIENT_I4_A0_MODEL_DIFF=0
+TRANSIENT_I4_A0_RTL_DIFF=0
+TRANSIENT_I4_A0_I1_DIFF=0
+TRANSIENT_I4_A0_I2_DIFF=0
+TRANSIENT_I4_A0_I3_NORMATIVE_DIFF=0
+TRANSIENT_I4_A0_BRANCH_IS_CORRECT=1
+TRANSIENT_I4_A0_BASE_IS_DESCENDANT=1
+TRANSIENT_I4_A0_PASS=1
+[����: Ŀ¼�Ѵ��ڡ�] 
+[> λ�ã�prepare_transient_harness_i3 (�� 24 ��)
+λ��: validate_i3_snapshot_replay_i4 (�� 114 ��)] 
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+{����ʹ�� assert
+Snapshot time 7.0466666666666667e-05 does not match request 7.0466666666666694e-05.
+
+���� validate_i3_snapshot_replay_i4>executeCase (�� 279 ��)
+assert(loaded.snapshot_op.snapshotTime == request.snapshot_time_s, ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� validate_i3_snapshot_replay_i4 (�� 150 ��)
+        caseResult = executeCase(harness.model_name, snapshotPath, ...
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

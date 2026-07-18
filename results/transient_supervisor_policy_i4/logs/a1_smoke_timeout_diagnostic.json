@@ -1,0 +1,21 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-nonnormative-failure-v1",
+  "classification": "NON_NORMATIVE_IMPLEMENTATION_DIAGNOSTIC",
+  "stage": "A1_SMOKE",
+  "started_at": "2026-07-18T15:51:02.848Z",
+  "preserved_at": "2026-07-18T15:55:00.000Z",
+  "outer_execution_failure": "The first PowerShell launcher used a 10 second command timeout and was terminated while the MATLAB child continued; the orphan child later stopped after one case.",
+  "first_case_id": "L080_S2_B2",
+  "first_case_artifact": "results/transient_supervisor_policy_i4/logs/a1_smoke_timeout_case1.mat",
+  "observed_logic_sample_count_replay": 481,
+  "observed_logic_sample_count_fresh": 481,
+  "observed_physical_sample_count_replay": 1000,
+  "observed_physical_sample_count_fresh": 1000,
+  "logic_timebase_max_abs_error_s": 1.3552527156068805e-20,
+  "physical_timebase_max_abs_error_s": 1.3552527156068805e-20,
+  "i3_inherited_alignment_tolerance_s": 1e-15,
+  "root_cause": "The initial i4 implementation required bitwise-equal floating-point time vectors instead of the i3 validated 1e-15 second alignment tolerance. The content-addressed case path was also too long for MATLAB HDF5 reopen on Windows.",
+  "scientific_threshold_changed": false,
+  "q_physical_zero_error_requirements_changed": false,
+  "evidence_deleted": false
+}

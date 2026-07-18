@@ -1,0 +1,13 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-a1-v1",
+  "lifecycle_state": "STARTED_PENDING",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "started_at": "2026-07-18T15:51:02.848Z",
+  "run_key": "4181f533c09636e1505972278d14a6ece0a82e1e5c47a81f5fdfa40eea644a7d",
+  "smoke": true,
+  "force_rerun": true,
+  "resume": true,
+  "target_case_count": 4,
+  "completed_case_count": 1,
+  "first_failure": "L080_S2_B2: logic_time=0 physical_time=0 q_mismatch=Inf internal_mismatch=Inf dV=Inf dI=[Inf Inf Inf Inf]"
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-config-signature-v1",
+  "lifecycle_state": "FINAL",
+  "signed_at": "2026-07-18T15:50:19.040Z",
+  "payload": {
+    "schema_version": "transient-supervisor-policy-i4-config-v1",
+    "base_commit": "a23eb614021970c7816881a22677421019e0df11",
+    "expected_branch": "research/transient-supervisor-policy-i4",
+    "frozen_semantics": {
+      "TON_COUNT_MAX": 44,
+      "registered_q_high_ticks": 46,
+      "MIN_OFF_TICKS": 20,
+      "minimum_q_low_ticks": 21,
+      "powergui_sample_s": 2E-9,
+      "maximum_step_s": 2E-9
+    },
+    "a1": {
+      "selection_seed": 2.0260718E+7,
+      "minimum_replay_case_count": 12,
+      "replay_window_s": 2E-6,
+      "q_mismatch_tolerance": 0,
+      "vout_max_abs_error_V": 0,
+      "phase_current_max_abs_error_A": 0,
+      "timebase_match_required": true
+    },
+    "event_phase": {
+      "peak_practical_effect_mV": 1,
+      "IAE_practical_effect_percent": 5,
+      "alpha": 0.05,
+      "bootstrap_count": 2000
+    },
+    "trigger": {
+      "minimum_calibration_case_count": 16,
+      "minimum_evaluation_case_count": 144,
+      "maximum_miss_count": 0,
+      "maximum_false_positive_episode_count": 0,
+      "maximum_P95_latency_ns": 400,
+      "maximum_latency_ns": 500,
+      "minimum_before_action_deadline_fraction": 0.95
+    },
+    "release_model": {
+      "relative_path": "model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20"
+    },
+    "i3_action_harness": {
+      "relative_path": "verification/transient_event_charge_i3/generated/four_phase_dcot_action_harness_i3.slx",
+      "sha256": "b989fe176d5c806b35f659feeb21b95b445caf430f8d81c53c6e7969c6cfd9fd"
+    }
+  },
+  "canonical_payload_json": "{\"schema_version\":\"transient-supervisor-policy-i4-config-v1\",\"base_commit\":\"a23eb614021970c7816881a22677421019e0df11\",\"expected_branch\":\"research/transient-supervisor-policy-i4\",\"frozen_semantics\":{\"TON_COUNT_MAX\":44,\"registered_q_high_ticks\":46,\"MIN_OFF_TICKS\":20,\"minimum_q_low_ticks\":21,\"powergui_sample_s\":2E-9,\"maximum_step_s\":2E-9},\"a1\":{\"selection_seed\":2.0260718E+7,\"minimum_replay_case_count\":12,\"replay_window_s\":2E-6,\"q_mismatch_tolerance\":0,\"vout_max_abs_error_V\":0,\"phase_current_max_abs_error_A\":0,\"timebase_match_required\":true},\"event_phase\":{\"peak_practical_effect_mV\":1,\"IAE_practical_effect_percent\":5,\"alpha\":0.05,\"bootstrap_count\":2000},\"trigger\":{\"minimum_calibration_case_count\":16,\"minimum_evaluation_case_count\":144,\"maximum_miss_count\":0,\"maximum_false_positive_episode_count\":0,\"maximum_P95_latency_ns\":400,\"maximum_latency_ns\":500,\"minimum_before_action_deadline_fraction\":0.95},\"release_model\":{\"relative_path\":\"model/four_phase_dcot_native_bittrue.slx\",\"sha256\":\"e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20\"},\"i3_action_harness\":{\"relative_path\":\"verification/transient_event_charge_i3/generated/four_phase_dcot_action_harness_i3.slx\",\"sha256\":\"b989fe176d5c806b35f659feeb21b95b445caf430f8d81c53c6e7969c6cfd9fd\"}}",
+  "payload_sha256": "dfb87e18baaa7bc2deeb337d5f67b797bde2dcb9a32d4834442d56d64406a6b4",
+  "config_file": {
+    "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/transient_i4_config.m",
+    "sha256": "b5066611a85fa364203d833ccc1b90acc958563b6bb1ea221153ba678b05e11e",
+    "bytes": 2943,
+    "mtime_epoch_ms": 1.784388850083E+12
+  },
+  "thresholds_frozen_before_smoke": true
+}

@@ -1,0 +1,113 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-a1-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "started_at": "2026-07-18T16:10:09.558Z",
+  "finished_at": "2026-07-18T16:11:05.269Z",
+  "smoke": true,
+  "force_rerun": false,
+  "resume": true,
+  "run_key": "4181f533c09636e1505972278d14a6ece0a82e1e5c47a81f5fdfa40eea644a7d",
+  "config_signature_sha256": "dfb87e18baaa7bc2deeb337d5f67b797bde2dcb9a32d4834442d56d64406a6b4",
+  "source_bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+  "source_snapshot_count": 80,
+  "selection": {
+    "mode": "fixed-seed stratified random replay",
+    "seed": 2.0260718E+7,
+    "selected_count": 4,
+    "selected_case_ids": [
+      "L080_S2_B2",
+      "L020_S4_B1",
+      "L050_S4_B2",
+      "L100_S4_B3"
+    ],
+    "selected_loads_A": [
+      80,
+      20,
+      50,
+      100
+    ],
+    "unique_load_count": 4,
+    "unique_fsm_state_count": 2,
+    "unique_accumulator_bin_count": 3,
+    "unique_q_pattern_count": 2
+  },
+  "model_name": "transient_i3_r6fc4c6b014086e57_full",
+  "harness_structural_sha256": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3",
+  "temporary_model_policy": "SLX created only below verification/transient_supervisor_policy_i4/generated and deleted after replay",
+  "simulation_api": "Simulink.SimulationInput -> sim -> Simulink.SimulationOutput",
+  "case_count": 4,
+  "passed_case_count": 4,
+  "failed_case_count": 0,
+  "q_mismatch_count": 0,
+  "internal_mismatch_count": 0,
+  "maximum_vout_error_V": 0,
+  "maximum_phase_current_error_A": 0,
+  "timebase_match": true,
+  "cleanup_pass": true,
+  "release_model_unchanged": true,
+  "release_model": {
+    "before": {
+      "path": "C:/Users/zengruize/Documents/design_i4/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784388671309E+12
+    },
+    "after": {
+      "path": "C:/Users/zengruize/Documents/design_i4/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784388671309E+12
+    }
+  },
+  "case_artifacts": [
+    {
+      "case_id": "L080_S2_B2",
+      "request_hash": "b5c4db834d2ac7d24dcabdfdefec5a3a3128a77cf55e2200fdbe1c1bc73a37a9",
+      "path": "results/transient_supervisor_policy_i4/a1_replay_bank/4181f533c09636e1/cases/L080_S2_B2_b5c4db834d2ac7d24dcabdfdefec5a3a3128a77cf55e2200fdbe1c1bc73a37a9_20260718160553172.mat",
+      "sha256": "906d85ff30b0b08b8ac92d82c0e3a1a5a0e7136a8c8462304105bf60fed77a81",
+      "bytes": 261896,
+      "pass": true,
+      "cache_reused": true
+    },
+    {
+      "case_id": "L020_S4_B1",
+      "request_hash": "d583f2b69dd01e2d720b24fd904c66401d0f5bda4075845946a985fba6664cb9",
+      "path": "results/transient_supervisor_policy_i4/a1_replay_bank/4181f533c09636e1/cases/L020_S4_B1_d583f2b69dd01e2d720b24fd904c66401d0f5bda4075845946a985fba6664cb9.mat",
+      "sha256": "34759e3096aa2b3941978eff71feaaa1d0874aa09523ecfb8eb9cbfb34a3640a",
+      "bytes": 261896,
+      "pass": true,
+      "cache_reused": true
+    },
+    {
+      "case_id": "L050_S4_B2",
+      "request_hash": "668ce5aacb5d5e76e52ff6a90c075ada146c3c6d787a86cbde8a5fd93fe6fb72",
+      "path": "results/transient_supervisor_policy_i4/a1_replay_bank/4181f533c09636e1/cases/L050_S4_B2_668ce5aacb5d5e76e52ff6a90c075ada146c3c6d787a86cbde8a5fd93fe6fb72.mat",
+      "sha256": "663f6b9c758b67b89e3751db76eefc536f24fe028661122e0eebf02da70d32e1",
+      "bytes": 261896,
+      "pass": true,
+      "cache_reused": true
+    },
+    {
+      "case_id": "L100_S4_B3",
+      "request_hash": "1235ea31d75386eca94f346b4c85d64dac3332f01a01ff72605dca7dad4cdea5",
+      "path": "results/transient_supervisor_policy_i4/a1_replay_bank/4181f533c09636e1/cases/L100_S4_B3_1235ea31d75386eca94f346b4c85d64dac3332f01a01ff72605dca7dad4cdea5.mat",
+      "sha256": "a2d63cfcd34865f0f955b0ce7ae80dbe9c6875a59d4c6dda2cd22fe2117d0d80",
+      "bytes": 261896,
+      "pass": true,
+      "cache_reused": true
+    }
+  ],
+  "csv_artifact": {
+    "path": "results/transient_supervisor_policy_i4/snapshot_replay_smoke.csv",
+    "sha256": "954345c38f379f456f7fad838d41e3f6941545627c8bd4ac090da04d624929d1",
+    "bytes": 1780
+  },
+  "mat_artifact": {
+    "path": "results/transient_supervisor_policy_i4/snapshot_replay_smoke.mat",
+    "sha256": "56719e99b1ee865a7a593e987a02529c8935a3543e7ecbb7be6e678894ae402d",
+    "bytes": 62720
+  },
+  "pass": true,
+  "first_failure": ""
+}
