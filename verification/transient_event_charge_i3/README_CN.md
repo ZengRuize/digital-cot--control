@@ -121,3 +121,26 @@ case 相同的积分边界规则是：在插值和 `cumtrapz` 前丢弃恢复后
 
 当前科研状态仍分离记录：B/C execution 为 `PASS`，事件初相效应在 E/F
 统计完成前为 `INCONCLUSIVE`；D 电荷恒等式为 `PASS`。
+
+## E–F 预测器与消融
+
+```matlab
+addpath('verification/transient_event_charge_i3');
+r = validate_transient_predictor_i3( ...
+    'Smoke', false, 'ForceRerun', false, 'Resume', true);
+```
+
+D0 在同一初始负载和 slew 组内执行 leave-one-case-out，目标 case 不进入
+平均响应延迟和总电流斜率标定。D1 显式加入 accumulator、FSM、频率码边界、
+Q pattern/Q age 和 minimum-off/rejection 层级。D2 是规范允许的
+event-conditioned physics replay：它使用精确 accepted/rejected 事件日程、
+事件前 Vout/四相电流和冻结功率参数，但不读取目标 case 的未来 Vout 或未来
+相电流，也不把事件日程写回 Simulink/Q/gate。
+
+全量 160 case 中，D2 的峰值幅度和峰时判据均为 160/160 PASS，首个 causal
+accepted Q 及 accepted/rejected 计数为零误差。D0 峰值 MAE 为
+`3.5834478 mV`，D2 为 `0.7292389 mV`，改善 `79.6498%`，超过固定 30%
+判据；相同 validation key 复验 `CACHE_HIT=1`。D0/D1 简化模型并未在全部
+case 通过，且 full D2 的改善同时包含事件日程与功率物理，因此
+`predictor_state=PASS`，但 `event_phase_effect_state` 仍保守记录为
+`INCONCLUSIVE`，不把相关性写成独立因果证明。
