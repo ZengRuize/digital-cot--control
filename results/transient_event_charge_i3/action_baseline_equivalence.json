@@ -1,0 +1,28 @@
+{
+  "schema_version": "I-action-baseline-equivalence-v1",
+  "execution_status": "PASS",
+  "case_count": 20,
+  "passed_case_count": 20,
+  "total_q_mismatch_count": 0,
+  "maximum_vout_delta_V": 0,
+  "maximum_phase_current_delta_A": 0,
+  "criteria": {
+    "q_mismatch_count": 0,
+    "maximum_vout_delta_V": 1E-12,
+    "maximum_phase_current_delta_A": 1E-9
+  },
+  "artifacts": {
+    "csv": {
+      "path": "results/transient_event_charge_i3/action_baseline_equivalence.csv",
+      "sha256": "cbbaac1d6a6b34a1f09bbf3b1797e3ee9e368a21938616000536e1392cd8630d",
+      "bytes": 14711
+    },
+    "mat": {
+      "path": "results/transient_event_charge_i3/action_baseline_equivalence.mat",
+      "sha256": "7768d592c03be5409a7de0c7a4433c683b516d248268609ed253461d840bad35",
+      "bytes": 783256
+    }
+  },
+  "first_failure": "",
+  "pass": true
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": "I-action-snapshot-progress-v1",
+  "lifecycle_state": "CASES_COMPLETE",
+  "bank_key": "7a9012ffb2a22d11378e30b59f7929d4f688a36bf987a4140ec9b678028842df",
+  "run_id": "r7a9012ffb2a22d11",
+  "target_count": 20,
+  "completed_count": 20,
+  "completed_case_ids": [
+    "L020_S4_B4",
+    "L020_S3_B4",
+    "L020_S2_B3",
+    "L020_S0_B1",
+    "L020_S1_B2",
+    "L050_S3_B4",
+    "L050_S4_B4",
+    "L050_S2_B3",
+    "L050_S0_B1",
+    "L050_S1_B2",
+    "L080_S2_B3",
+    "L080_S0_B1",
+    "L080_S1_B2",
+    "L080_S4_B4",
+    "L080_S3_B4",
+    "L100_S1_B2",
+    "L100_S2_B3",
+    "L100_S4_B4",
+    "L100_S3_B4",
+    "L100_S0_B1"
+  ],
+  "first_failure": "",
+  "updated_at": "2026-07-18T11:58:18.263Z"
+}

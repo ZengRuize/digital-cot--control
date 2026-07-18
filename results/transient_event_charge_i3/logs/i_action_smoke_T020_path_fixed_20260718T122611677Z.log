@@ -1,0 +1,82 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31517)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[����: ִ�� 'onCleanup' ����������ʱ���������´���:
+����ʹ�� close
+ͼ�������Ч��
+
+���� validate_action_primitives_i3>@()close(figureHandle) (�� 1776 ��)
+cleanup = onCleanup(@() close(figureHandle));
+                        ^^^^^^^^^^^^^^^^^^^
+���� onCleanup/delete (�� 25 ��)
+            obj.task();
+            ^^^^^^^^^^
+���� validate_action_primitives_i3>writeFigures (�� 1802 ��)
+clear cleanup;
+^^^^^
+���� validate_action_primitives_i3 (�� 146 ��)
+figureArtifacts = writeFigures(resultTable, paretoTable, paths, ...
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^] 
+[> λ�ã�validate_action_primitives_i3>writeFigures (�� 1802 ��)
+λ��: validate_action_primitives_i3 (�� 146 ��)] 
+[����: ִ�� 'onCleanup' ����������ʱ���������´���:
+����ʹ�� close
+ͼ�������Ч��
+
+���� validate_action_primitives_i3>@()close(figureHandle) (�� 1806 ��)
+cleanup = onCleanup(@() close(figureHandle));
+                        ^^^^^^^^^^^^^^^^^^^
+���� onCleanup/delete (�� 25 ��)
+            obj.task();
+            ^^^^^^^^^^
+���� validate_action_primitives_i3>writeFigures (�� 1827 ��)
+clear cleanup;
+^^^^^
+���� validate_action_primitives_i3 (�� 146 ��)
+figureArtifacts = writeFigures(resultTable, paretoTable, paths, ...
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^] 
+[> λ�ã�validate_action_primitives_i3>writeFigures (�� 1827 ��)
+λ��: validate_action_primitives_i3 (�� 146 ��)] 
+[����: ���Զ����ͼ����Ŀ��] 
+[> λ�ã�legend>process_inputs (�� 567 ��)
+λ��: legend>make_legend (�� 294 ��)
+λ��: legend (�� 245 ��)
+λ��: validate_action_primitives_i3>writeFigures (�� 1840 ��)
+λ��: validate_action_primitives_i3 (�� 146 ��)] 
+I_ACTION_CACHE_HIT=0
+I_ACTION_EXECUTION_STATUS=PASS
+I_ACTION_PRIMITIVE_STATE=PASS
+I_ACTION_BENEFIT_STATE=PASS
+I_ACTION_BASELINE_CASE_COUNT=1
+I_ACTION_CASE_COUNT=6
+I_ACTION_SIMULATED_COUNT=3
+I_ACTION_REJECTED_BY_SAFETY_COUNT=3
+I_ACTION_POSTHOC_SAFETY_FAIL_COUNT=0
+I_ACTION_INTERFACE_BYPASS=0
+I_ACTION_CLEANUP_PASS=1
+I_ACTION_MODEL_IDENTITY_PASS=1
+I_ACTION_PASS=1

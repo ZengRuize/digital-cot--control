@@ -1,9 +1,10 @@
 # 四相数字 DCOT 切载事件、电荷与可达域验证 i3
 
-本目录当前完成 A0–H：A0–A2 基线/监测/快照重放，B–D 事件扫频、
-因果时间线和电荷恒等式，E–F 预测器/消融，G 可达下界以及 H 确定性
-触发器。I 动作原语尚未完成；各阶段 execution 与 scientific 状态必须
-分别读取，不能用已通过的执行门掩盖 H 的科学失败。
+本目录已完成 A0–I：A0–A2 基线/监测/快照重放，B–D 事件扫频、
+因果时间线和电荷恒等式，E–F 预测器/消融，G 可达下界，H 确定性
+触发器以及 I 安全动作原语。各阶段 execution 与 scientific 状态必须
+分别读取，不能用已通过的执行门掩盖 H 的科学失败或事件初相结论的
+不确定性。
 
 ## A0 冻结基线
 
@@ -185,3 +186,79 @@ H execution 为 `PASS`，缓存复验 `CACHE_HIT=1`，但固定判据下科学�
 误触发 episode，P95/最大延迟为 `645.2083/695.8333 ns`，超过 smoke 前固定的
 `250/500 ns`。该失败不通过调阈值或放宽门槛规避。I 的任务门控只要求
 E/G 均 PASS，因此 H 失败证据保留，但不阻止按规范进入 I。
+
+## I 安全动作原语
+
+动作研究只使用 `verification/transient_event_charge_i3/generated/` 中的临时
+harness。发布 `model/`、`rtl/` 没有新增动态 Ton、gamma 或 block 接口。
+NQ 在新脉冲开始时锁存，gamma 只在 S3 后锁存，block 只屏蔽新 set；原 OCP、
+46/21 拍、最短关断和 10 ns 门驱死区始终有效。
+
+规范 action operating-point bank 为：
+
+```text
+bank key: 7a9012ffb2a22d11378e30b59f7929d4f688a36bf987a4140ec9b678028842df
+snapshot count: 20
+native ModelOperatingPoint: 20/20
+```
+
+两个早期 bank 因快照生成与消费端 logging 配置不一致而标记为
+`NON_NORMATIVE_MOP_COMPATIBILITY_FAIL.json`，只保留为失败证据，不进入规范
+结论。修正后 action-disabled 基线门控在 20 个代表快照上得到 Q、Vout 和四相
+原始电流零差异。
+
+full 动作扫描采用 4 个转换、每转换 5 个快照、每快照 6 个 coarse 动作，并对
+合格 Pareto 邻域自动细化：
+
+```text
+baseline: 20/20 PASS
+coarse: 120
+refinement: 30
+total actions: 150
+simulated/pass: 105/105
+REJECTED_BY_SAFETY: 45
+posthoc safety failure: 0
+interface bypass: 0
+Pareto points: 35
+```
+
+90 个动作满足峰值改善和 IAE 非劣判据，最大峰值改善 `19.061945 mV`，最大
+IAE 改善 `52.885576%`。50→100 A 的规范基线本身发生 OCP，其 30 个动作候选
+全部由安全门控拒绝；这属于正确的失败保留，不通过绕过 OCP 制造收益。
+
+动作只按 `ORACLE_LOAD_COMMAND_FOR_PRIMITIVE_CHARACTERIZATION` 表征。由于 H
+仍为 `MODEL_FAIL`，这些结果不能宣称确定性在线部署可用。
+
+## 总入口、报告和完整性
+
+全量缓存复验和总报告聚合：
+
+```matlab
+addpath('verification/transient_event_charge_i3');
+r = run_transient_event_charge_i3( ...
+    'ForceRerun', false, 'Resume', true);
+```
+
+只读取已完成证据并重建报告：
+
+```matlab
+r = run_transient_event_charge_i3('AggregateOnly', true);
+```
+
+规范输出为：
+
+```text
+results/transient_event_charge_i3/TRANSIENT_EVENT_CHARGE_REPORT.md
+results/transient_event_charge_i3/transient_event_charge_summary.json
+results/transient_event_charge_i3/SHA256SUMS.txt
+```
+
+生成和验证 SHA256：
+
+```powershell
+pwsh -NoProfile -File .\verification\transient_event_charge_i3\generate_transient_i3_sha256.ps1
+pwsh -NoProfile -File .\verification\transient_event_charge_i3\generate_transient_i3_sha256.ps1 -Verify
+```
+
+`logs/`、smoke/debug、运行时 progress/lock 和旧内容哈希目录不进入规范 SHA；
+它们不得删除，并由非规范隔离清单记录路径、大小和 SHA256。

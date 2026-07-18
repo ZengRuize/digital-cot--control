@@ -1,0 +1,12 @@
+{
+  "lifecycle_state": "NON_NORMATIVE_MOP_COMPATIBILITY_FAIL",
+  "recorded_at": "2026-07-18T11:59:55.4216814Z",
+  "bank_key": "bf6ae0f7b96c627778f55efda29484cc7de6bdc5b17a7c1fee598c3457cb3358",
+  "normative": false,
+  "first_failure": "Simulink rejected restoring the saved ModelOperatingPoint after the disposable action model was reconstructed.",
+  "root_causes": [
+    "snapshot capture used SignalLogging=off while the consumer used SignalLogging=on",
+    "the disposable harness did not own or remove slprj/sim/varcache/<model_name>"
+  ],
+  "disposition": "Evidence retained; excluded from all normative action results and SHA deliverables."
+}

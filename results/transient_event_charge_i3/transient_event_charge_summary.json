@@ -1,0 +1,167 @@
+{
+  "schema_version": "transient-event-charge-i3-summary-v1",
+  "lifecycle_state": "FINAL",
+  "generated_at": "2026-07-18T13:11:00.467Z",
+  "execution_status": "PASS",
+  "charge_identity_state": "PASS",
+  "operating_point_replay_state": "PASS",
+  "event_phase_effect_state": "INCONCLUSIVE",
+  "predictor_state": "PASS",
+  "reachable_bound_state": "PASS",
+  "trigger_state": "MODEL_FAIL",
+  "action_primitive_state": "PASS",
+  "final_full_regression_state": "PASS",
+  "action_benefit_state": "PASS",
+  "action_trigger_basis": "ORACLE_LOAD_COMMAND_FOR_PRIMITIVE_CHARACTERIZATION",
+  "deterministic_deployment_supported": false,
+  "pass": true,
+  "aggregate_only": true,
+  "provenance": {
+    "generation_model_baseline": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+    "i2_evidence_commit": "250850a9b45374a399371c41f46d411525c039d5",
+    "i3_start_commit": "250850a9b45374a399371c41f46d411525c039d5",
+    "i3_evidence_commit": "PENDING_FINAL_COMMIT",
+    "aggregation_head": "072ceab5f4d7c3e93af2c0e323b1718efc50c867",
+    "branch": "research/transient-event-charge-i3",
+    "action_run_key": "3d76fe41eb5e3345e3ae4585c8ab71e003883a70ca330c85d5ec2317828672c6",
+    "event_run_key": "79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd",
+    "snapshot_bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+    "action_snapshot_bank_key": "7a9012ffb2a22d11378e30b59f7929d4f688a36bf987a4140ec9b678028842df"
+  },
+  "frozen_semantics": {
+    "TON_COUNT_MAX": 44,
+    "registered_q_high_ticks": 46,
+    "MIN_OFF_TICKS": 20,
+    "minimum_q_low_ticks": 21,
+    "powergui_sample_s": 2E-9,
+    "maximum_step_s": 2E-9
+  },
+  "protected_tree": {
+    "pass": true,
+    "release_model_and_rtl_diff_count": 0,
+    "theory_validation_diff_count": 0,
+    "ccm_frf_diagnostics_i2_diff_count": 0
+  },
+  "automation": {
+    "id": "transient-event-charge-i3",
+    "creation_recorded": true,
+    "lifecycle_state": "CREATED",
+    "deletion_recorded": false
+  },
+  "metrics": {
+    "instrumentation": {
+      "TRANSIENT_I3_INSTRUMENTATION_Q_MISMATCH": 0,
+      "MAX_DV_MV": 0,
+      "MAX_DI_A": 0,
+      "TIMEBASE_MATCH": 1,
+      "RELEASE_MODEL_UNCHANGED": 1,
+      "INSTRUMENTATION_PASS": 1
+    },
+    "snapshot_replay": {
+      "snapshot_count": 80,
+      "load_count": 4,
+      "replay_case_count": 8,
+      "replay_passed_case_count": 8,
+      "maximum_vout_error_mV": 0,
+      "maximum_phase_current_error_A": 0
+    },
+    "event_sweep": {
+      "case_count": 160,
+      "passed_case_count": 160,
+      "all_causal_timelines_pass": true,
+      "ocp_case_count": 40,
+      "maximum_peak_deviation_mV": 30.39160665971119,
+      "maximum_phase_current_A": 36.674081872255414
+    },
+    "charge_identity": {
+      "case_count": 160,
+      "data_quality_passed_case_count": 160,
+      "identity_passed_case_count": 160,
+      "maximum_absolute_error_mV": 0.00068745758363686349,
+      "maximum_peak_error_mV": 0.00017636424853861854
+    },
+    "predictor": {
+      "case_count": 160,
+      "D2_peak_magnitude_pass_count": 160,
+      "D2_peak_time_pass_count": 160,
+      "D2_event_exact_pass": true,
+      "D0_peak_MAE_mV": 3.583447761365059,
+      "D2_peak_MAE_mV": 0.72923887575100588,
+      "D2_MAE_improvement_percent": 79.649797504702178
+    },
+    "reachable_bound": {
+      "case_count": 160,
+      "data_quality_pass_count": 160,
+      "ordering_pass_count": 160,
+      "maximum_raw_architecture_excess_mV": 0.29779118420125705,
+      "minimum_controllable_residual_mV": 0,
+      "maximum_controllable_residual_mV": 0.23200579326243531
+    },
+    "trigger": {
+      "calibration_case_count": 16,
+      "evaluation_case_count": 144,
+      "combined_miss_count": 0,
+      "combined_false_positive_episode_count": 26,
+      "combined_P95_latency_ns": 645.20833333332939,
+      "combined_max_latency_ns": 695.83333333332894
+    },
+    "action": {
+      "baseline_case_count": 20,
+      "baseline_q_mismatch_count": 0,
+      "baseline_maximum_vout_delta_mV": 0,
+      "baseline_maximum_phase_current_delta_A": 0,
+      "coarse_case_count": 120,
+      "refinement_case_count": 30,
+      "action_case_count": 150,
+      "simulated_action_count": 105,
+      "passed_action_count": 105,
+      "rejected_by_safety_count": 45,
+      "posthoc_safety_failure_count": 0,
+      "implementation_failure_count": 0,
+      "pareto_count": 35,
+      "beneficial_action_count": 90,
+      "maximum_peak_improvement_mV": 19.061945347368159,
+      "maximum_IAE_improvement_percent": 52.885576423724309
+    },
+    "final_regression": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "AB_MAX_DI_A": 0,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+      "A0_AB_METRICS_JSON_FRESH": 1,
+      "A0_AB_METRICS_JSON_BOUND": 1,
+      "A0_LOG_FALLBACK": 0,
+      "A0_FULL_REGRESSION_EXIT_CODE": 0,
+      "A0_HDL_COMPILE_ROOT_MARKER_COUNT": 2,
+      "A0_RTL_MANIFEST_FILE_COUNT": 11,
+      "A0_WRAPPER_PASS": 1,
+      "A0_RUN_COMPLETE": 1,
+      "FULL_REGRESSION_PASS": 1
+    }
+  },
+  "first_execution_failure": "",
+  "first_scientific_failure": "T020_080_R010_L020_S0_B3/COMBINED: latency=516.666667 ns fp=0 miss=0",
+  "unresolved_issues": [
+    "事件初相效应仍为 INCONCLUSIVE：完整 D2 同时包含事件日程和功率物理，尚未独立隔离事件初相的因果贡献。",
+    "确定性 COMBINED 触发器为 MODEL_FAIL：26 个误触发 episode，P95 645.208333 ns、最大 695.833333 ns。",
+    "动作原语只使用 ORACLE load-command 做表征；现有证据不支持确定性在线部署。",
+    "50->100 A 规范基线在事件 sweep 中发生 OCP，因此对应动作候选保留为 REJECTED_BY_SAFETY，不报告为可部署改善。"
+  ],
+  "commands": [
+    "addpath('verification/transient_event_charge_i3'); run_transient_event_charge_i3('ForceRerun',false,'Resume',true);",
+    "addpath('verification/transient_event_charge_i3'); validate_action_primitives_i3('Smoke',false,'ForceRerun',false,'Resume',true);",
+    "pwsh -NoProfile -File .\\verification\\run_full_regression.ps1",
+    "pwsh -NoProfile -File .\\verification\\transient_event_charge_i3\\generate_transient_i3_sha256.ps1",
+    "pwsh -NoProfile -File .\\verification\\transient_event_charge_i3\\generate_transient_i3_sha256.ps1 -Verify"
+  ],
+  "artifacts": {
+    "report": "results/transient_event_charge_i3/TRANSIENT_EVENT_CHARGE_REPORT.md",
+    "summary": "results/transient_event_charge_i3/transient_event_charge_summary.json",
+    "sha256": "results/transient_event_charge_i3/SHA256SUMS.txt"
+  }
+}
