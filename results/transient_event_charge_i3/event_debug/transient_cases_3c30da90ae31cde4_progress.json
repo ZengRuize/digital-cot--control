@@ -1,0 +1,16 @@
+{
+  "schema_version": "BCD-event-progress-v1",
+  "lifecycle_state": "CASES_COMPLETE",
+  "run_key": "3c30da90ae31cde4f48c1050b4eab31bdab94684847bfda2c08d7ea16c138aba",
+  "bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+  "smoke": true,
+  "target_count": 1,
+  "completed_count": 1,
+  "passed_count": 0,
+  "failed_count": 1,
+  "completed_case_ids": [
+    "T020_080_R100_L020_S0_B1"
+  ],
+  "first_failure": "[Simulink:SimState:SimStateStopTimeWarn] 模型 'transient_i3_r6fc4c6b014086e57_full' 的仿真已停止，因为停止时间小于或等于初始 ModelOperatingPoint 中存储的快照时间。如果要从指定的 ModelOperatingPoint 对象继续仿真，请增大停止时间。",
+  "updated_at": "2026-07-18T09:00:29.641Z"
+}

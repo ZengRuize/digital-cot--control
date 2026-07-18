@@ -1,0 +1,103 @@
+{
+  "schema_version": "D-charge-identity-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "charge_identity_state": "PASS",
+  "smoke": false,
+  "resume": true,
+  "force_rerun": true,
+  "case_filter": [
+    "T050_100_R010_L050_S1_B3",
+    "T050_100_R010_L050_S1_B4",
+    "T050_100_R100_L050_S1_B3",
+    "T050_100_R100_L050_S1_B4",
+    "T100_050_R010_L100_S1_B4",
+    "T100_050_R100_L100_S1_B4"
+  ],
+  "started_at": "2026-07-18T09:49:01.054Z",
+  "finished_at": "2026-07-18T09:49:07.923Z",
+  "validation_key": "8606cbd437a3ca9c0ee3975506003dacdd26ba4997feb4de400ba63458293920",
+  "source_run_key": "79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd",
+  "source_report": {
+    "path": "results/transient_event_charge_i3/transient_cases.json",
+    "sha256": "19e5ba0c1962fb0c130aee35d780b63c0b63f9514ac549b215bd4f9e49ff2510",
+    "bytes": 105201
+  },
+  "criteria": {
+    "declared_before_smoke": true,
+    "Cout_F": 0.00726,
+    "ESR_C_ohm": 9E-5,
+    "maximum_absolute_error_tolerance_V": 0.0002,
+    "first_peak_error_tolerance_V": 0.0001,
+    "finite_values_required": true,
+    "current_sign_rule": "iC = iL1+iL2+iL3+iL4-iLoad_measured",
+    "capacitor_voltage_rule": "vC = vout-ESR_C*iC",
+    "integration_rule": "vC0+cumtrapz(t,iC)/Cout",
+    "alignment_rule": "linear interpolation of measured load/raw iL onto Vout timebase",
+    "restored_boundary_samples_to_discard": 1,
+    "restored_boundary_rule": "discard the first logged physical sample after operating-point restore before interpolation and integration",
+    "empirical_fit_terms": 0
+  },
+  "scripts": {
+    "validate_charge_identity_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/validate_charge_identity_i3.m",
+      "sha256": "b5f45bfad1c3c02800d0e339933090b9fa88ce70fa56b3ad6807b05d9c255f4a",
+      "bytes": 18477,
+      "mtime_epoch_ms": 1.784368111368E+12
+    },
+    "transient_i3_file_identity": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_file_identity.m",
+      "sha256": "74d6513ddfe74490eb59a8d280df6c57babc5cfe6f8327709acf6955be0c0e98",
+      "bytes": 877,
+      "mtime_epoch_ms": 1.784364565688E+12
+    },
+    "transient_i3_sha256_text": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_sha256_text.m",
+      "sha256": "d9d12a5de7aca782409076d1f2610dd9dc7b8cb2fb83dfc7a11c500c664f8af3",
+      "bytes": 500,
+      "mtime_epoch_ms": 1.784364565689E+12
+    },
+    "transient_i3_atomic_save_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_atomic_save_mat.m",
+      "sha256": "c504403373de83aa19ac7e0ac2bc17835d80ca7926f257bf1ce9f59cf1f6984d",
+      "bytes": 1073,
+      "mtime_epoch_ms": 1.78436456569E+12
+    },
+    "transient_i3_relative_path": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_relative_path.m",
+      "sha256": "862592e31ad9f3180ccb9194239de34d00b3f49fedff8e0332005a5592e1ca6a",
+      "bytes": 483,
+      "mtime_epoch_ms": 1.784364565691E+12
+    },
+    "transient_i3_timestamp_now": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_timestamp_now.m",
+      "sha256": "8ecd7d8b64154b35e07f47a5dd4d54f32470f393f74078d4586ec37354dd3021",
+      "bytes": 213,
+      "mtime_epoch_ms": 1.784364565692E+12
+    },
+    "transient_i3_write_json": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_write_json.m",
+      "sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+      "bytes": 1122,
+      "mtime_epoch_ms": 1.784181356981E+12
+    }
+  },
+  "case_count": 6,
+  "data_quality_passed_case_count": 6,
+  "identity_passed_case_count": 6,
+  "identity_failed_case_count": 0,
+  "maximum_absolute_error_V": 6.80768361460693E-7,
+  "maximum_peak_error_V": 1.6864089757984146E-7,
+  "first_failure": "",
+  "csv_artifact": {
+    "path": "results/transient_event_charge_i3/charge_debug/charge_identity_8606cbd437a3ca9c.csv",
+    "sha256": "c06e438213d1d2b3622f5a429f1bc2518938fef7a40f53e6e721fdc7e0b6c531",
+    "bytes": 2840
+  },
+  "mat_artifact": {
+    "path": "results/transient_event_charge_i3/charge_debug/charge_identity_8606cbd437a3ca9c.mat",
+    "sha256": "1017dd37e4099d8b15dd0980b3aadf913f48744f4b29df83ebe6079291ea5061",
+    "bytes": 58360
+  },
+  "pass": true
+}

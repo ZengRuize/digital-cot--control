@@ -1,0 +1,16 @@
+{
+  "schema_version": "BCD-event-progress-v1",
+  "lifecycle_state": "CASES_COMPLETE",
+  "run_key": "45c848db092b17a09d12a42c1820c5ae0a8ca788a337d50a64da08f2b652a695",
+  "bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+  "smoke": true,
+  "target_count": 1,
+  "completed_count": 1,
+  "passed_count": 1,
+  "failed_count": 0,
+  "completed_case_ids": [
+    "T020_080_R100_L020_S0_B1"
+  ],
+  "first_failure": "",
+  "updated_at": "2026-07-18T09:03:47.511Z"
+}

@@ -1,0 +1,32 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+CORE_INPORT=1 SRC_SID=transient_i3_r6fc4c6b014086e57_full:667 SRC_PATH=transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/Reset_To_boolean LINE_NAME=
+CORE_INPORT=2 SRC_SID=transient_i3_r6fc4c6b014086e57_full:665 SRC_PATH=transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/VFB_Logic_Rate LINE_NAME=
+CORE_INPORT=3 SRC_SID=transient_i3_r6fc4c6b014086e57_full:668 SRC_PATH=transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL1_Logic_Rate LINE_NAME=
+CORE_INPORT=4 SRC_SID=transient_i3_r6fc4c6b014086e57_full:669 SRC_PATH=transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL2_Logic_Rate LINE_NAME=
+CORE_INPORT=5 SRC_SID=transient_i3_r6fc4c6b014086e57_full:670 SRC_PATH=transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL3_Logic_Rate LINE_NAME=
+CORE_INPORT=6 SRC_SID=transient_i3_r6fc4c6b014086e57_full:671 SRC_PATH=transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL4_Logic_Rate LINE_NAME=
+HARNESS_SHA=8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3
+CLEANUP_TEMP=0 SLXC=0 VARCACHE=0

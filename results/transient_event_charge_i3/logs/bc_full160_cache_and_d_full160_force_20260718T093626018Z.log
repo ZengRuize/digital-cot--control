@@ -1,0 +1,41 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+BCD_EVENT_CACHE_HIT=1
+BCD_EVENT_SMOKE=0
+BCD_EVENT_CASE_COUNT=160
+BCD_EVENT_PASSED_CASE_COUNT=160
+BCD_EVENT_FAILED_CASE_COUNT=0
+BCD_CAUSAL_TIMELINE_PASS=1
+BCD_EVENT_MAX_PEAK_DEVIATION_MV=30.39160665971119
+BCD_EVENT_MAX_PHASE_CURRENT_A=36.674081872255414
+BCD_EVENT_OCP_CASE_COUNT=40
+BCD_EVENT_EXECUTION_PASS=1
+D_CHARGE_CACHE_HIT=0
+D_CHARGE_SMOKE=0
+D_CHARGE_CASE_COUNT=160
+D_CHARGE_DATA_QUALITY_PASS_COUNT=160
+D_CHARGE_IDENTITY_PASS_COUNT=154
+D_CHARGE_MAX_ABS_ERROR_MV=6.8428287431233636
+D_CHARGE_MAX_PEAK_ERROR_MV=6.8425692836511232
+D_CHARGE_IDENTITY_STATE=MODEL_FAIL
+D_CHARGE_IDENTITY_PASS=0

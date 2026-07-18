@@ -1,0 +1,94 @@
+{
+  "schema_version": "D-charge-identity-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "charge_identity_state": "PASS",
+  "smoke": true,
+  "resume": true,
+  "force_rerun": true,
+  "case_filter": [],
+  "started_at": "2026-07-18T09:17:16.727Z",
+  "finished_at": "2026-07-18T09:17:28.536Z",
+  "validation_key": "2e62967c3259975c26d257378dfa492dcc3077188e36aebf6dfc4654aff64e85",
+  "source_run_key": "9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec",
+  "source_report": {
+    "path": "results/transient_event_charge_i3/smoke/bcd_smoke/transient_cases_smoke.json",
+    "sha256": "b14987a207035572cd019bb01bf7620cc1c136fd3ed15f20f04d40b7cf4fee08",
+    "bytes": 12760
+  },
+  "criteria": {
+    "declared_before_smoke": true,
+    "Cout_F": 0.00726,
+    "ESR_C_ohm": 9E-5,
+    "maximum_absolute_error_tolerance_V": 0.0002,
+    "first_peak_error_tolerance_V": 0.0001,
+    "finite_values_required": true,
+    "current_sign_rule": "iC = iL1+iL2+iL3+iL4-iLoad_measured",
+    "capacitor_voltage_rule": "vC = vout-ESR_C*iC",
+    "integration_rule": "vC0+cumtrapz(t,iC)/Cout",
+    "alignment_rule": "linear interpolation of measured load/raw iL onto Vout timebase",
+    "empirical_fit_terms": 0
+  },
+  "scripts": {
+    "validate_charge_identity_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/validate_charge_identity_i3.m",
+      "sha256": "33db888e9b5672be1e401cf6207a827f6184377d3907640bfa878b61225c7197",
+      "bytes": 17390,
+      "mtime_epoch_ms": 1.784365642342E+12
+    },
+    "transient_i3_file_identity": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_file_identity.m",
+      "sha256": "74d6513ddfe74490eb59a8d280df6c57babc5cfe6f8327709acf6955be0c0e98",
+      "bytes": 877,
+      "mtime_epoch_ms": 1.784364565688E+12
+    },
+    "transient_i3_sha256_text": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_sha256_text.m",
+      "sha256": "d9d12a5de7aca782409076d1f2610dd9dc7b8cb2fb83dfc7a11c500c664f8af3",
+      "bytes": 500,
+      "mtime_epoch_ms": 1.784364565689E+12
+    },
+    "transient_i3_atomic_save_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_atomic_save_mat.m",
+      "sha256": "c504403373de83aa19ac7e0ac2bc17835d80ca7926f257bf1ce9f59cf1f6984d",
+      "bytes": 1073,
+      "mtime_epoch_ms": 1.78436456569E+12
+    },
+    "transient_i3_relative_path": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_relative_path.m",
+      "sha256": "862592e31ad9f3180ccb9194239de34d00b3f49fedff8e0332005a5592e1ca6a",
+      "bytes": 483,
+      "mtime_epoch_ms": 1.784364565691E+12
+    },
+    "transient_i3_timestamp_now": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_timestamp_now.m",
+      "sha256": "8ecd7d8b64154b35e07f47a5dd4d54f32470f393f74078d4586ec37354dd3021",
+      "bytes": 213,
+      "mtime_epoch_ms": 1.784364565692E+12
+    },
+    "transient_i3_write_json": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_write_json.m",
+      "sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+      "bytes": 1122,
+      "mtime_epoch_ms": 1.784181356981E+12
+    }
+  },
+  "case_count": 8,
+  "data_quality_passed_case_count": 8,
+  "identity_passed_case_count": 8,
+  "identity_failed_case_count": 0,
+  "maximum_absolute_error_V": 6.8686331466949468E-7,
+  "maximum_peak_error_V": 1.6838904037808078E-7,
+  "first_failure": "",
+  "csv_artifact": {
+    "path": "results/transient_event_charge_i3/smoke/bcd_smoke/charge_identity_smoke.csv",
+    "sha256": "e3eab154f739b9f55ddeb48a31c541097269cfa18b961e32263cb21f8cd263c6",
+    "bytes": 3214
+  },
+  "mat_artifact": {
+    "path": "results/transient_event_charge_i3/smoke/bcd_smoke/charge_identity_smoke.mat",
+    "sha256": "205fdea1f4c85adcf418624e2d14b3c9d22f484e46e0321e1010c82866e13b75",
+    "bytes": 56080
+  },
+  "pass": true
+}

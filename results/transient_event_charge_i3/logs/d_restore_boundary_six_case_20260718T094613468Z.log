@@ -1,0 +1,27 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+ addpath('verification/transient_event_charge_i3'); f='verification/transient_event_charge_i3/validate_charge_identity_i3.m'; issues=checkcode(f,'-struct'); fprintf('D_CHECKCODE_ISSUE_COUNT=%d\n',numel(issues)); assert(isempty(issues)); ids=[" T050_100_R010_L050_S1_B3\;\T050_100_R010_L050_S1_B4\;\T050_100_R100_L050_S1_B3\;\T050_100_R100_L050_S1_B4\;\T100_050_R010_L100_S1_B4\;\T100_050_R100_L100_S1_B4\];
+                                                                                                                                                                                                                                                  |
+{����: �ַ���δ������ֹ��
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

@@ -1,0 +1,299 @@
+{
+  "schema_version": "BCD-event-sweep-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "event_phase_effect_state": "INCONCLUSIVE",
+  "smoke": true,
+  "resume": true,
+  "force_rerun": true,
+  "case_filter": [],
+  "started_at": "2026-07-18T09:14:39.048Z",
+  "finished_at": "2026-07-18T09:16:32.812Z",
+  "run_key": "9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec",
+  "bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+  "specification": {
+    "profile": "B/C four-phase DCOT event-phase sweep",
+    "smoke": true,
+    "selection_mode": "fixed 8-case transition/slew/state/bin smoke",
+    "case_filter": [],
+    "case_count": 8,
+    "transitions_A": [
+      [
+        20,
+        80
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        100,
+        50
+      ],
+      [
+        80,
+        20
+      ]
+    ],
+    "slew_rates_A_per_us": [
+      10,
+      100
+    ],
+    "pre_window_s": 2E-6,
+    "post_window_s": 3E-5,
+    "stop_time_s": 3.2E-5,
+    "maximum_step_s": 2E-9,
+    "logic_sample_s": 4.1666666666666668E-9,
+    "controller_sample_s": 4E-8,
+    "q_high_ticks": 46,
+    "minimum_q_low_ticks": 21,
+    "peak_search_window_s": 1E-5,
+    "settling_band_V": 0.002,
+    "settling_filter_window_s": 2E-7,
+    "set_acceptance_window_ticks": 8,
+    "external_input_interpolation": "linear ramp with fixed endpoints",
+    "output_storage": "short per-case physical/ADC/logic trace MAT v7.3"
+  },
+  "selection": {
+    "selection_mode": "fixed 8-case transition/slew/state/bin smoke",
+    "selected_case_ids": [
+      "T020_080_R010_L020_S0_B1",
+      "T020_080_R100_L020_S4_B4",
+      "T050_100_R010_L050_S1_B2",
+      "T050_100_R100_L050_S3_B4",
+      "T100_050_R010_L100_S2_B3",
+      "T100_050_R100_L100_S4_B1",
+      "T080_020_R010_L080_S3_B2",
+      "T080_020_R100_L080_S0_B4"
+    ],
+    "selected_count": 8,
+    "transition_count": 4,
+    "slew_count": 2,
+    "snapshot_count": 8,
+    "state_count": 5,
+    "accumulator_bin_count": 4,
+    "q_pattern_count": 5
+  },
+  "additional_logic_input_logging": {
+    "method": "temporary existing-port logging only; no added block/state",
+    "structure_hash_before_logging": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3",
+    "signals": [
+      {
+        "sid": "665",
+        "signal_name": "i3_vfb_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/VFB_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "668",
+        "signal_name": "i3_il1_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL1_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "669",
+        "signal_name": "i3_il2_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL2_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "670",
+        "signal_name": "i3_il3_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL3_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "671",
+        "signal_name": "i3_il4_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL4_Logic_Rate",
+        "streaming": true
+      }
+    ]
+  },
+  "release_model": {
+    "before": {
+      "path": "C:/Users/zengruize/Documents/design_i3/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784177285882E+12
+    },
+    "after": {
+      "path": "C:/Users/zengruize/Documents/design_i3/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784177285882E+12
+    },
+    "unchanged": true
+  },
+  "harness_structural_sha256": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3",
+  "scripts": {
+    "prepare_transient_harness_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/prepare_transient_harness_i3.m",
+      "sha256": "6b7bab3ce157dc062ca2443438fe42cf58e5e40e18f01e19157cff51611a228a",
+      "bytes": 27864,
+      "mtime_epoch_ms": 1.784190401756E+12
+    },
+    "run_event_phase_sweep_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/run_event_phase_sweep_i3.m",
+      "sha256": "5068a300d51262149c61ede438595651859d603fbc0f2db80644f6b758c8eb55",
+      "bytes": 40535,
+      "mtime_epoch_ms": 1.784366014459E+12
+    },
+    "extract_causal_timeline_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/extract_causal_timeline_i3.m",
+      "sha256": "9aaeab446345f9e2fa4f3bf7cf41b8c0f93b4dcb9feb2ed18df01005583d64d7",
+      "bytes": 14795,
+      "mtime_epoch_ms": 1.784364729566E+12
+    },
+    "transient_i3_file_identity": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_file_identity.m",
+      "sha256": "74d6513ddfe74490eb59a8d280df6c57babc5cfe6f8327709acf6955be0c0e98",
+      "bytes": 877,
+      "mtime_epoch_ms": 1.784364565688E+12
+    },
+    "transient_i3_sha256_text": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_sha256_text.m",
+      "sha256": "d9d12a5de7aca782409076d1f2610dd9dc7b8cb2fb83dfc7a11c500c664f8af3",
+      "bytes": 500,
+      "mtime_epoch_ms": 1.784364565689E+12
+    },
+    "transient_i3_atomic_save_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_atomic_save_mat.m",
+      "sha256": "c504403373de83aa19ac7e0ac2bc17835d80ca7926f257bf1ce9f59cf1f6984d",
+      "bytes": 1073,
+      "mtime_epoch_ms": 1.78436456569E+12
+    },
+    "transient_i3_relative_path": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_relative_path.m",
+      "sha256": "862592e31ad9f3180ccb9194239de34d00b3f49fedff8e0332005a5592e1ca6a",
+      "bytes": 483,
+      "mtime_epoch_ms": 1.784364565691E+12
+    },
+    "transient_i3_timestamp_now": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_timestamp_now.m",
+      "sha256": "8ecd7d8b64154b35e07f47a5dd4d54f32470f393f74078d4586ec37354dd3021",
+      "bytes": 213,
+      "mtime_epoch_ms": 1.784364565692E+12
+    },
+    "transient_i3_write_json": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_write_json.m",
+      "sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+      "bytes": 1122,
+      "mtime_epoch_ms": 1.784181356981E+12
+    }
+  },
+  "case_count": 8,
+  "passed_case_count": 8,
+  "failed_case_count": 0,
+  "first_failure": "",
+  "case_artifacts": [
+    {
+      "case_id": "T020_080_R010_L020_S0_B1",
+      "transition_id": "T020_080",
+      "content_hash": "722978594e1a4dac2216482b17fcae8e2008f481a547d15093f004fad80546cb",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T020_080_R010_L020_S0_B1_722978594e1a4dac2216482b17fcae8e2008f481a547d15093f004fad80546cb.mat",
+      "sha256": "ceb5db7e4ec745002a069e88ee1a430e0c84638aebed7a4f3236dc4e084f72bc",
+      "bytes": 2.034875E+6,
+      "pass": true,
+      "cache_reused": false
+    },
+    {
+      "case_id": "T020_080_R100_L020_S4_B4",
+      "transition_id": "T020_080",
+      "content_hash": "03517da5e9b54ec77b24b0abae2516a86630ef4ecea2bac9d8f58b2df76225c5",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T020_080_R100_L020_S4_B4_03517da5e9b54ec77b24b0abae2516a86630ef4ecea2bac9d8f58b2df76225c5.mat",
+      "sha256": "4e894e2e6de251eb673b74258be020f55cf256b21ddbb3cfcec860aa68d53215",
+      "bytes": 2.06874E+6,
+      "pass": true,
+      "cache_reused": false
+    },
+    {
+      "case_id": "T050_100_R010_L050_S1_B2",
+      "transition_id": "T050_100",
+      "content_hash": "2aa14ec33286a97c09331fd7ddf6be7b16ed9efc0ca70b690f7ee5c667418d25",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T050_100_R010_L050_S1_B2_2aa14ec33286a97c09331fd7ddf6be7b16ed9efc0ca70b690f7ee5c667418d25.mat",
+      "sha256": "aa0c96c7cd1dbd07d678d3a249bb6166a4a1e96313eb74663b1549892f72959e",
+      "bytes": 2.072978E+6,
+      "pass": true,
+      "cache_reused": false
+    },
+    {
+      "case_id": "T050_100_R100_L050_S3_B4",
+      "transition_id": "T050_100",
+      "content_hash": "4aa0b347fe1108cf4eeaecace68d9f9f1e46ac8536d93242ff7b7e26eaebbac3",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T050_100_R100_L050_S3_B4_4aa0b347fe1108cf4eeaecace68d9f9f1e46ac8536d93242ff7b7e26eaebbac3.mat",
+      "sha256": "306364e64f10c6b84a603238d74b95613566f516d9a0fdc89b6faf370ecf3cc4",
+      "bytes": 2.065015E+6,
+      "pass": true,
+      "cache_reused": false
+    },
+    {
+      "case_id": "T100_050_R010_L100_S2_B3",
+      "transition_id": "T100_050",
+      "content_hash": "6921cea7c35a8bbde650a43e32e8bcb3ce13284f48743a153a686ab2b2f59eca",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T100_050_R010_L100_S2_B3_6921cea7c35a8bbde650a43e32e8bcb3ce13284f48743a153a686ab2b2f59eca.mat",
+      "sha256": "d38f644a506f9bb37b33cc3ad619570907d5deb461275de8b0722f98d84f85e2",
+      "bytes": 2.089425E+6,
+      "pass": true,
+      "cache_reused": false
+    },
+    {
+      "case_id": "T100_050_R100_L100_S4_B1",
+      "transition_id": "T100_050",
+      "content_hash": "98d4dff795935c140daa543b2c3eee91e82a7a91486b2a4782fee37c0a4a8fff",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T100_050_R100_L100_S4_B1_98d4dff795935c140daa543b2c3eee91e82a7a91486b2a4782fee37c0a4a8fff.mat",
+      "sha256": "cd331747b5febeef96e77dca1e37b33837fd3f540461306a552442cbde487a2b",
+      "bytes": 2.067466E+6,
+      "pass": true,
+      "cache_reused": false
+    },
+    {
+      "case_id": "T080_020_R010_L080_S3_B2",
+      "transition_id": "T080_020",
+      "content_hash": "aacb42fb51877166acaa4079723da0dd2157131b397840ae07148e73bd131e7c",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T080_020_R010_L080_S3_B2_aacb42fb51877166acaa4079723da0dd2157131b397840ae07148e73bd131e7c.mat",
+      "sha256": "9ea12bc7caf7598ae8a61c3ed2d124d4bb7ae8d3f4713beafb8d07de416bf03c",
+      "bytes": 2.080142E+6,
+      "pass": true,
+      "cache_reused": false
+    },
+    {
+      "case_id": "T080_020_R100_L080_S0_B4",
+      "transition_id": "T080_020",
+      "content_hash": "b051426faa060fdd9a398b2809ad6954d4bf598ce48cd42b6e9d060651d3ba81",
+      "path": "results/transient_event_charge_i3/event_case_bank/9a34518cbf2b599812910ce499b5ee2c87fb888d709adda6b65fc7f50c48d0ec/cases/T080_020_R100_L080_S0_B4_b051426faa060fdd9a398b2809ad6954d4bf598ce48cd42b6e9d060651d3ba81.mat",
+      "sha256": "210cfb917b1a85085b53aa45ac5f562390e19c0a9e1e3fb3ee440e9d91e47643",
+      "bytes": 2.048248E+6,
+      "pass": true,
+      "cache_reused": false
+    }
+  ],
+  "progress_artifact": {
+    "path": "results/transient_event_charge_i3/smoke/bcd_smoke/transient_cases_smoke_progress.json",
+    "sha256": "c6fe8a890a5979b56e7deffd662fc1f63de991dcf9c7cd2de0b4b5a7636ca272",
+    "bytes": 707
+  },
+  "csv_artifact": {
+    "path": "results/transient_event_charge_i3/smoke/bcd_smoke/transient_cases_smoke.csv",
+    "sha256": "30dcdfaa4b105ccb77926fd36f1170eecdc3ec7568661b359216c8db284d5007",
+    "bytes": 5097
+  },
+  "timeline_csv_artifact": {
+    "path": "results/transient_event_charge_i3/smoke/bcd_smoke/causal_timeline_smoke.csv",
+    "sha256": "9dfae062a0cf24f47ea0f58e6306f2685fecf380012a24e673df7dc33a394d52",
+    "bytes": 2907
+  },
+  "catalog_artifact": {
+    "path": "results/transient_event_charge_i3/smoke/bcd_smoke/transient_cases_smoke.mat",
+    "sha256": "740fd3acddee314dba8eb7add99ece9a0a92334dddfb552556ce9cae3fd9fb4f",
+    "bytes": 113184
+  },
+  "maximum_peak_deviation_mV": 30.354247407355594,
+  "maximum_phase_current_A": 36.4167795209719,
+  "total_accepted_set_count": 500,
+  "total_rejected_set_count": 0,
+  "ocp_case_count": 2,
+  "all_causal_timelines_pass": true,
+  "cleanup_pass": true,
+  "pass": true
+}

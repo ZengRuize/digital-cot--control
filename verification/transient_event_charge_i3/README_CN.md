@@ -1,7 +1,8 @@
 # 四相数字 DCOT 切载事件、电荷与可达域验证 i3
 
-本目录当前完成 A0 基线与追溯审计脚手架。后续阶段尚未运行，不能把
-A0 执行通过解释为事件初相、电荷恒等式、预测器或可达域的科学通过。
+本目录当前完成 A0–A2 基线/监测/快照重放门，以及 B–D 事件扫频、
+因果时间线和电荷恒等式门。E–I 尚未完成，不能把已通过的 execution gate
+解释为预测器、可达下界、触发器或动作原语的科学通过。
 
 ## A0 冻结基线
 
@@ -79,3 +80,44 @@ MATLAB/ModelSim 底层控制台的已知乱码按原始 transcript 保留，不�
 `PASS` 或 `IMPLEMENTATION_FAIL`；由于事件初相、电荷、预测器和可达域阶段尚未
 运行，A0 的科研状态始终为 `NOT_RUN_DUE_TO_GATE`。兼容字段 `pass=true` 只代表
 A0 审计执行通过，绝不代表科研结论通过。
+
+## A1–A2 已关闭阶段门
+
+- A1 临时 harness 的 logging 前后 Q、Vout、四相原始电流逐样点等价；
+- A2 建立 4 个负载、`5 FSM states × 4 accumulator bins` 的 80 个
+  `ModelOperatingPoint` 快照；
+- 8 个固定代表快照与从 t=0 新鲜运行的重放在 Q、内部状态、事件序列、
+  Vout 和四相原始电流上完全一致；
+- 权威快照 bank key 为
+  `6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456`。
+
+## B–D 事件和电荷验证
+
+全量事件矩阵由 4 个规范切载、2 个固定 slew rate 和每个初始负载 20 个
+快照构成，共 160 case。事件 sweep 只恢复 A2 operating point，并通过
+`Simulink.SimulationInput`/`SimulationOutput` 注入临时根 Inport 负载轨迹；
+发布 `model/`、`rtl/`、46/21 拍和 2 ns 基线均不改变。
+
+```matlab
+addpath('verification/transient_event_charge_i3');
+b = run_event_phase_sweep_i3( ...
+    'Smoke', false, 'ForceRerun', false, 'Resume', true);
+d = validate_charge_identity_i3( ...
+    'Smoke', false, 'ForceRerun', false, 'Resume', true);
+```
+
+权威 B/C run key 为
+`79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd`：
+160/160 case execution PASS，全部 post-load
+`S0->S1->S2->S3->S4->threshold->set->accepted Q` 因果链 PASS。
+
+D 首次全量运行保留了 154/160 的失败证据。首差异位于 operating-point
+恢复后的第一个记录样点；该样点的四相原始电流约为下一 2 ns 物理解算样点的
+一半，属于 Simscape/MOP 恢复输出边界，不属于连续物理轨迹。固定且对所有
+case 相同的积分边界规则是：在插值和 `cumtrapz` 前丢弃恢复后的第一个记录
+物理样点；不增加拟合项，也不修改 `0.2/0.1 mV` 门槛。修正后 160/160
+数据质量和恒等式 PASS，最大全窗误差 `0.0006874576 mV`，首峰误差
+`0.0001763643 mV`，相同内容哈希复验 `CACHE_HIT=1`。
+
+当前科研状态仍分离记录：B/C execution 为 `PASS`，事件初相效应在 E/F
+统计完成前为 `INCONCLUSIVE`；D 电荷恒等式为 `PASS`。

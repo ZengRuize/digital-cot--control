@@ -1,0 +1,224 @@
+{
+  "schema_version": "BCD-event-sweep-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "event_phase_effect_state": "INCONCLUSIVE",
+  "smoke": true,
+  "resume": true,
+  "force_rerun": true,
+  "case_filter": [
+    "T020_080_R100_L020_S0_B1"
+  ],
+  "started_at": "2026-07-18T08:59:28.609Z",
+  "finished_at": "2026-07-18T09:00:30.678Z",
+  "run_key": "3c30da90ae31cde4f48c1050b4eab31bdab94684847bfda2c08d7ea16c138aba",
+  "bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
+  "specification": {
+    "profile": "B/C four-phase DCOT event-phase sweep",
+    "smoke": true,
+    "selection_mode": "explicit CaseFilter",
+    "case_filter": [
+      "T020_080_R100_L020_S0_B1"
+    ],
+    "case_count": 1,
+    "transitions_A": [
+      [
+        20,
+        80
+      ],
+      [
+        50,
+        100
+      ],
+      [
+        100,
+        50
+      ],
+      [
+        80,
+        20
+      ]
+    ],
+    "slew_rates_A_per_us": [
+      10,
+      100
+    ],
+    "pre_window_s": 2E-6,
+    "post_window_s": 3E-5,
+    "stop_time_s": 3.2E-5,
+    "maximum_step_s": 2E-9,
+    "logic_sample_s": 4.1666666666666668E-9,
+    "controller_sample_s": 4E-8,
+    "q_high_ticks": 46,
+    "minimum_q_low_ticks": 21,
+    "peak_search_window_s": 1E-5,
+    "settling_band_V": 0.002,
+    "settling_filter_window_s": 2E-7,
+    "set_acceptance_window_ticks": 8,
+    "external_input_interpolation": "linear ramp with fixed endpoints",
+    "output_storage": "short per-case physical/ADC/logic trace MAT v7.3"
+  },
+  "selection": {
+    "selection_mode": "explicit CaseFilter",
+    "selected_case_ids": [
+      "T020_080_R100_L020_S0_B1"
+    ],
+    "selected_count": 1,
+    "transition_count": 1,
+    "slew_count": 1,
+    "snapshot_count": 1,
+    "state_count": 1,
+    "accumulator_bin_count": 1,
+    "q_pattern_count": 1
+  },
+  "additional_logic_input_logging": {
+    "method": "temporary existing-port logging only; no added block/state",
+    "structure_hash_before_logging": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3",
+    "signals": [
+      {
+        "sid": "665",
+        "signal_name": "i3_vfb_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/VFB_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "668",
+        "signal_name": "i3_il1_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL1_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "669",
+        "signal_name": "i3_il2_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL2_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "670",
+        "signal_name": "i3_il3_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL3_Logic_Rate",
+        "streaming": true
+      },
+      {
+        "sid": "671",
+        "signal_name": "i3_il4_logic",
+        "source_path": "transient_i3_r6fc4c6b014086e57_full/DCOT_Verilog_Equivalent_4Phase/IL4_Logic_Rate",
+        "streaming": true
+      }
+    ]
+  },
+  "release_model": {
+    "before": {
+      "path": "C:/Users/zengruize/Documents/design_i3/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784177285882E+12
+    },
+    "after": {
+      "path": "C:/Users/zengruize/Documents/design_i3/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784177285882E+12
+    },
+    "unchanged": true
+  },
+  "harness_structural_sha256": "8f69ef877c9156c4a95234d46ce4d1c5206f39314334567191b10109078929c3",
+  "scripts": {
+    "prepare_transient_harness_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/prepare_transient_harness_i3.m",
+      "sha256": "6b7bab3ce157dc062ca2443438fe42cf58e5e40e18f01e19157cff51611a228a",
+      "bytes": 27864,
+      "mtime_epoch_ms": 1.784190401756E+12
+    },
+    "run_event_phase_sweep_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/run_event_phase_sweep_i3.m",
+      "sha256": "ce243311d6675cc9d6cb686854541c0c07e2964faefb6e663fb52fbddfa56e4a",
+      "bytes": 39641,
+      "mtime_epoch_ms": 1.78436510361E+12
+    },
+    "extract_causal_timeline_i3": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/extract_causal_timeline_i3.m",
+      "sha256": "9aaeab446345f9e2fa4f3bf7cf41b8c0f93b4dcb9feb2ed18df01005583d64d7",
+      "bytes": 14795,
+      "mtime_epoch_ms": 1.784364729566E+12
+    },
+    "transient_i3_file_identity": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_file_identity.m",
+      "sha256": "74d6513ddfe74490eb59a8d280df6c57babc5cfe6f8327709acf6955be0c0e98",
+      "bytes": 877,
+      "mtime_epoch_ms": 1.784364565688E+12
+    },
+    "transient_i3_sha256_text": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_sha256_text.m",
+      "sha256": "d9d12a5de7aca782409076d1f2610dd9dc7b8cb2fb83dfc7a11c500c664f8af3",
+      "bytes": 500,
+      "mtime_epoch_ms": 1.784364565689E+12
+    },
+    "transient_i3_atomic_save_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_atomic_save_mat.m",
+      "sha256": "c504403373de83aa19ac7e0ac2bc17835d80ca7926f257bf1ce9f59cf1f6984d",
+      "bytes": 1073,
+      "mtime_epoch_ms": 1.78436456569E+12
+    },
+    "transient_i3_relative_path": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_relative_path.m",
+      "sha256": "862592e31ad9f3180ccb9194239de34d00b3f49fedff8e0332005a5592e1ca6a",
+      "bytes": 483,
+      "mtime_epoch_ms": 1.784364565691E+12
+    },
+    "transient_i3_timestamp_now": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_timestamp_now.m",
+      "sha256": "8ecd7d8b64154b35e07f47a5dd4d54f32470f393f74078d4586ec37354dd3021",
+      "bytes": 213,
+      "mtime_epoch_ms": 1.784364565692E+12
+    },
+    "transient_i3_write_json": {
+      "path": "C:/Users/zengruize/Documents/design_i3/verification/transient_event_charge_i3/transient_i3_write_json.m",
+      "sha256": "116b9cf4c39d6121e1fbe7e62ac0a9672e954133e8d19d57ab3b411a47674c81",
+      "bytes": 1122,
+      "mtime_epoch_ms": 1.784181356981E+12
+    }
+  },
+  "case_count": 1,
+  "passed_case_count": 0,
+  "failed_case_count": 1,
+  "first_failure": "[Simulink:SimState:SimStateStopTimeWarn] 模型 'transient_i3_r6fc4c6b014086e57_full' 的仿真已停止，因为停止时间小于或等于初始 ModelOperatingPoint 中存储的快照时间。如果要从指定的 ModelOperatingPoint 对象继续仿真，请增大停止时间。",
+  "case_artifacts": {
+    "case_id": "T020_080_R100_L020_S0_B1",
+    "transition_id": "T020_080",
+    "content_hash": "258cb81e040ca62a2cd80639baa81e6871519546c37a85fd306a97e35522d410",
+    "path": "results/transient_event_charge_i3/event_case_bank/3c30da90ae31cde4f48c1050b4eab31bdab94684847bfda2c08d7ea16c138aba/cases/T020_080_R100_L020_S0_B1_258cb81e040ca62a2cd80639baa81e6871519546c37a85fd306a97e35522d410.mat",
+    "sha256": "4152d532118c294457da3288a2f5164c9d6a314f4b8273594bb7e4662a1dd37e",
+    "bytes": 118488,
+    "pass": false,
+    "cache_reused": false
+  },
+  "progress_artifact": {
+    "path": "results/transient_event_charge_i3/event_debug/transient_cases_3c30da90ae31cde4_progress.json",
+    "sha256": "f76634645750e6de17654afd9c791dfe8c72478d7e51423ef4d816652a5fd4f8",
+    "bytes": 764
+  },
+  "csv_artifact": {
+    "path": "results/transient_event_charge_i3/event_debug/transient_cases_3c30da90ae31cde4.csv",
+    "sha256": "995a18d38a3d0e1bff1f6cc7fadda9a650bd40af5e162767941c20c24dc089bb",
+    "bytes": 1238
+  },
+  "timeline_csv_artifact": {
+    "path": "results/transient_event_charge_i3/event_debug/transient_cases_3c30da90ae31cde4_causal_timeline.csv",
+    "sha256": "ba80cda1bece36722bad34381f6025742f45fa52e97f64ac123b897cdde99f06",
+    "bytes": 594
+  },
+  "catalog_artifact": {
+    "path": "results/transient_event_charge_i3/event_debug/transient_cases_3c30da90ae31cde4.mat",
+    "sha256": "8781907bcf2760819598da41d2052047eac542dcf792455dc157c5151d6594ca",
+    "bytes": 102024
+  },
+  "maximum_peak_deviation_mV": null,
+  "maximum_phase_current_A": null,
+  "total_accepted_set_count": 0,
+  "total_rejected_set_count": 0,
+  "ocp_case_count": 0,
+  "all_causal_timelines_pass": false,
+  "cleanup_pass": true,
+  "pass": false
+}
