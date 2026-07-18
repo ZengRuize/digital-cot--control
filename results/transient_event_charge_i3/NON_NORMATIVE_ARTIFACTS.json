@@ -1,10 +1,10 @@
 {
   "schema_version": "transient-i3-nonnormative-manifest-v1",
-  "generated_at_utc": "2026-07-18T13:11:20.3871514Z",
+  "generated_at_utc": "2026-07-18T13:30:20.5567863Z",
   "policy": "Preserved evidence excluded from normative SHA and scientific aggregation; never deleted to manufacture PASS.",
   "normative_manifest": "results/transient_event_charge_i3/SHA256SUMS.txt",
-  "file_count": 334,
-  "total_bytes": 458239003,
+  "file_count": 335,
+  "total_bytes": 458260551,
   "files": [
     {
       "path": "results/transient_event_charge_i3/action_case_bank/3d76fe41eb5e3345e3ae4585c8ab71e003883a70ca330c85d5ec2317828672c6/action_progress.json",
@@ -909,6 +909,14 @@
       "bytes": 1032,
       "git_tracked": true,
       "last_write_utc": "2026-07-18T10:24:56.3177884Z"
+    },
+    {
+      "path": "results/transient_event_charge_i3/logs/final_full_regression_e6a2ecb_20260718T131419475Z.log",
+      "classification": "HISTORICAL_LOG",
+      "sha256": "574a0d03e3c10683ce6e0143b45b88d8eedcf6c69efeadc74fbbab1429342e22",
+      "bytes": 21548,
+      "git_tracked": true,
+      "last_write_utc": "2026-07-18T13:21:15.3785921Z"
     },
     {
       "path": "results/transient_event_charge_i3/logs/g_checkcode_20260718T184225850Z.log",

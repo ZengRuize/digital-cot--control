@@ -1,0 +1,187 @@
+{
+  "model": "C:\\i3fr\\model\\four_phase_dcot_native_bittrue.slx",
+  "stop_time_s": 0.00205,
+  "max_step_s": 2E-9,
+  "powergui_sample_s": 2E-9,
+  "adc_sample_s": 4E-8,
+  "logic_clock_s": 4.1666666666666668E-9,
+  "current_adc_counts_per_A": 205,
+  "function_block_count": 0,
+  "nonfinite_value_count": 0,
+  "plateaus": [
+    {
+      "name": "10A",
+      "vout_mean_V": 1.0157730790004238,
+      "vout_min_V": 1.015258064088993,
+      "vout_max_V": 1.0162085752126302,
+      "vout_ripple_pp_mV": 0.95051112363719881,
+      "phase_frequency_kHz": [
+        263.35040234089234,
+        263.33113890716947,
+        263.33646141628714,
+        263.33646141630589
+      ],
+      "phase_current_mean_A": [
+        2.4983871021995285,
+        2.4877638408159011,
+        2.4910313463912463,
+        2.5073688742679732
+      ],
+      "phase_current_imbalance_A": 0.019605033452072096
+    },
+    {
+      "name": "60A",
+      "vout_mean_V": 0.99155253639022845,
+      "vout_min_V": 0.9901675113675853,
+      "vout_max_V": 0.99320966686471845,
+      "vout_ripple_pp_mV": 3.0421554971331588,
+      "phase_frequency_kHz": [
+        538.71288535303256,
+        538.7205387205388,
+        538.64497124421348,
+        538.56942496493707
+      ],
+      "phase_current_mean_A": [
+        14.995642137706367,
+        14.999419992067157,
+        14.955570872157669,
+        14.968402572322177
+      ],
+      "phase_current_imbalance_A": 0.043849119909488365
+    },
+    {
+      "name": "100A",
+      "vout_mean_V": 0.98597367195842434,
+      "vout_min_V": 0.984906921624364,
+      "vout_max_V": 0.98762543803964786,
+      "vout_ripple_pp_mV": 2.718516415283867,
+      "phase_frequency_kHz": [
+        592.50946836863477,
+        592.59259259264718,
+        592.59259259259181,
+        592.50946836863477
+      ],
+      "phase_current_mean_A": [
+        24.973400263994641,
+        25.015156933760753,
+        24.971684949054236,
+        24.967066993517175
+      ],
+      "phase_current_imbalance_A": 0.048089940243578155
+    },
+    {
+      "name": "50A",
+      "vout_mean_V": 0.99286398307924661,
+      "vout_min_V": 0.99022171087083022,
+      "vout_max_V": 0.99440927682088087,
+      "vout_ripple_pp_mV": 4.1875659500506535,
+      "phase_frequency_kHz": [
+        525.62122701109024,
+        525.621227011091,
+        525.4478248507744,
+        525.54744525547426
+      ],
+      "phase_current_mean_A": [
+        12.588480470248586,
+        12.394393690137914,
+        12.573093353967398,
+        12.50649907992015
+      ],
+      "phase_current_imbalance_A": 0.1940867801106716
+    },
+    {
+      "name": "20A",
+      "vout_mean_V": 0.99695244111270365,
+      "vout_min_V": 0.99643362189741713,
+      "vout_max_V": 0.99746709569479952,
+      "vout_ripple_pp_mV": 1.0334737973823893,
+      "phase_frequency_kHz": [
+        485.15476942510725,
+        485.20216756985303,
+        485.10369512576864,
+        485.15476942510782
+      ],
+      "phase_current_mean_A": [
+        4.9951336561955895,
+        4.9755297720943616,
+        5.0263391224194178,
+        5.0063821382065052
+      ],
+      "phase_current_imbalance_A": 0.05080935032505618
+    }
+  ],
+  "events": [
+    {
+      "time_s": 0.0012,
+      "from_A": 10,
+      "to_A": 60,
+      "pre_vout_mean_V": 1.0157695057393361,
+      "min_V": 0.97658390114860461,
+      "max_V": 1.0159152098438511,
+      "undershoot_from_pre_mV": 39.1856045907315,
+      "overshoot_from_pre_mV": 0.14570410451497651
+    },
+    {
+      "time_s": 0.001405,
+      "from_A": 60,
+      "to_A": 100,
+      "pre_vout_mean_V": 0.99158065768816506,
+      "min_V": 0.97210339186179573,
+      "max_V": 0.99323210492590375,
+      "undershoot_from_pre_mV": 19.477265826369326,
+      "overshoot_from_pre_mV": 1.6514472377386902
+    },
+    {
+      "time_s": 0.001609,
+      "from_A": 100,
+      "to_A": 50,
+      "pre_vout_mean_V": 0.98607548426088165,
+      "min_V": 0.98414376972502371,
+      "max_V": 1.0098791888780223,
+      "undershoot_from_pre_mV": 1.9317145358579424,
+      "overshoot_from_pre_mV": 23.803704617140653
+    },
+    {
+      "time_s": 0.001814,
+      "from_A": 50,
+      "to_A": 20,
+      "pre_vout_mean_V": 0.99294354149064989,
+      "min_V": 0.99276420201461735,
+      "max_V": 1.0077501800678412,
+      "undershoot_from_pre_mV": 0.1793394760325473,
+      "overshoot_from_pre_mV": 14.806638577191332
+    }
+  ],
+  "vout_global_min_V": 0.97210339186179573,
+  "vout_global_max_V": 1.0162085752126302,
+  "vout_worst_abs_error_mV": 27.896608138204272,
+  "phase_current_min_A": [
+    -1.2048780487804878,
+    -1.2048780487804878,
+    -1.2048780487804878,
+    -1.2048780487804878
+  ],
+  "phase_current_max_A": [
+    34.68780487804878,
+    34.385365853658534,
+    34.31707317073171,
+    34.4780487804878
+  ],
+  "shootthrough_detected": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "pass_plateau_regulation": true,
+  "pass_global_regulation": true,
+  "pass_ripple": true,
+  "pass_event_transient": true,
+  "pass_switching_active": true,
+  "pass_no_shootthrough": true,
+  "pass_phase_balance": true,
+  "pass_peak_current_limit": true,
+  "pass_finite_signals": true,
+  "pass_no_function_blocks": true,
+  "pass": true
+}

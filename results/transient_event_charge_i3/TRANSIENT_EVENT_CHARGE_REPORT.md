@@ -34,6 +34,7 @@
 - G：`160/160` 满足固定容差下的 `physics_LB <= architecture_LB <= actual_peak`；最大原始 architecture excess 为 `0.297791 mV`。
 - H：独立评估 `144` case，COMBINED 漏检 `0`、误触发 episode `26`、P95/最大延迟 `645.208333/695.833333 ns`，因此为 `MODEL_FAIL`。
 - I：`20` 个基线门控 Q/Vout/相电流零差异；`150` 个动作中 `105` 个安全仿真通过、`45` 个前置拒绝，后验安全失败 `0`；`35` 个 Pareto 点，最大峰值改善 `19.061945 mV`。
+- 最终完整回归（提交 `e6a2ecbc968b8b1e5140d40b449cf57ef74bf869`）：native/RTL mismatch `0`，联合仿真 unknown `0`，A/B Q/内部 mismatch `0/0`，Vout/相电流最大差 `0 mV / 0 A`，模型参数 mismatch `0`，`FULL_REGRESSION_PASS=1`。
 
 ## 第一处失败
 
@@ -66,6 +67,6 @@ pwsh -NoProfile -File .\verification\transient_event_charge_i3\generate_transien
 - generation model baseline: `b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2`
 - i2 evidence commit: `250850a9b45374a399371c41f46d411525c039d5`
 - i3 start commit: `250850a9b45374a399371c41f46d411525c039d5`
-- i3 evidence commit: `PENDING_FINAL_COMMIT`
-- automation lifecycle: `CREATED`
+- i3 evidence commit: `e6a2ecbc968b8b1e5140d40b449cf57ef74bf869`
+- automation lifecycle: `DELETED`
 - 规范文件由 `SHA256SUMS.txt` 绑定；`logs/`、smoke/debug 和旧内容哈希缓存不进入规范 SHA，但保留在非规范隔离清单中。

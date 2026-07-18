@@ -1,0 +1,141 @@
+{
+  "schema_version": "transient-i3-final-regression-v1",
+  "lifecycle_state": "FINAL",
+  "generated_at_utc": "2026-07-18T13:24:30.8114475Z",
+  "execution_status": "PASS",
+  "final_full_regression_state": "PASS",
+  "source_commit": "e6a2ecbc968b8b1e5140d40b449cf57ef74bf869",
+  "source_worktree": "C:/i3fr",
+  "command": "pwsh -NoProfile -File .\\verification\\run_full_regression.ps1",
+  "metrics": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 0.0,
+    "NATIVE_RTL_UNKNOWN_COUNT": 0.0,
+    "JOINT_COSIM_TOTAL_MISMATCH": 0.0,
+    "JOINT_COSIM_UNKNOWN_COUNT": 0.0,
+    "AB_Q_MISMATCH": 0.0,
+    "AB_INTERNAL_MISMATCH": 0.0,
+    "AB_MAX_DV_MV": 0.0,
+    "AB_MAX_DI_A": 0.0,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0.0,
+    "FULL_REGRESSION_PASS": 1.0,
+    "FINAL_REGRESSION_EXIT_CODE": 0.0
+  },
+  "expected_metrics": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 0,
+    "NATIVE_RTL_UNKNOWN_COUNT": 0,
+    "JOINT_COSIM_TOTAL_MISMATCH": 0,
+    "JOINT_COSIM_UNKNOWN_COUNT": 0,
+    "AB_Q_MISMATCH": 0,
+    "AB_INTERNAL_MISMATCH": 0,
+    "AB_MAX_DV_MV": 0,
+    "AB_MAX_DI_A": 0,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+    "FULL_REGRESSION_PASS": 1,
+    "FINAL_REGRESSION_EXIT_CODE": 0
+  },
+  "log_json_cross_checks": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 0.0,
+    "NATIVE_RTL_UNKNOWN_COUNT": 0.0,
+    "JOINT_COSIM_TOTAL_MISMATCH": 0.0,
+    "JOINT_COSIM_UNKNOWN_COUNT": 0.0,
+    "AB_Q_MISMATCH": 0.0,
+    "AB_MAX_DV_MV": 0.0,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0.0
+  },
+  "protected_tree": {
+    "release_model_and_rtl": {
+      "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+      "paths": [
+        "model",
+        "rtl"
+      ],
+      "committed_diff_files": [],
+      "committed_diff_count": 0,
+      "worktree_status_entries": [],
+      "worktree_status_count": 0,
+      "pass": true
+    },
+    "theory_validation": {
+      "baseline_commit": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
+      "paths": [
+        "results/theory_validation"
+      ],
+      "committed_diff_files": [],
+      "committed_diff_count": 0,
+      "worktree_status_entries": [],
+      "worktree_status_count": 0,
+      "pass": true
+    },
+    "ccm_frf_diagnostics_i2": {
+      "baseline_commit": "250850a9b45374a399371c41f46d411525c039d5",
+      "paths": [
+        "results/ccm_frf_diagnostics_i2"
+      ],
+      "committed_diff_files": [],
+      "committed_diff_count": 0,
+      "worktree_status_entries": [],
+      "worktree_status_count": 0,
+      "pass": true
+    }
+  },
+  "protected_tree_pass": true,
+  "failed_metrics": [],
+  "first_failure": "",
+  "artifacts": {
+    "equivalence_summary": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/equivalence_summary.json",
+      "sha256": "6fe9f82a091b22ebdc45736da62ab56b195f873d7b6162c3805c3fa3567e2d31",
+      "bytes": 3126,
+      "last_write_utc": "2026-07-18T13:15:08.0683277Z"
+    },
+    "joint_cosim_summary": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/joint_cosim_summary.json",
+      "sha256": "f46527531e65c7f1a62a0491f30d542ef3ff5d4bb14c6494819b4519e9ed48ce",
+      "bytes": 2593,
+      "last_write_utc": "2026-07-18T13:15:58.0889847Z"
+    },
+    "closed_loop_ab_metrics": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/closed_loop_ab_metrics.json",
+      "sha256": "82867909e091b8bf56194c348b90ce8a1a8b2d0e0674514add17171e79e6dec1",
+      "bytes": 939,
+      "last_write_utc": "2026-07-18T13:20:21.9910980Z"
+    },
+    "closed_loop_native_metrics": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/closed_loop_native_metrics.json",
+      "sha256": "0dfc301c6fe12fcf59d226557e385306d332b5dd57fed464007bed8538180018",
+      "bytes": 5136,
+      "last_write_utc": "2026-07-18T13:18:12.9198359Z"
+    },
+    "closed_loop_rtl_metrics": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/closed_loop_rtl_metrics.json",
+      "sha256": "a6d1ff163d592293ef1dc1f47d40addaaaab5bc03b2a30f22b9876af713e7cb0",
+      "bytes": 5131,
+      "last_write_utc": "2026-07-18T13:20:21.0877152Z"
+    },
+    "model_audit_summary": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/model_audit_summary.json",
+      "sha256": "c5194452b2ae62c460d4350c4fff148933a3f289dff677019188bac7f87872a4",
+      "bytes": 1830,
+      "last_write_utc": "2026-07-18T13:21:05.5293827Z"
+    },
+    "modelsim_equivalence_log": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/modelsim_equivalence.log",
+      "sha256": "1104a8b48aedb77660a64b8fed92cc862c5ab367ce299ba8a8ed4a4433ea9630",
+      "bytes": 2783,
+      "last_write_utc": "2026-07-18T13:21:15.2167697Z"
+    },
+    "rtl_equivalence_status": {
+      "path": "results/transient_event_charge_i3/final_regression_evidence/e6a2ecbc968b/rtl_equivalence_status.txt",
+      "sha256": "81843e0c84d2a540477a6322236f4a429e8cd40a1bf4dc14943d6b2b3baa5305",
+      "bytes": 82,
+      "last_write_utc": "2026-07-18T13:21:15.2144052Z"
+    },
+    "full_regression_log": {
+      "path": "results/transient_event_charge_i3/logs/final_full_regression_e6a2ecb_20260718T131419475Z.log",
+      "sha256": "574a0d03e3c10683ce6e0143b45b88d8eedcf6c69efeadc74fbbab1429342e22",
+      "bytes": 21548,
+      "last_write_utc": "2026-07-18T13:21:15.3785921Z"
+    }
+  },
+  "pass": true
+}

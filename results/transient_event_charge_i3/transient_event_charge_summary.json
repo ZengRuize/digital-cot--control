@@ -1,7 +1,7 @@
 {
   "schema_version": "transient-event-charge-i3-summary-v1",
   "lifecycle_state": "FINAL",
-  "generated_at": "2026-07-18T13:11:00.467Z",
+  "generated_at": "2026-07-18T13:29:55.501Z",
   "execution_status": "PASS",
   "charge_identity_state": "PASS",
   "operating_point_replay_state": "PASS",
@@ -20,13 +20,14 @@
     "generation_model_baseline": "b5b3fc1de290333fdf4ec69b58c2393a91b4f4a2",
     "i2_evidence_commit": "250850a9b45374a399371c41f46d411525c039d5",
     "i3_start_commit": "250850a9b45374a399371c41f46d411525c039d5",
-    "i3_evidence_commit": "PENDING_FINAL_COMMIT",
-    "aggregation_head": "072ceab5f4d7c3e93af2c0e323b1718efc50c867",
+    "i3_evidence_commit": "e6a2ecbc968b8b1e5140d40b449cf57ef74bf869",
+    "aggregation_head": "e6a2ecbc968b8b1e5140d40b449cf57ef74bf869",
     "branch": "research/transient-event-charge-i3",
     "action_run_key": "3d76fe41eb5e3345e3ae4585c8ab71e003883a70ca330c85d5ec2317828672c6",
     "event_run_key": "79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd",
     "snapshot_bank_key": "6fc4c6b014086e57340f10ea93bb2053ca67401fe0ff563f5746f999be01a456",
-    "action_snapshot_bank_key": "7a9012ffb2a22d11378e30b59f7929d4f688a36bf987a4140ec9b678028842df"
+    "action_snapshot_bank_key": "7a9012ffb2a22d11378e30b59f7929d4f688a36bf987a4140ec9b678028842df",
+    "final_regression_source_commit": "e6a2ecbc968b8b1e5140d40b449cf57ef74bf869"
   },
   "frozen_semantics": {
     "TON_COUNT_MAX": 44,
@@ -45,8 +46,8 @@
   "automation": {
     "id": "transient-event-charge-i3",
     "creation_recorded": true,
-    "lifecycle_state": "CREATED",
-    "deletion_recorded": false
+    "lifecycle_state": "DELETED",
+    "deletion_recorded": true
   },
   "metrics": {
     "instrumentation": {
@@ -133,15 +134,8 @@
       "AB_MAX_DV_MV": 0,
       "AB_MAX_DI_A": 0,
       "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
-      "A0_AB_METRICS_JSON_FRESH": 1,
-      "A0_AB_METRICS_JSON_BOUND": 1,
-      "A0_LOG_FALLBACK": 0,
-      "A0_FULL_REGRESSION_EXIT_CODE": 0,
-      "A0_HDL_COMPILE_ROOT_MARKER_COUNT": 2,
-      "A0_RTL_MANIFEST_FILE_COUNT": 11,
-      "A0_WRAPPER_PASS": 1,
-      "A0_RUN_COMPLETE": 1,
-      "FULL_REGRESSION_PASS": 1
+      "FULL_REGRESSION_PASS": 1,
+      "FINAL_REGRESSION_EXIT_CODE": 0
     }
   },
   "first_execution_failure": "",

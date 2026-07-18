@@ -1,0 +1,62 @@
+# do sim/modelsim/run_equivalence.do
+# C:/i3fr
+# C:/i3fr/sim/modelsim
+# 12000
+# 324508639
+# 12000
+# 324508639
+# C:/i3fr/results
+# C:/i3fr/results/rtl_equivalence_trace.csv
+# C:/i3fr/results/rtl_equivalence_status.txt
+# C:/i3fr
+# C:/i3fr/sim/modelsim
+# C:/i3fr/sim/modelsim/work_equivalence
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap -c
+# Copying D:/modelsim/win64/../modelsim.ini to modelsim.ini
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap work C:/i3fr/sim/modelsim/work_equivalence
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+# Start time: 21:14:26 on Jul 18,2026
+# vlog -sv -work work C:/i3fr/rtl/dcot_state_5cycle.v C:/i3fr/rtl/dcot_average_current_4phase.v C:/i3fr/rtl/dcot_control_4phase.v C:/i3fr/rtl/dcot_pulse_gen.v C:/i3fr/rtl/dcot_ton_gen.v C:/i3fr/rtl/dcot_pwm_latch.v C:/i3fr/rtl/dcot_4phase_top.v C:/i3fr/rtl/dcot_4phase_cosim_wrapper.v C:/i3fr/rtl/tb_dcot_equivalence.sv
+# -- Compiling module dcot_state_5cycle
+# -- Compiling module dcot_average_current_4phase
+# -- Compiling module dcot_control_4phase
+# -- Compiling module dcot_pulse_gen
+# -- Compiling module dcot_ton_gen
+# -- Compiling module dcot_pwm_latch
+# -- Compiling module dcot_4phase_top
+# -- Compiling module dcot_4phase_cosim_wrapper
+# -- Compiling module tb_dcot_equivalence
+#
+# Top level modules:
+# 	tb_dcot_equivalence
+# End time: 21:14:26 on Jul 18,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -quiet work.tb_dcot_equivalence "+CYCLES=12000" "+SEED=324508639" "+CSV=C:/i3fr/results/rtl_equivalence_trace.csv" "+STATUS=C:/i3fr/results/rtl_equivalence_status.txt"
+# Start time: 21:14:27 on Jul 18,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  ModelSim SE-64 10.6d Feb 24 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# PASS tb_dcot_equivalence cycles=12000 random=11488 negative=10783 q_edges=29,29,30,30
+# Break at C:/i3fr/rtl/tb_dcot_equivalence.sv line 325
+# Stopped at C:/i3fr/rtl/tb_dcot_equivalence.sv line 325
+# file6c2bd70
+# PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30
+# file6d34cf0
+# 0
+# 12001
+# End time: 21:14:34 on Jul 18,2026, Elapsed time: 0:00:07
+# Errors: 0, Warnings: 0
