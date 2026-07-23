@@ -1,0 +1,133 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-online-signature-v2",
+  "lifecycle_state": "FINAL",
+  "signed_at": "2026-07-23T16:04:33.829Z",
+  "payload": {
+    "schema_version": "transient-supervisor-policy-i4-online-signature-payload-v2",
+    "online_config": {
+      "schema_version": "transient-supervisor-policy-i4-online-config-v1",
+      "model_name": "four_phase_dcot_supervisor_harness_i4",
+      "model_path": "C:\\Users\\zengruize\\Documents\\design_i4\\verification\\transient_supervisor_policy_i4\\generated\\four_phase_dcot_supervisor_harness_i4.slx",
+      "model_init_path": "C:\\Users\\zengruize\\Documents\\design_i4\\verification\\transient_supervisor_policy_i4\\generated\\init_four_phase_dcot.m",
+      "root_inport_count": 5,
+      "root_inport_order": [
+        "delta_i_A",
+        "i4_supervisor_mode",
+        "i4_oracle_direction",
+        "i4_oracle_token_code",
+        "i4_oracle_pulse"
+      ],
+      "runtime_stimulus_definition": "All mode/oracle controls are root Inport signals supplied in a Simulink.SimulationData.Dataset; they are not Constant parameters and therefore do not invalidate the saved ModelOperatingPoint",
+      "modes": [
+        {
+          "name": "ORACLE_TRIGGER_ORACLE_TOKEN",
+          "code": 1
+        },
+        {
+          "name": "ORACLE_TRIGGER_B3",
+          "code": 2
+        },
+        {
+          "name": "DEPLOYABLE_TRIGGER_B3",
+          "code": 3
+        },
+        {
+          "name": "BASELINE_DISABLED",
+          "code": 0
+        }
+      ],
+      "logic_sample_s": 4.1666666666666668E-9,
+      "update_sample_s": 2.0833333333333335E-8,
+      "adc_sample_s": 4E-8,
+      "physical_step_s": 2E-9,
+      "event_start_relative_s": 2E-6,
+      "stop_time_relative_s": 3.2E-5,
+      "trigger_threshold_counts": 2,
+      "trigger_confirmation_ticks": 2,
+      "trigger_derivative_lag_ticks": 5,
+      "trigger_initialization_ticks": 120,
+      "projected_peak_limit_A": 34.5,
+      "ocp_limit_A": 35,
+      "minimum_q_low_ticks": 21,
+      "baseline_q_high_ticks": 46,
+      "dead_time_s": 1E-8,
+      "dead_time_numerical_tolerance_s": 2E-9,
+      "baseline_vout_tolerance_V": 0,
+      "baseline_current_tolerance_A": 0,
+      "baseline_time_tolerance_s": 1E-15,
+      "accumulator_full_scale_counts": 2.0E+6,
+      "snapshot_count_full": 20,
+      "state_count_full": 40,
+      "case_count_full": 160,
+      "smoke_snapshot_suffix": "S0_B1",
+      "smoke_slew_A_per_us": 10,
+      "simulation_batch_size": 8,
+      "case_bank_normative": false,
+      "snapshot_bank_normative": false,
+      "b3_up_token_id": "T03_UP_PEAK_PRIORITY",
+      "b3_down_token_id": "T08_DOWN_STRONG_BLOCK",
+      "fallback_token_id": "T09_FALLBACK",
+      "baseline_token_id": "T00_BASELINE",
+      "online_scientific_gate": "PASS requires deployable_trigger_state=PASS, exact disabled equivalence, no posthoc safety failure, all four modes quantified, and no interface bypass",
+      "loss_definition": {
+        "selection_loss_J": "J(oracle trigger + B3) - J(oracle trigger + oracle token)",
+        "trigger_loss_J": "J(deployable trigger + B3) - J(oracle trigger + B3)",
+        "unreachable_physical_loss_mV": "max(oracle-token peak deviation - architecture lower bound, 0)",
+        "oracle_deployable_gain_difference_J": "(Jbaseline-Joracle) - (Jbaseline-Jdeployable)"
+      },
+      "forbidden_block_types": [
+        "Fcn",
+        "S-Function",
+        "MATLABSystem"
+      ],
+      "forbidden_mask_types": [
+        "MATLAB Function"
+      ],
+      "expected_controller_sid": "645",
+      "expected_core_sid": "672",
+      "expected_supervisor_sid": "1152",
+      "frozen_semantics": {
+        "TON_COUNT_MAX": 44,
+        "registered_q_high_ticks": 46,
+        "MIN_OFF_TICKS": 20,
+        "minimum_q_low_ticks": 21,
+        "powergui_sample_s": 2E-9,
+        "maximum_step_s": 2E-9
+      }
+    },
+    "base_commit": "a23eb614021970c7816881a22677421019e0df11",
+    "model": {
+      "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/generated/four_phase_dcot_supervisor_harness_i4.slx",
+      "sha256": "d2a7a98f3237902399f4ed1cdf131103b5c5b8dfaf4693afc0ee68919ba3f227",
+      "bytes": 739878,
+      "mtime_epoch_ms": 1.78482246404E+12
+    },
+    "model_init": {
+      "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/generated/init_four_phase_dcot.m",
+      "sha256": "e7ff640c3561e15cc3d53120464a2979963a716abdea31d3b5f293a6eb5ba1c8",
+      "bytes": 2773,
+      "mtime_epoch_ms": 1.784388677286E+12
+    },
+    "action_tokens": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/action_tokens.csv",
+      "sha256": "b4db92db2fa2a43b8639c5a4915f40f8019a47b7d8fc8b4836f3cfc41c310530",
+      "bytes": 3520,
+      "mtime_epoch_ms": 1.784394173939E+12
+    },
+    "state_action_matrix": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_matrix.csv",
+      "sha256": "acbbfa8fc6712dc32904d76591cda2cdec8b60dd507891db2733b5b5150fd485",
+      "bytes": 262814,
+      "mtime_epoch_ms": 1.784396795356E+12
+    },
+    "policy_results": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/policy_baseline_results.csv",
+      "sha256": "bfbb19e7ffbbf3dc3bebbde9c8e7cedb0e5080014dc23f5e1b1e6f5f5fe9e0c7",
+      "bytes": 51728,
+      "mtime_epoch_ms": 1.784396870426E+12
+    }
+  },
+  "canonical_payload_json": "{\"schema_version\":\"transient-supervisor-policy-i4-online-signature-payload-v2\",\"online_config\":{\"schema_version\":\"transient-supervisor-policy-i4-online-config-v1\",\"model_name\":\"four_phase_dcot_supervisor_harness_i4\",\"model_path\":\"C:\\\\Users\\\\zengruize\\\\Documents\\\\design_i4\\\\verification\\\\transient_supervisor_policy_i4\\\\generated\\\\four_phase_dcot_supervisor_harness_i4.slx\",\"model_init_path\":\"C:\\\\Users\\\\zengruize\\\\Documents\\\\design_i4\\\\verification\\\\transient_supervisor_policy_i4\\\\generated\\\\init_four_phase_dcot.m\",\"root_inport_count\":5,\"root_inport_order\":[\"delta_i_A\",\"i4_supervisor_mode\",\"i4_oracle_direction\",\"i4_oracle_token_code\",\"i4_oracle_pulse\"],\"runtime_stimulus_definition\":\"All mode/oracle controls are root Inport signals supplied in a Simulink.SimulationData.Dataset; they are not Constant parameters and therefore do not invalidate the saved ModelOperatingPoint\",\"modes\":[{\"name\":\"ORACLE_TRIGGER_ORACLE_TOKEN\",\"code\":1},{\"name\":\"ORACLE_TRIGGER_B3\",\"code\":2},{\"name\":\"DEPLOYABLE_TRIGGER_B3\",\"code\":3},{\"name\":\"BASELINE_DISABLED\",\"code\":0}],\"logic_sample_s\":4.1666666666666668E-9,\"update_sample_s\":2.0833333333333335E-8,\"adc_sample_s\":4E-8,\"physical_step_s\":2E-9,\"event_start_relative_s\":2E-6,\"stop_time_relative_s\":3.2E-5,\"trigger_threshold_counts\":2,\"trigger_confirmation_ticks\":2,\"trigger_derivative_lag_ticks\":5,\"trigger_initialization_ticks\":120,\"projected_peak_limit_A\":34.5,\"ocp_limit_A\":35,\"minimum_q_low_ticks\":21,\"baseline_q_high_ticks\":46,\"dead_time_s\":1E-8,\"dead_time_numerical_tolerance_s\":2E-9,\"baseline_vout_tolerance_V\":0,\"baseline_current_tolerance_A\":0,\"baseline_time_tolerance_s\":1E-15,\"accumulator_full_scale_counts\":2.0E+6,\"snapshot_count_full\":20,\"state_count_full\":40,\"case_count_full\":160,\"smoke_snapshot_suffix\":\"S0_B1\",\"smoke_slew_A_per_us\":10,\"simulation_batch_size\":8,\"case_bank_normative\":false,\"snapshot_bank_normative\":false,\"b3_up_token_id\":\"T03_UP_PEAK_PRIORITY\",\"b3_down_token_id\":\"T08_DOWN_STRONG_BLOCK\",\"fallback_token_id\":\"T09_FALLBACK\",\"baseline_token_id\":\"T00_BASELINE\",\"online_scientific_gate\":\"PASS requires deployable_trigger_state=PASS, exact disabled equivalence, no posthoc safety failure, all four modes quantified, and no interface bypass\",\"loss_definition\":{\"selection_loss_J\":\"J(oracle trigger + B3) - J(oracle trigger + oracle token)\",\"trigger_loss_J\":\"J(deployable trigger + B3) - J(oracle trigger + B3)\",\"unreachable_physical_loss_mV\":\"max(oracle-token peak deviation - architecture lower bound, 0)\",\"oracle_deployable_gain_difference_J\":\"(Jbaseline-Joracle) - (Jbaseline-Jdeployable)\"},\"forbidden_block_types\":[\"Fcn\",\"S-Function\",\"MATLABSystem\"],\"forbidden_mask_types\":[\"MATLAB Function\"],\"expected_controller_sid\":\"645\",\"expected_core_sid\":\"672\",\"expected_supervisor_sid\":\"1152\",\"frozen_semantics\":{\"TON_COUNT_MAX\":44,\"registered_q_high_ticks\":46,\"MIN_OFF_TICKS\":20,\"minimum_q_low_ticks\":21,\"powergui_sample_s\":2E-9,\"maximum_step_s\":2E-9}},\"base_commit\":\"a23eb614021970c7816881a22677421019e0df11\",\"model\":{\"path\":\"C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/generated/four_phase_dcot_supervisor_harness_i4.slx\",\"sha256\":\"d2a7a98f3237902399f4ed1cdf131103b5c5b8dfaf4693afc0ee68919ba3f227\",\"bytes\":739878,\"mtime_epoch_ms\":1.78482246404E+12},\"model_init\":{\"path\":\"C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/generated/init_four_phase_dcot.m\",\"sha256\":\"e7ff640c3561e15cc3d53120464a2979963a716abdea31d3b5f293a6eb5ba1c8\",\"bytes\":2773,\"mtime_epoch_ms\":1.784388677286E+12},\"action_tokens\":{\"path\":\"C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/action_tokens.csv\",\"sha256\":\"b4db92db2fa2a43b8639c5a4915f40f8019a47b7d8fc8b4836f3cfc41c310530\",\"bytes\":3520,\"mtime_epoch_ms\":1.784394173939E+12},\"state_action_matrix\":{\"path\":\"C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_matrix.csv\",\"sha256\":\"acbbfa8fc6712dc32904d76591cda2cdec8b60dd507891db2733b5b5150fd485\",\"bytes\":262814,\"mtime_epoch_ms\":1.784396795356E+12},\"policy_results\":{\"path\":\"C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/policy_baseline_results.csv\",\"sha256\":\"bfbb19e7ffbbf3dc3bebbde9c8e7cedb0e5080014dc23f5e1b1e6f5f5fe9e0c7\",\"bytes\":51728,\"mtime_epoch_ms\":1.784396870426E+12}}",
+  "payload_sha256": "337310fb7cc99e19b570082bd06cebcd38833700d197919c81e97cd54045a255",
+  "acceptance_frozen_before_simulation": true
+}

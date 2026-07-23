@@ -1,0 +1,86 @@
+function config = online_supervisor_i4_config()
+%ONLINE_SUPERVISOR_I4_CONFIG Frozen G-stage online supervisor definition.
+
+i4 = transient_i4_config();
+stateAction = state_action_i4_config();
+
+config = struct();
+config.schema_version = ...
+    'transient-supervisor-policy-i4-online-config-v1';
+config.model_name = 'four_phase_dcot_supervisor_harness_i4';
+config.model_path = fullfile(i4.generated_dir, ...
+    [config.model_name '.slx']);
+config.model_init_path = fullfile(i4.generated_dir, ...
+    'init_four_phase_dcot.m');
+config.root_inport_count = 5;
+config.root_inport_order = { ...
+    'delta_i_A', 'i4_supervisor_mode', 'i4_oracle_direction', ...
+    'i4_oracle_token_code', 'i4_oracle_pulse'};
+config.runtime_stimulus_definition = [ ...
+    'All mode/oracle controls are root Inport signals supplied in a ' ...
+    'Simulink.SimulationData.Dataset; they are not Constant parameters ' ...
+    'and therefore do not invalidate the saved ModelOperatingPoint'];
+config.modes = [ ...
+    modeDefinition('ORACLE_TRIGGER_ORACLE_TOKEN', 1); ...
+    modeDefinition('ORACLE_TRIGGER_B3', 2); ...
+    modeDefinition('DEPLOYABLE_TRIGGER_B3', 3); ...
+    modeDefinition('BASELINE_DISABLED', 0)];
+config.logic_sample_s = stateAction.logic_sample_s;
+config.update_sample_s = stateAction.update_sample_s;
+config.adc_sample_s = stateAction.adc_sample_s;
+config.physical_step_s = stateAction.physical_step_s;
+config.event_start_relative_s = stateAction.event_start_relative_s;
+config.stop_time_relative_s = stateAction.stop_time_relative_s;
+config.trigger_threshold_counts = int16(2);
+config.trigger_confirmation_ticks = 2;
+config.trigger_derivative_lag_ticks = 5;
+config.trigger_initialization_ticks = uint16(120);
+config.projected_peak_limit_A = stateAction.projected_peak_limit_A;
+config.ocp_limit_A = stateAction.ocp_limit_A;
+config.minimum_q_low_ticks = stateAction.minimum_q_low_ticks;
+config.baseline_q_high_ticks = stateAction.q_high_baseline_ticks;
+config.dead_time_s = stateAction.dead_time_s;
+config.dead_time_numerical_tolerance_s = ...
+    stateAction.dead_time_numerical_tolerance_s;
+config.baseline_vout_tolerance_V = 0;
+config.baseline_current_tolerance_A = 0;
+config.baseline_time_tolerance_s = ...
+    stateAction.baseline_time_tolerance_s;
+config.accumulator_full_scale_counts = ...
+    stateAction.accumulator_full_scale_counts;
+config.snapshot_count_full = 20;
+config.state_count_full = 40;
+config.case_count_full = config.state_count_full * numel(config.modes);
+config.smoke_snapshot_suffix = 'S0_B1';
+config.smoke_slew_A_per_us = 10;
+config.simulation_batch_size = 8;
+config.case_bank_normative = false;
+config.snapshot_bank_normative = false;
+config.b3_up_token_id = 'T03_UP_PEAK_PRIORITY';
+config.b3_down_token_id = 'T08_DOWN_STRONG_BLOCK';
+config.fallback_token_id = 'T09_FALLBACK';
+config.baseline_token_id = 'T00_BASELINE';
+config.online_scientific_gate = [ ...
+    'PASS requires deployable_trigger_state=PASS, exact disabled ' ...
+    'equivalence, no posthoc safety failure, all four modes quantified, ' ...
+    'and no interface bypass'];
+config.loss_definition = struct( ...
+    'selection_loss_J', ...
+        'J(oracle trigger + B3) - J(oracle trigger + oracle token)', ...
+    'trigger_loss_J', ...
+        'J(deployable trigger + B3) - J(oracle trigger + B3)', ...
+    'unreachable_physical_loss_mV', ...
+        'max(oracle-token peak deviation - architecture lower bound, 0)', ...
+    'oracle_deployable_gain_difference_J', ...
+        '(Jbaseline-Joracle) - (Jbaseline-Jdeployable)');
+config.forbidden_block_types = {'Fcn', 'S-Function', 'MATLABSystem'};
+config.forbidden_mask_types = {'MATLAB Function'};
+config.expected_controller_sid = '645';
+config.expected_core_sid = '672';
+config.expected_supervisor_sid = '1152';
+config.frozen_semantics = i4.frozen_semantics;
+end
+
+function value = modeDefinition(name, code)
+value = struct('name', name, 'code', uint8(code));
+end

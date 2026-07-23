@@ -1,0 +1,36 @@
+TRANSIENT_I4_A0_MODEL_DIFF=0
+TRANSIENT_I4_A0_RTL_DIFF=0
+TRANSIENT_I4_A0_I1_DIFF=0
+TRANSIENT_I4_A0_I2_DIFF=0
+TRANSIENT_I4_A0_I3_NORMATIVE_DIFF=0
+TRANSIENT_I4_A0_BRANCH_IS_CORRECT=1
+TRANSIENT_I4_A0_BASE_IS_DESCENDANT=1
+TRANSIENT_I4_A0_PASS=1
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:27:39] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:27:44] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:27:46] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:27:49] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:27:52] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:27:54] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:27:57] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:28:00] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:28:02] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:28:08] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:28:12] 已完成 1 次仿真运行，共 4 次
+[19-Jul-2026 01:28:15] 已完成 2 次仿真运行，共 4 次
+[19-Jul-2026 01:28:18] 已完成 3 次仿真运行，共 4 次
+[19-Jul-2026 01:28:21] 已完成 4 次仿真运行，共 4 次
+I4_E_EXECUTION_STATUS=PASS
+I4_STATE_ACTION_MATRIX_STATE=MODEL_FAIL
+I4_STATE_ACTION_BASE_STATE_COUNT=4
+I4_STATE_ACTION_PAIR_COUNT=40
+I4_STATE_ACTION_REJECTED_COUNT=20
+I4_STATE_ACTION_POSTHOC_FAILURE_COUNT=2
+I4_STATE_ACTION_CACHE_HIT=0

@@ -1,0 +1,112 @@
+TRANSIENT_I4_A0_MODEL_DIFF=0
+TRANSIENT_I4_A0_RTL_DIFF=0
+TRANSIENT_I4_A0_I1_DIFF=0
+TRANSIENT_I4_A0_I2_DIFF=0
+TRANSIENT_I4_A0_I3_NORMATIVE_DIFF=0
+TRANSIENT_I4_A0_BRANCH_IS_CORRECT=1
+TRANSIENT_I4_A0_BASE_IS_DESCENDANT=1
+TRANSIENT_I4_A0_PASS=1
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:32:47] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:32:52] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:32:54] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:32:57] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:33:00] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:33:03] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:33:05] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:33:08] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:33:11] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:33:19] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:33:24] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:33:26] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:33:29] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:33:32] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:33:34] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:33:37] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:33:40] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:33:42] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:33:51] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:33:55] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:33:58] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:34:01] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:34:03] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:34:06] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:34:09] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:34:12] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:34:15] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:34:25] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:34:29] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:34:32] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:34:35] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:34:38] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:34:40] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:34:43] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:34:46] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:34:48] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:34:57] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:35:01] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:35:04] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:35:07] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:35:09] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:35:12] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:35:14] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:35:17] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:35:20] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:35:28] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:35:32] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:35:35] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:35:38] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:35:40] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:35:43] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:35:46] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:35:49] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:35:52] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:36:01] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:36:06] 已完成 1 次仿真运行，共 8 次
+[19-Jul-2026 01:36:08] 已完成 2 次仿真运行，共 8 次
+[19-Jul-2026 01:36:11] 已完成 3 次仿真运行，共 8 次
+[19-Jul-2026 01:36:14] 已完成 4 次仿真运行，共 8 次
+[19-Jul-2026 01:36:17] 已完成 5 次仿真运行，共 8 次
+[19-Jul-2026 01:36:19] 已完成 6 次仿真运行，共 8 次
+[19-Jul-2026 01:36:22] 已完成 7 次仿真运行，共 8 次
+[19-Jul-2026 01:36:24] 已完成 8 次仿真运行，共 8 次
+[19-Jul-2026 01:36:30] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:36:34] 已完成 1 次仿真运行，共 4 次
+[19-Jul-2026 01:36:36] 已完成 2 次仿真运行，共 4 次
+[19-Jul-2026 01:36:39] 已完成 3 次仿真运行，共 4 次
+[19-Jul-2026 01:36:42] 已完成 4 次仿真运行，共 4 次
+I4_E_EXECUTION_STATUS=PASS
+I4_STATE_ACTION_MATRIX_STATE=MODEL_FAIL
+I4_STATE_ACTION_BASE_STATE_COUNT=40
+I4_STATE_ACTION_PAIR_COUNT=400
+I4_STATE_ACTION_REJECTED_COUNT=200
+I4_STATE_ACTION_POSTHOC_FAILURE_COUNT=10
+I4_STATE_ACTION_CACHE_HIT=0

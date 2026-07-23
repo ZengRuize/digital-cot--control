@@ -1,0 +1,22 @@
+TRANSIENT_I4_A0_MODEL_DIFF=0
+TRANSIENT_I4_A0_RTL_DIFF=0
+TRANSIENT_I4_A0_I1_DIFF=0
+TRANSIENT_I4_A0_I2_DIFF=0
+TRANSIENT_I4_A0_I3_NORMATIVE_DIFF=0
+TRANSIENT_I4_A0_BRANCH_IS_CORRECT=1
+TRANSIENT_I4_A0_BASE_IS_DESCENDANT=1
+TRANSIENT_I4_A0_PASS=1
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:15:32] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[19-Jul-2026 01:15:39] 已完成 1 次仿真运行，共 4 次
+[19-Jul-2026 01:15:42] 已完成 2 次仿真运行，共 4 次
+[19-Jul-2026 01:15:45] 已完成 3 次仿真运行，共 4 次
+[19-Jul-2026 01:15:48] 已完成 4 次仿真运行，共 4 次
+{错误使用 assert
+Action-disabled baseline differs from canonical i3 trace.
+
+出错 validate_state_action_matrix_i4 (第 149 行)
+assert(all(cellfun(@(value) value.equivalence.pass, baselineRecords)), ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

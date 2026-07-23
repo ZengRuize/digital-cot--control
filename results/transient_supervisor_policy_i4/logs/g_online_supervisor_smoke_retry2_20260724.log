@@ -1,0 +1,57 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+TRANSIENT_I4_A0_MODEL_DIFF=0
+TRANSIENT_I4_A0_RTL_DIFF=0
+TRANSIENT_I4_A0_I1_DIFF=0
+TRANSIENT_I4_A0_I2_DIFF=0
+TRANSIENT_I4_A0_I3_NORMATIVE_DIFF=0
+TRANSIENT_I4_A0_BRANCH_IS_CORRECT=1
+TRANSIENT_I4_A0_BASE_IS_DESCENDANT=1
+TRANSIENT_I4_A0_PASS=1
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[警告: Did not find any Dataset element using 'i3_vout'.] 
+[> 位置：Simulink.SimulationData.Dataset/locGetWrapperWithNotFoundWarning>locReportNotFoundWarning
+位置: Simulink.SimulationData.Dataset/locGetWrapperWithNotFoundWarning
+位置: Simulink.SimulationData.Dataset/getElement
+位置: Simulink.SimulationData.Dataset/get
+位置: 索引
+位置: validate_online_supervisor_i4>extractTrace (第 663 行)
+位置: validate_online_supervisor_i4>makeCaseRecord (第 603 行)
+位置: validate_online_supervisor_i4>buildAndRunCases (第 401 行)
+位置: validate_online_supervisor_i4 (第 117 行)] 
+错误使用 validate_online_supervisor_i4>extractTrace (第 663 行)
+此类型的变量不支持使用点进行索引。
+
+出错 validate_online_supervisor_i4>makeCaseRecord (第 603 行)
+trace = extractTrace(logs, request.stop_time_s, ...
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_online_supervisor_i4>buildAndRunCases (第 401 行)
+    caseRecord = makeCaseRecord(out.logsout, item.request, config, i4);
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_online_supervisor_i4 (第 117 行)
+[plan, progress] = buildAndRunCases(states, tokens, policies, ...
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

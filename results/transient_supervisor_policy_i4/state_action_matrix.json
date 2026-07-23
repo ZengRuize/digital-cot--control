@@ -1,0 +1,140 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-e-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "state_action_matrix_state": "MODEL_FAIL",
+  "started_at": "2026-07-18T17:45:19.743Z",
+  "finished_at": "2026-07-18T17:46:42.962Z",
+  "run_key": "6b58f326849d2209cf5b01b7d739923f147d3eac82ea71d343c3fac64e70a30a",
+  "smoke": false,
+  "config_signature_sha256": "7f22483488c75f8a0012a0f4fa5681cfaf42655a5e675c54d69d01edafb0d533",
+  "base_state_count": 40,
+  "token_count": 10,
+  "pair_count": 400,
+  "safe_labeled_pair_count": 200,
+  "rejected_by_safety_count": 200,
+  "simulation_executed_i4_count": 0,
+  "simulation_reused_from_i3_count": 80,
+  "simulation_reused_from_i4_count": 80,
+  "exact_parameter_alias_count": 40,
+  "switch_level_trace_label_count": 200,
+  "posthoc_safety_failure_count": 20,
+  "implementation_failure_count": 0,
+  "interface_bypass_detected": false,
+  "up_state_count": 20,
+  "down_state_count": 20,
+  "safe_state_count": 15,
+  "ocp_boundary_state_count": 25,
+  "fsm_states_covered": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "accumulator_bins_covered": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "q_patterns_covered": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "initial_loads_A_covered": [
+    20,
+    50,
+    80,
+    100
+  ],
+  "slew_A_per_us_covered": [
+    10,
+    100
+  ],
+  "temporary_cleanup_pass": true,
+  "protected_model_identity_pass": true,
+  "case_bank_normative": false,
+  "case_artifact_count": 400,
+  "source": {
+    "action_snapshot_bank": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/action_snapshot_bank.json",
+      "sha256": "d03d42dd5caf81cbcc4eb918c90dfccb3c9c3d06cd15307bf5dd6d4d4efff726",
+      "bytes": 17720,
+      "mtime_epoch_ms": 1.784388673834E+12
+    },
+    "event_phase_snapshots": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/event_phase_snapshots.csv",
+      "sha256": "32635f27efddda554cc43bb4039c1116111f35cbf732108a100e47f94c783ea7",
+      "bytes": 43169,
+      "mtime_epoch_ms": 1.78438867586E+12
+    },
+    "transient_cases": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/transient_cases.csv",
+      "sha256": "d46bb1669771f7d456754e2c8cf7a948c9610ac1ccc5ba8e6d5beb829c00c8b1",
+      "bytes": 92505,
+      "mtime_epoch_ms": 1.784388677101E+12
+    },
+    "action_primitives": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/action_primitives.csv",
+      "sha256": "8e28cf4e812ce2cd0e013b925eff8c4f920ceb5be86154cd5e86ff44d382dfce",
+      "bytes": 123389,
+      "mtime_epoch_ms": 1.784388673825E+12
+    },
+    "reachable_bounds": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/reachable_bounds.csv",
+      "sha256": "945e15d2fabe706291e6db3f3345490e3422a63f140e453a9fe86c88a22879d1",
+      "bytes": 40330,
+      "mtime_epoch_ms": 1.784388676031E+12
+    },
+    "action_harness": {
+      "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_event_charge_i3/generated/four_phase_dcot_action_harness_i3.slx",
+      "sha256": "b989fe176d5c806b35f659feeb21b95b445caf430f8d81c53c6e7969c6cfd9fd",
+      "bytes": 569175,
+      "mtime_epoch_ms": 1.784388677284E+12
+    },
+    "release_model": {
+      "path": "C:/Users/zengruize/Documents/design_i4/model/four_phase_dcot_native_bittrue.slx",
+      "sha256": "e03994806cb975d39eaf39f907530781a280776297e65874fe962d9f3d382a20",
+      "bytes": 540834,
+      "mtime_epoch_ms": 1.784388671309E+12
+    }
+  },
+  "artifacts": {
+    "base_states_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_base_states.csv",
+      "sha256": "74b1f0334732ac909899bee5fa5a848e2ed10c2482e0648497c0f5e13da7f2e9",
+      "bytes": 48052,
+      "mtime_epoch_ms": 1.784396795281E+12
+    },
+    "matrix_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_matrix.csv",
+      "sha256": "acbbfa8fc6712dc32904d76591cda2cdec8b60dd507891db2733b5b5150fd485",
+      "bytes": 262814,
+      "mtime_epoch_ms": 1.784396795356E+12
+    },
+    "matrix_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_matrix.mat",
+      "sha256": "fb86cde88799c82b63fc24b30dac9bd4ce827a34c3e0d48766911398a2465171",
+      "bytes": 446309,
+      "mtime_epoch_ms": 1.784396795395E+12
+    },
+    "tradeoff_png": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_tradeoff.png",
+      "sha256": "16e13b99eccd155211851190cd47e81e3dca23f1b5d40ad5b786caa915fabeca",
+      "bytes": 58623,
+      "mtime_epoch_ms": 1.784396802596E+12
+    },
+    "progress_json": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_case_bank/6b58f326849d2209/state_action_progress.json",
+      "sha256": "909e517cc174dd6afacea277d8b382c5953f81cf1b6a1e7fb503013ca7c94af6",
+      "bytes": 23781,
+      "mtime_epoch_ms": 1.784396802955E+12
+    }
+  },
+  "first_failure": "STATE_T050_100_R010_L050_S0_B1__T00_BASELINE: Baseline post-hoc safety audit failed.",
+  "pass": true
+}

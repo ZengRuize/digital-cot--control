@@ -1,0 +1,70 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-event-phase-signature-v1",
+  "lifecycle_state": "FINAL",
+  "signed_at": "2026-07-18T16:29:13.618Z",
+  "payload": {
+    "event_phase_config": {
+      "schema_version": "transient-supervisor-policy-i4-event-phase-config-v1",
+      "feature_sample_policy": "last sample at or before t_load_command; only reachable i3 traces",
+      "physical_feature_names": [
+        "Vout",
+        "iL1",
+        "iL2",
+        "iL3",
+        "iL4",
+        "iSum",
+        "u"
+      ],
+      "physical_feature_scales": [
+        0.002,
+        2,
+        2,
+        2,
+        2,
+        2,
+        250000
+      ],
+      "maximum_normalized_physical_distance": 1,
+      "event_distance_definition": "RMS distance of FSM one-hot, accumulator/next-threshold fractions, Q bits, Q-age/46, capped off-age/21 and M-code/20",
+      "minimum_normalized_event_distance": 0.25,
+      "minimum_matched_pair_count": 16,
+      "maximum_case_reuse_per_match_group": 1,
+      "accumulator_threshold_counts": 2.0E+6,
+      "q_high_ticks": 46,
+      "minimum_q_low_ticks": 21,
+      "M_code_scale": 20,
+      "cv_fold_count": 5,
+      "cv_group_definition": "source snapshot_case_id + transition_id",
+      "cv_seed": 2.0260718E+7,
+      "predictor_latent_dimension": 6,
+      "predictor_parameter_budget": 7,
+      "ridge_lambda": 1E-6,
+      "bootstrap_seed": 2.0260719E+7,
+      "matching_policy": "within exact transition/direction/slew/initial/final group; eligible pairs sorted by physical distance ascending then event distance descending; greedy no-reuse matching"
+    },
+    "fixed_statistical_thresholds": {
+      "peak_practical_effect_mV": 1,
+      "IAE_practical_effect_percent": 5,
+      "alpha": 0.05,
+      "bootstrap_count": 2000
+    },
+    "frozen_semantics": {
+      "TON_COUNT_MAX": 44,
+      "registered_q_high_ticks": 46,
+      "MIN_OFF_TICKS": 20,
+      "minimum_q_low_ticks": 21,
+      "powergui_sample_s": 2E-9,
+      "maximum_step_s": 2E-9
+    },
+    "base_commit": "a23eb614021970c7816881a22677421019e0df11"
+  },
+  "canonical_payload_json": "{\"event_phase_config\":{\"schema_version\":\"transient-supervisor-policy-i4-event-phase-config-v1\",\"feature_sample_policy\":\"last sample at or before t_load_command; only reachable i3 traces\",\"physical_feature_names\":[\"Vout\",\"iL1\",\"iL2\",\"iL3\",\"iL4\",\"iSum\",\"u\"],\"physical_feature_scales\":[0.002,2,2,2,2,2,250000],\"maximum_normalized_physical_distance\":1,\"event_distance_definition\":\"RMS distance of FSM one-hot, accumulator/next-threshold fractions, Q bits, Q-age/46, capped off-age/21 and M-code/20\",\"minimum_normalized_event_distance\":0.25,\"minimum_matched_pair_count\":16,\"maximum_case_reuse_per_match_group\":1,\"accumulator_threshold_counts\":2.0E+6,\"q_high_ticks\":46,\"minimum_q_low_ticks\":21,\"M_code_scale\":20,\"cv_fold_count\":5,\"cv_group_definition\":\"source snapshot_case_id + transition_id\",\"cv_seed\":2.0260718E+7,\"predictor_latent_dimension\":6,\"predictor_parameter_budget\":7,\"ridge_lambda\":1E-6,\"bootstrap_seed\":2.0260719E+7,\"matching_policy\":\"within exact transition/direction/slew/initial/final group; eligible pairs sorted by physical distance ascending then event distance descending; greedy no-reuse matching\"},\"fixed_statistical_thresholds\":{\"peak_practical_effect_mV\":1,\"IAE_practical_effect_percent\":5,\"alpha\":0.05,\"bootstrap_count\":2000},\"frozen_semantics\":{\"TON_COUNT_MAX\":44,\"registered_q_high_ticks\":46,\"MIN_OFF_TICKS\":20,\"minimum_q_low_ticks\":21,\"powergui_sample_s\":2E-9,\"maximum_step_s\":2E-9},\"base_commit\":\"a23eb614021970c7816881a22677421019e0df11\"}",
+  "payload_sha256": "25ec08a01c72d22d8463f65d72b3bfa5aff516c7a5eae2dd2ecd03681480b129",
+  "config_file": {
+    "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/event_phase_i4_config.m",
+    "sha256": "e476ed46d6dcc12b9d38ec02f88d07d3e3362627713737b8a9529ed934b76f17",
+    "bytes": 1531,
+    "mtime_epoch_ms": 1.784391832058E+12
+  },
+  "signed_before_smoke": true
+}

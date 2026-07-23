@@ -1,0 +1,100 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-state-action-signature-v1",
+  "lifecycle_state": "FINAL",
+  "signed_at": "2026-07-18T17:12:44.109Z",
+  "payload": {
+    "state_action_config": {
+      "schema_version": "transient-supervisor-policy-i4-state-action-config-v1",
+      "snapshot_suffixes": [
+        "S0_B1",
+        "S1_B2",
+        "S2_B3",
+        "S3_B4",
+        "S4_B4"
+      ],
+      "transitions": [
+        {
+          "id": "T020_080",
+          "initial_A": 20,
+          "final_A": 80,
+          "direction": "UP"
+        },
+        {
+          "id": "T050_100",
+          "initial_A": 50,
+          "final_A": 100,
+          "direction": "UP"
+        },
+        {
+          "id": "T080_020",
+          "initial_A": 80,
+          "final_A": 20,
+          "direction": "DOWN"
+        },
+        {
+          "id": "T100_050",
+          "initial_A": 100,
+          "final_A": 50,
+          "direction": "DOWN"
+        }
+      ],
+      "slew_A_per_us": [
+        10,
+        100
+      ],
+      "expected_base_state_count": 40,
+      "expected_token_count": 10,
+      "expected_pair_count": 400,
+      "smoke_snapshot_suffixes": [
+        "S0_B1"
+      ],
+      "smoke_slew_A_per_us": 10,
+      "logic_sample_s": 4.1666666666666668E-9,
+      "update_sample_s": 2.0833333333333335E-8,
+      "adc_sample_s": 4E-8,
+      "physical_step_s": 2E-9,
+      "event_start_relative_s": 2E-6,
+      "stop_time_relative_s": 3.2E-5,
+      "accumulator_full_scale_counts": 2.0E+6,
+      "q_high_baseline_ticks": 46,
+      "minimum_q_low_ticks": 21,
+      "projected_peak_limit_A": 34.5,
+      "ocp_limit_A": 35,
+      "ocp_boundary_margin_A": 5,
+      "vin_V": 12,
+      "vout_nominal_V": 1,
+      "inductance_H": 2E-7,
+      "dead_time_s": 1E-8,
+      "dead_time_numerical_tolerance_s": 2E-9,
+      "baseline_vout_tolerance_V": 0,
+      "baseline_current_tolerance_A": 0,
+      "baseline_time_tolerance_s": 1E-15,
+      "simulation_batch_size": 8,
+      "fallback_alias_requires_baseline_equivalence": true,
+      "case_bank_normative": false,
+      "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION",
+      "interface_bypass_is_stop_condition": true,
+      "posthoc_safety_failure_is_scientific_failure": true,
+      "state_group_definition": "snapshot_case_id + transition_id; both slew derivatives remain grouped"
+    },
+    "action_tokens_sha256": "2cd0aa43edfe14b70cbbd0fe70e2c071907dd3306be31ae5038419fde9f98641",
+    "frozen_semantics": {
+      "TON_COUNT_MAX": 44,
+      "registered_q_high_ticks": 46,
+      "MIN_OFF_TICKS": 20,
+      "minimum_q_low_ticks": 21,
+      "powergui_sample_s": 2E-9,
+      "maximum_step_s": 2E-9
+    },
+    "base_commit": "a23eb614021970c7816881a22677421019e0df11"
+  },
+  "canonical_payload_json": "{\"state_action_config\":{\"schema_version\":\"transient-supervisor-policy-i4-state-action-config-v1\",\"snapshot_suffixes\":[\"S0_B1\",\"S1_B2\",\"S2_B3\",\"S3_B4\",\"S4_B4\"],\"transitions\":[{\"id\":\"T020_080\",\"initial_A\":20,\"final_A\":80,\"direction\":\"UP\"},{\"id\":\"T050_100\",\"initial_A\":50,\"final_A\":100,\"direction\":\"UP\"},{\"id\":\"T080_020\",\"initial_A\":80,\"final_A\":20,\"direction\":\"DOWN\"},{\"id\":\"T100_050\",\"initial_A\":100,\"final_A\":50,\"direction\":\"DOWN\"}],\"slew_A_per_us\":[10,100],\"expected_base_state_count\":40,\"expected_token_count\":10,\"expected_pair_count\":400,\"smoke_snapshot_suffixes\":[\"S0_B1\"],\"smoke_slew_A_per_us\":10,\"logic_sample_s\":4.1666666666666668E-9,\"update_sample_s\":2.0833333333333335E-8,\"adc_sample_s\":4E-8,\"physical_step_s\":2E-9,\"event_start_relative_s\":2E-6,\"stop_time_relative_s\":3.2E-5,\"accumulator_full_scale_counts\":2.0E+6,\"q_high_baseline_ticks\":46,\"minimum_q_low_ticks\":21,\"projected_peak_limit_A\":34.5,\"ocp_limit_A\":35,\"ocp_boundary_margin_A\":5,\"vin_V\":12,\"vout_nominal_V\":1,\"inductance_H\":2E-7,\"dead_time_s\":1E-8,\"dead_time_numerical_tolerance_s\":2E-9,\"baseline_vout_tolerance_V\":0,\"baseline_current_tolerance_A\":0,\"baseline_time_tolerance_s\":1E-15,\"simulation_batch_size\":8,\"fallback_alias_requires_baseline_equivalence\":true,\"case_bank_normative\":false,\"unsafe_pair_policy\":\"REJECTED_BY_SAFETY_NO_SIMULATION\",\"interface_bypass_is_stop_condition\":true,\"posthoc_safety_failure_is_scientific_failure\":true,\"state_group_definition\":\"snapshot_case_id + transition_id; both slew derivatives remain grouped\"},\"action_tokens_sha256\":\"2cd0aa43edfe14b70cbbd0fe70e2c071907dd3306be31ae5038419fde9f98641\",\"frozen_semantics\":{\"TON_COUNT_MAX\":44,\"registered_q_high_ticks\":46,\"MIN_OFF_TICKS\":20,\"minimum_q_low_ticks\":21,\"powergui_sample_s\":2E-9,\"maximum_step_s\":2E-9},\"base_commit\":\"a23eb614021970c7816881a22677421019e0df11\"}",
+  "payload_sha256": "7f22483488c75f8a0012a0f4fa5681cfaf42655a5e675c54d69d01edafb0d533",
+  "config_file": {
+    "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/state_action_i4_config.m",
+    "sha256": "5d61812dc61164fe7c40faeaf40af883495870e447c62640d01730fe55fa5a86",
+    "bytes": 2045,
+    "mtime_epoch_ms": 1.784394219351E+12
+  },
+  "criteria_frozen_before_smoke": true
+}

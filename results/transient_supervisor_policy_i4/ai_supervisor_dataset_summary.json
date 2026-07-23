@@ -1,0 +1,61 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-h-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "ai_dataset_readiness_state": "MODEL_FAIL",
+  "started_at": "2026-07-23T17:10:16.884Z",
+  "finished_at": "2026-07-23T17:10:17.675Z",
+  "run_key": "374e37b306a6eaf9fd4ce02b13ad39576b80678dbb26543b248c5e50c1e2b5cf",
+  "smoke": false,
+  "sample_count": 40,
+  "token_count": 10,
+  "feature_count": 21,
+  "train_sample_count": 16,
+  "validation_sample_count": 4,
+  "test_sample_count": 20,
+  "train_group_count": 8,
+  "validation_group_count": 2,
+  "test_group_count": 10,
+  "group_leakage_count": false,
+  "empty_safe_mask_state_count": 10,
+  "ood_state_count": 40,
+  "fallback_verified": true,
+  "trigger_gate_pass": false,
+  "token_gate_pass": true,
+  "matrix_posthoc_safety_gate_pass": false,
+  "heldout_policy_gate_pass": true,
+  "online_loss_quantified": true,
+  "online_posthoc_safety_gate_pass": false,
+  "final_regression_gate_evaluated": false,
+  "readiness_pass_without_final_regression": false,
+  "artifacts": {
+    "dataset_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/ai_supervisor_dataset.csv",
+      "sha256": "1a2c00110c59f4db934d4ce039c1e3ef7cece0ac1d61a8d99b6e35bdf153c5d9",
+      "bytes": 44298,
+      "mtime_epoch_ms": 1.784826617583E+12
+    },
+    "dataset_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/ai_supervisor_dataset.mat",
+      "sha256": "f999a8b5830aa2a5a858dc17967db90d979a83a50579e9203cb10a51a5478d8f",
+      "bytes": 398077,
+      "mtime_epoch_ms": 1.784826617637E+12
+    },
+    "schema_json": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/ai_supervisor_schema.json",
+      "sha256": "dc5a4a9e48d0e96de43633519c636bd331a0a8315cd92d81c76ec4dc515125b0",
+      "bytes": 10454,
+      "mtime_epoch_ms": 1.784826617647E+12
+    },
+    "splits_json": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/ai_supervisor_splits.json",
+      "sha256": "9820da509acfb31d14d4f78a635e951f466dbd5290f77d63b11c7ab03ae42278",
+      "bytes": 2680,
+      "mtime_epoch_ms": 1.784826617653E+12
+    }
+  },
+  "first_execution_failure": "",
+  "first_scientific_failure": "C deployable trigger state=MODEL_FAIL",
+  "first_failure": "C deployable trigger state=MODEL_FAIL",
+  "pass": true
+}

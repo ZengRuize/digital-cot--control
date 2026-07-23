@@ -1,0 +1,134 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-g-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "online_supervisor_state": "MODEL_FAIL",
+  "started_at": "2026-07-23T16:48:12.274Z",
+  "finished_at": "2026-07-23T16:50:52.531Z",
+  "run_key": "464ca6e716438e1d60fa9034fb40e99371cccc1b131fdcbe78412992abe67216",
+  "smoke": true,
+  "config_signature_sha256": "8d36368df113972009511fe1d9dc6663970dbcf5d8fb680ead1d762119a8abc6",
+  "state_count": 4,
+  "snapshot_count": 4,
+  "mode_count": 4,
+  "case_count": 16,
+  "posthoc_safety_failure_count": 4,
+  "no_trigger_count": 0,
+  "safety_projected_fallback_count": 9,
+  "implementation_failure_count": 0,
+  "interface_bypass_detected": false,
+  "disabled_equivalence_pass": true,
+  "disabled_q_mismatch_count": 0,
+  "disabled_maximum_vout_delta_V": 0,
+  "disabled_maximum_phase_current_delta_A": 0,
+  "disabled_timebase_pass": true,
+  "deployable_trigger_state_from_C": "MODEL_FAIL",
+  "mode_metrics": [
+    {
+      "mode": "ORACLE_TRIGGER_ORACLE_TOKEN",
+      "case_count": 4,
+      "mean_cost_J": 1.9002063054638163,
+      "mean_peak_deviation_mV": 25.750059767155967,
+      "mean_IAE_Vs": 3.4207368935821143E-7,
+      "mean_trigger_latency_ns": -5.5057141571529522E-12,
+      "trigger_count": 4,
+      "posthoc_safety_failure_count": 1
+    },
+    {
+      "mode": "ORACLE_TRIGGER_B3",
+      "case_count": 4,
+      "mean_cost_J": 1.9002063054638163,
+      "mean_peak_deviation_mV": 25.750059767155967,
+      "mean_IAE_Vs": 3.4207368935821143E-7,
+      "mean_trigger_latency_ns": -5.5057141571529522E-12,
+      "trigger_count": 4,
+      "posthoc_safety_failure_count": 1
+    },
+    {
+      "mode": "DEPLOYABLE_TRIGGER_B3",
+      "case_count": 4,
+      "mean_cost_J": 1.9002063054638163,
+      "mean_peak_deviation_mV": 25.750059767155967,
+      "mean_IAE_Vs": 3.4207368935821143E-7,
+      "mean_trigger_latency_ns": -2000,
+      "trigger_count": 4,
+      "posthoc_safety_failure_count": 1
+    },
+    {
+      "mode": "BASELINE_DISABLED",
+      "case_count": 4,
+      "mean_cost_J": 1.9002063054638163,
+      "mean_peak_deviation_mV": 25.750059767155967,
+      "mean_IAE_Vs": 3.4207368935821143E-7,
+      "mean_trigger_latency_ns": null,
+      "trigger_count": 0,
+      "posthoc_safety_failure_count": 1
+    }
+  ],
+  "loss_metrics": {
+    "mean_selection_loss_J": 0,
+    "median_selection_loss_J": 0,
+    "mean_trigger_loss_J": 0,
+    "median_trigger_loss_J": 0,
+    "mean_unreachable_physical_loss_mV": 0.073376492979034147,
+    "median_unreachable_physical_loss_mV": 0.036449240599656818,
+    "mean_oracle_gain_J": 0,
+    "mean_deployable_gain_J": 0,
+    "mean_oracle_deployable_gain_difference_J": 0,
+    "mean_oracle_gain_mV": 0,
+    "mean_deployable_gain_mV": 0,
+    "mean_oracle_deployable_gain_difference_mV": 0
+  },
+  "oracle_vs_deployable_gain_difference_J": 0,
+  "oracle_vs_deployable_gain_difference_mV": 0,
+  "model_structure": {
+    "audited_saved_artifact": true,
+    "forbidden_function_block_count": 0,
+    "forbidden_function_blocks": [],
+    "controller_sid_resolves": true,
+    "core_sid_resolves": true,
+    "supervisor_sid_resolves": true,
+    "native_blocks_only_pass": true,
+    "pass": true
+  },
+  "model_identity_unchanged_during_run": true,
+  "case_bank_normative": false,
+  "snapshot_bank_normative": false,
+  "case_artifact_count": 16,
+  "artifacts": {
+    "results_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/online_supervisor_results_smoke.csv",
+      "sha256": "d440eefdac0697aacf4920a6f0d3fe4da49799588fe8eaa62b412b980e7b4295",
+      "bytes": 10790,
+      "mtime_epoch_ms": 1.784825433364E+12
+    },
+    "results_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/online_supervisor_smoke.mat",
+      "sha256": "18b44c02dbc18ebf3fb7c7dbb0f8cc2312f1617160817218c00e8782efb3e729",
+      "bytes": 176560,
+      "mtime_epoch_ms": 1.784825433399E+12
+    },
+    "loss_decomposition_png": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/online_supervisor_loss_decomposition_smoke.png",
+      "sha256": "6540efae79025c5cda4c4da91f9b20d1f15eae1992a9e12d8a21b2632fd1d31e",
+      "bytes": 45124,
+      "mtime_epoch_ms": 1.784825440169E+12
+    },
+    "trigger_timeline_png": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/online_supervisor_trigger_timeline_smoke.png",
+      "sha256": "9f80d24b05fbe5e08d5508e6e88fbea7606c01101c16cfb4f756b361fd501e40",
+      "bytes": 46183,
+      "mtime_epoch_ms": 1.784825443259E+12
+    },
+    "progress_json": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/online_supervisor_case_bank/464ca6e716438e1d/online_supervisor_progress.json",
+      "sha256": "8e2ed73f90a930572d93ebc41f2d8854023fd3e1e60e174eca828c529053a649",
+      "bytes": 404,
+      "mtime_epoch_ms": 1.784825452523E+12
+    }
+  },
+  "first_execution_failure": "",
+  "first_scientific_failure": "C deployable trigger state=MODEL_FAIL",
+  "first_failure": "C deployable trigger state=MODEL_FAIL",
+  "pass": true
+}

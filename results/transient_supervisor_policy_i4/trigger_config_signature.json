@@ -1,0 +1,112 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-trigger-signature-v1",
+  "lifecycle_state": "FINAL",
+  "signed_at": "2026-07-18T16:43:27.990Z",
+  "payload": {
+    "trigger_config": {
+      "schema_version": "transient-supervisor-policy-i4-trigger-config-v1",
+      "detector_names": [
+        "VOLTAGE_ERROR_HYST",
+        "VOLTAGE_DERIV_CONFIRM",
+        "U_JUMP",
+        "IAVE_DERIV",
+        "TWO_STAGE_FAST_CONFIRM",
+        "CUSUM_SEQUENTIAL"
+      ],
+      "calibration_snapshot_suffixes": [
+        "S0_B1",
+        "S4_B4"
+      ],
+      "calibration_case_count": 16,
+      "evaluation_case_count": 144,
+      "logic_sample_s": 4.1666666666666668E-9,
+      "initialization_ticks": 120,
+      "reference_ewma_alpha": 0.00390625,
+      "voltage_derivative_lag_ticks": 5,
+      "u_derivative_lag_ticks": 5,
+      "iave_average_ticks": 24,
+      "iave_derivative_lag_ticks": 10,
+      "default_confirmation_ticks": 2,
+      "two_stage_confirmation_window_ticks": 12,
+      "cusum_drift": 0.5,
+      "normalized_threshold_grid": [
+        0.5,
+        0.75,
+        1,
+        1.25,
+        1.5,
+        2,
+        2.5,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        16,
+        20,
+        24,
+        32,
+        40
+      ],
+      "noise_scale_percentile": 0.999,
+      "noise_scale_floor": 1,
+      "pre_step_steady_start_s": 5E-7,
+      "recovery_delay_after_peak_s": 5E-6,
+      "minimum_recovery_window_s": 1E-6,
+      "refractory_s": 5E-6,
+      "action_deadline_ns": 500,
+      "mode_zero_band_A": 0.05,
+      "mode_definition": "raw analog phase-current samples: DCM if minimum current < -band; BCM if |minimum current| <= band; CCM if minimum current > band",
+      "calibration_objective": "lexicographic miss count, false-positive episodes, P95 latency, maximum latency, then larger threshold",
+      "online_prohibited_signals": [
+        "load_command",
+        "physical_load_truth",
+        "future_samples",
+        "post_peak_labels"
+      ],
+      "online_allowed_signals": [
+        "V_FB",
+        "error",
+        "d_error",
+        "iave",
+        "d_iave",
+        "u",
+        "d_u",
+        "accumulator",
+        "FSM",
+        "Q_pattern",
+        "Q_age",
+        "off_age"
+      ]
+    },
+    "fixed_acceptance": {
+      "minimum_calibration_case_count": 16,
+      "minimum_evaluation_case_count": 144,
+      "maximum_miss_count": 0,
+      "maximum_false_positive_episode_count": 0,
+      "maximum_P95_latency_ns": 400,
+      "maximum_latency_ns": 500,
+      "minimum_before_action_deadline_fraction": 0.95
+    },
+    "frozen_semantics": {
+      "TON_COUNT_MAX": 44,
+      "registered_q_high_ticks": 46,
+      "MIN_OFF_TICKS": 20,
+      "minimum_q_low_ticks": 21,
+      "powergui_sample_s": 2E-9,
+      "maximum_step_s": 2E-9
+    },
+    "base_commit": "a23eb614021970c7816881a22677421019e0df11"
+  },
+  "canonical_payload_json": "{\"trigger_config\":{\"schema_version\":\"transient-supervisor-policy-i4-trigger-config-v1\",\"detector_names\":[\"VOLTAGE_ERROR_HYST\",\"VOLTAGE_DERIV_CONFIRM\",\"U_JUMP\",\"IAVE_DERIV\",\"TWO_STAGE_FAST_CONFIRM\",\"CUSUM_SEQUENTIAL\"],\"calibration_snapshot_suffixes\":[\"S0_B1\",\"S4_B4\"],\"calibration_case_count\":16,\"evaluation_case_count\":144,\"logic_sample_s\":4.1666666666666668E-9,\"initialization_ticks\":120,\"reference_ewma_alpha\":0.00390625,\"voltage_derivative_lag_ticks\":5,\"u_derivative_lag_ticks\":5,\"iave_average_ticks\":24,\"iave_derivative_lag_ticks\":10,\"default_confirmation_ticks\":2,\"two_stage_confirmation_window_ticks\":12,\"cusum_drift\":0.5,\"normalized_threshold_grid\":[0.5,0.75,1,1.25,1.5,2,2.5,3,4,5,6,8,10,12,16,20,24,32,40],\"noise_scale_percentile\":0.999,\"noise_scale_floor\":1,\"pre_step_steady_start_s\":5E-7,\"recovery_delay_after_peak_s\":5E-6,\"minimum_recovery_window_s\":1E-6,\"refractory_s\":5E-6,\"action_deadline_ns\":500,\"mode_zero_band_A\":0.05,\"mode_definition\":\"raw analog phase-current samples: DCM if minimum current < -band; BCM if |minimum current| <= band; CCM if minimum current > band\",\"calibration_objective\":\"lexicographic miss count, false-positive episodes, P95 latency, maximum latency, then larger threshold\",\"online_prohibited_signals\":[\"load_command\",\"physical_load_truth\",\"future_samples\",\"post_peak_labels\"],\"online_allowed_signals\":[\"V_FB\",\"error\",\"d_error\",\"iave\",\"d_iave\",\"u\",\"d_u\",\"accumulator\",\"FSM\",\"Q_pattern\",\"Q_age\",\"off_age\"]},\"fixed_acceptance\":{\"minimum_calibration_case_count\":16,\"minimum_evaluation_case_count\":144,\"maximum_miss_count\":0,\"maximum_false_positive_episode_count\":0,\"maximum_P95_latency_ns\":400,\"maximum_latency_ns\":500,\"minimum_before_action_deadline_fraction\":0.95},\"frozen_semantics\":{\"TON_COUNT_MAX\":44,\"registered_q_high_ticks\":46,\"MIN_OFF_TICKS\":20,\"minimum_q_low_ticks\":21,\"powergui_sample_s\":2E-9,\"maximum_step_s\":2E-9},\"base_commit\":\"a23eb614021970c7816881a22677421019e0df11\"}",
+  "payload_sha256": "87745a7a825ae08a1b041f0c8f12101aa94f0c7be1cb6a05aba6ad9c15d71b78",
+  "config_file": {
+    "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/trigger_i4_config.m",
+    "sha256": "e1848c9bf5eb77f0063cf63223bfe1596a9e735e382111c698f2291f0a9f23f6",
+    "bytes": 1963,
+    "mtime_epoch_ms": 1.784392650079E+12
+  },
+  "acceptance_frozen_before_smoke": true
+}

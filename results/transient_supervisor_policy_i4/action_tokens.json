@@ -1,0 +1,458 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-action-tokens-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "action_token_library_state": "PASS",
+  "run_key": "7a9c4cdbb1faac4e85560ce8fcb7b67e0ba6083b34088d85b9e5cca993fd7124",
+  "generated_at": "2026-07-18T17:02:54.017Z",
+  "source": {
+    "pareto_front": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/pareto_front.csv",
+      "sha256": "37cf9f19f47cfdbe37ac2c81856a040d432d679c2c3eac15a0f7920ccaa50c01",
+      "bytes": 29404,
+      "mtime_epoch_ms": 1.784388676018E+12
+    },
+    "action_primitives": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/action_primitives.csv",
+      "sha256": "8e28cf4e812ce2cd0e013b925eff8c4f920ceb5be86154cd5e86ff44d382dfce",
+      "bytes": 123389,
+      "mtime_epoch_ms": 1.784388673825E+12
+    },
+    "baseline_equivalence": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/action_baseline_equivalence.csv",
+      "sha256": "cbbaac1d6a6b34a1f09bbf3b1797e3ee9e368a21938616000536e1392cd8630d",
+      "bytes": 14711,
+      "mtime_epoch_ms": 1.784388672537E+12
+    }
+  },
+  "derivation_method": {
+    "schema_version": "i4-action-token-derivation-v1",
+    "epsilon_peak_deviation_mV": 0.25,
+    "epsilon_IAE_relative": 0.01,
+    "cluster_fields": [
+      "direction",
+      "action_type",
+      "nq_ticks",
+      "gamma_u",
+      "block_opportunities",
+      "hold_cycles"
+    ],
+    "projection_source": "i3 validate_action_primitives_i3 safetyProjection",
+    "projected_peak_limit_A": 34.5,
+    "ocp_limit_A": 35,
+    "q_high_ticks": 46,
+    "minimum_q_low_ticks": 21,
+    "logic_sample_s": 4.1666666666666668E-9,
+    "accumulator_full_scale_counts": 2.0E+6
+  },
+  "cluster_summary": [
+    {
+      "direction": "DOWN",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 0,
+      "hold_cycles": 4,
+      "source_case_count": 8,
+      "source_pareto_cases": "ACT_T100_050_R100_L100_S1_B2_D_NQ028_B0_H4|ACT_T100_050_R100_L100_S3_B4_D_NQ028_B0_H4|ACT_T100_050_R100_L100_S4_B4_D_NQ028_B0_H4|ACT_T080_020_R100_L080_S0_B1_D_NQ028_B0_H4|ACT_T080_020_R100_L080_S1_B2_D_NQ028_B0_H4|ACT_T080_020_R100_L080_S2_B3_D_NQ028_B0_H4|ACT_T080_020_R100_L080_S3_B4_D_NQ028_B0_H4|ACT_T080_020_R100_L080_S4_B4_D_NQ028_B0_H4",
+      "median_peak_deviation_mV": 18.692213599544448,
+      "median_IAE_Vs": 3.24121768590501E-7,
+      "median_maximum_phase_current_A": 25.0440718640152,
+      "epsilon_nondominated": false
+    },
+    {
+      "direction": "DOWN",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 2,
+      "hold_cycles": 4,
+      "source_case_count": 8,
+      "source_pareto_cases": "ACT_T100_050_R100_L100_S0_B1_D_NQ028_B2_H4|ACT_T100_050_R100_L100_S3_B4_D_NQ028_B2_H4|ACT_T100_050_R100_L100_S4_B4_D_NQ028_B2_H4|ACT_T080_020_R100_L080_S0_B1_D_NQ028_B2_H4|ACT_T080_020_R100_L080_S1_B2_D_NQ028_B2_H4|ACT_T080_020_R100_L080_S2_B3_D_NQ028_B2_H4|ACT_T080_020_R100_L080_S3_B4_D_NQ028_B2_H4|ACT_T080_020_R100_L080_S4_B4_D_NQ028_B2_H4",
+      "median_peak_deviation_mV": 16.0073136510503,
+      "median_IAE_Vs": 2.9144831636731151E-7,
+      "median_maximum_phase_current_A": 25.0440718640152,
+      "epsilon_nondominated": false
+    },
+    {
+      "direction": "DOWN",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 4,
+      "hold_cycles": 2,
+      "source_case_count": 3,
+      "source_pareto_cases": "ACT_T100_050_R100_L100_S0_B1_D_NQ028_B4_H2|ACT_T100_050_R100_L100_S3_B4_D_NQ028_B4_H2|ACT_T100_050_R100_L100_S4_B4_D_NQ028_B4_H2",
+      "median_peak_deviation_mV": 8.89681051167857,
+      "median_IAE_Vs": 2.05970907233592E-7,
+      "median_maximum_phase_current_A": 29.9814136972478,
+      "epsilon_nondominated": true
+    },
+    {
+      "direction": "DOWN",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 4,
+      "hold_cycles": 4,
+      "source_case_count": 8,
+      "source_pareto_cases": "ACT_T100_050_R100_L100_S0_B1_D_NQ028_B4_H4|ACT_T100_050_R100_L100_S3_B4_D_NQ028_B4_H4|ACT_T100_050_R100_L100_S4_B4_D_NQ028_B4_H4|ACT_T080_020_R100_L080_S0_B1_D_NQ028_B4_H4|ACT_T080_020_R100_L080_S1_B2_D_NQ028_B4_H4|ACT_T080_020_R100_L080_S2_B3_D_NQ028_B4_H4|ACT_T080_020_R100_L080_S3_B4_D_NQ028_B4_H4|ACT_T080_020_R100_L080_S4_B4_D_NQ028_B4_H4",
+      "median_peak_deviation_mV": 13.4383839670404,
+      "median_IAE_Vs": 2.6572070922515555E-7,
+      "median_maximum_phase_current_A": 25.0440718640152,
+      "epsilon_nondominated": false
+    },
+    {
+      "direction": "UP",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 1.25,
+      "block_opportunities": 0,
+      "hold_cycles": 1,
+      "source_case_count": 1,
+      "source_pareto_cases": "ACT_T020_080_R100_L020_S3_B4_U_NQ046_G125_H1",
+      "median_peak_deviation_mV": 25.9636986259641,
+      "median_IAE_Vs": 3.29319532988579E-7,
+      "median_maximum_phase_current_A": 31.4210205050237,
+      "epsilon_nondominated": false
+    },
+    {
+      "direction": "UP",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 1.5,
+      "block_opportunities": 0,
+      "hold_cycles": 2,
+      "source_case_count": 2,
+      "source_pareto_cases": "ACT_T020_080_R100_L020_S0_B1_U_NQ046_G150_H2|ACT_T020_080_R100_L020_S1_B2_U_NQ046_G150_H2",
+      "median_peak_deviation_mV": 16.531050945112298,
+      "median_IAE_Vs": 2.8019197211033549E-7,
+      "median_maximum_phase_current_A": 27.909419005676853,
+      "epsilon_nondominated": false
+    },
+    {
+      "direction": "UP",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 2,
+      "block_opportunities": 0,
+      "hold_cycles": 2,
+      "source_case_count": 4,
+      "source_pareto_cases": "ACT_T020_080_R100_L020_S0_B1_U_NQ046_G200_H2|ACT_T020_080_R100_L020_S1_B2_U_NQ046_G200_H2|ACT_T020_080_R100_L020_S2_B3_U_NQ046_G200_H2|ACT_T020_080_R100_L020_S3_B4_U_NQ046_G200_H2",
+      "median_peak_deviation_mV": 11.069185021279651,
+      "median_IAE_Vs": 2.54253976345573E-7,
+      "median_maximum_phase_current_A": 26.121630603729251,
+      "epsilon_nondominated": true
+    },
+    {
+      "direction": "UP",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 52,
+      "gamma_u": 1.25,
+      "block_opportunities": 0,
+      "hold_cycles": 1,
+      "source_case_count": 1,
+      "source_pareto_cases": "ACT_T020_080_R100_L020_S2_B3_U_NQ052_G125_H1",
+      "median_peak_deviation_mV": 23.399545579492,
+      "median_IAE_Vs": 3.11458495719008E-7,
+      "median_maximum_phase_current_A": 30.9144729949355,
+      "epsilon_nondominated": false
+    }
+  ],
+  "token_count": 10,
+  "tokens": [
+    {
+      "token_id": "T00_BASELINE",
+      "token_class": "BASELINE",
+      "action_type": "BASELINE",
+      "nq_ticks": 46,
+      "gamma_u": 1,
+      "block_opportunities": 0,
+      "hold_cycles": 0,
+      "applicable_direction": "BOTH",
+      "physical_interpretation": "Original DCOT; no transient override.",
+      "source_pareto_cases": [],
+      "source_case_count": 0,
+      "safety_projection_rule": "Always project to the frozen baseline when inputs are valid.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "Always project to the frozen baseline when inputs are valid.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T01_UP_CONSERVATIVE",
+      "token_class": "UP_CONSERVATIVE",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 1.25,
+      "block_opportunities": 0,
+      "hold_cycles": 1,
+      "applicable_direction": "UP",
+      "physical_interpretation": "One-cycle modest u gain with baseline Q width.",
+      "source_pareto_cases": [
+        "ACT_T020_080_R100_L020_S3_B4_U_NQ046_G125_H1"
+      ],
+      "source_case_count": 1,
+      "safety_projection_rule": "UP only; apply all i3 pre-power-stage safety projections.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "UP only; apply all i3 pre-power-stage safety projections.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T02_UP_BALANCED",
+      "token_class": "UP_BALANCED_IAE",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 1.5,
+      "block_opportunities": 0,
+      "hold_cycles": 2,
+      "applicable_direction": "UP",
+      "physical_interpretation": "Two-cycle balanced charge acceleration.",
+      "source_pareto_cases": [
+        "ACT_T020_080_R100_L020_S0_B1_U_NQ046_G150_H2",
+        "ACT_T020_080_R100_L020_S1_B2_U_NQ046_G150_H2"
+      ],
+      "source_case_count": 2,
+      "safety_projection_rule": "UP only; apply all i3 pre-power-stage safety projections.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "UP only; apply all i3 pre-power-stage safety projections.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T03_UP_PEAK_PRIORITY",
+      "token_class": "UP_PEAK_IAE_PRIORITY",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 2,
+      "block_opportunities": 0,
+      "hold_cycles": 2,
+      "applicable_direction": "UP",
+      "physical_interpretation": "Aggressive frequency-density increase without widening Q.",
+      "source_pareto_cases": [
+        "ACT_T020_080_R100_L020_S0_B1_U_NQ046_G200_H2",
+        "ACT_T020_080_R100_L020_S1_B2_U_NQ046_G200_H2",
+        "ACT_T020_080_R100_L020_S2_B3_U_NQ046_G200_H2",
+        "ACT_T020_080_R100_L020_S3_B4_U_NQ046_G200_H2"
+      ],
+      "source_case_count": 4,
+      "safety_projection_rule": "UP only; apply all i3 pre-power-stage safety projections.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "UP only; apply all i3 pre-power-stage safety projections.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T04_UP_EXTENDED_NQ",
+      "token_class": "UP_EXTENDED_NQ",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 52,
+      "gamma_u": 1.25,
+      "block_opportunities": 0,
+      "hold_cycles": 1,
+      "applicable_direction": "UP",
+      "physical_interpretation": "Short extended-Q charge token with modest u gain.",
+      "source_pareto_cases": [
+        "ACT_T020_080_R100_L020_S2_B3_U_NQ052_G125_H1"
+      ],
+      "source_case_count": 1,
+      "safety_projection_rule": "UP only; reject unless phase-slot and 34.5 A bounds pass.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "UP only; reject unless phase-slot and 34.5 A bounds pass.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T05_DOWN_CONSERVATIVE",
+      "token_class": "DOWN_CONSERVATIVE",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 0,
+      "hold_cycles": 4,
+      "applicable_direction": "DOWN",
+      "physical_interpretation": "Shortened Q without suppressing new opportunities.",
+      "source_pareto_cases": [
+        "ACT_T100_050_R100_L100_S1_B2_D_NQ028_B0_H4",
+        "ACT_T100_050_R100_L100_S3_B4_D_NQ028_B0_H4",
+        "ACT_T100_050_R100_L100_S4_B4_D_NQ028_B0_H4",
+        "ACT_T080_020_R100_L080_S0_B1_D_NQ028_B0_H4",
+        "ACT_T080_020_R100_L080_S1_B2_D_NQ028_B0_H4",
+        "ACT_T080_020_R100_L080_S2_B3_D_NQ028_B0_H4",
+        "ACT_T080_020_R100_L080_S3_B4_D_NQ028_B0_H4",
+        "ACT_T080_020_R100_L080_S4_B4_D_NQ028_B0_H4"
+      ],
+      "source_case_count": 8,
+      "safety_projection_rule": "DOWN only; apply all i3 pre-power-stage safety projections.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "DOWN only; apply all i3 pre-power-stage safety projections.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T06_DOWN_LIGHT_BLOCK",
+      "token_class": "DOWN_IAE_BALANCED",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 2,
+      "hold_cycles": 4,
+      "applicable_direction": "DOWN",
+      "physical_interpretation": "Shortened Q plus two blocked set opportunities.",
+      "source_pareto_cases": [
+        "ACT_T100_050_R100_L100_S0_B1_D_NQ028_B2_H4",
+        "ACT_T100_050_R100_L100_S3_B4_D_NQ028_B2_H4",
+        "ACT_T100_050_R100_L100_S4_B4_D_NQ028_B2_H4",
+        "ACT_T080_020_R100_L080_S0_B1_D_NQ028_B2_H4",
+        "ACT_T080_020_R100_L080_S1_B2_D_NQ028_B2_H4",
+        "ACT_T080_020_R100_L080_S2_B3_D_NQ028_B2_H4",
+        "ACT_T080_020_R100_L080_S3_B4_D_NQ028_B2_H4",
+        "ACT_T080_020_R100_L080_S4_B4_D_NQ028_B2_H4"
+      ],
+      "source_case_count": 8,
+      "safety_projection_rule": "DOWN only; block new sets but never truncate active Q.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "DOWN only; block new sets but never truncate active Q.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T07_DOWN_PEAK_PRIORITY",
+      "token_class": "DOWN_PEAK_PRIORITY",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 4,
+      "hold_cycles": 2,
+      "applicable_direction": "DOWN",
+      "physical_interpretation": "Short strong blocking pulse favoring first-peak reduction.",
+      "source_pareto_cases": [
+        "ACT_T100_050_R100_L100_S0_B1_D_NQ028_B4_H2",
+        "ACT_T100_050_R100_L100_S3_B4_D_NQ028_B4_H2",
+        "ACT_T100_050_R100_L100_S4_B4_D_NQ028_B4_H2"
+      ],
+      "source_case_count": 3,
+      "safety_projection_rule": "DOWN only; block new sets but never truncate active Q.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "DOWN only; block new sets but never truncate active Q.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T08_DOWN_STRONG_BLOCK",
+      "token_class": "DOWN_IAE_PRIORITY",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 4,
+      "hold_cycles": 4,
+      "applicable_direction": "DOWN",
+      "physical_interpretation": "Four-cycle strong set-opportunity blocking.",
+      "source_pareto_cases": [
+        "ACT_T100_050_R100_L100_S0_B1_D_NQ028_B4_H4",
+        "ACT_T100_050_R100_L100_S3_B4_D_NQ028_B4_H4",
+        "ACT_T100_050_R100_L100_S4_B4_D_NQ028_B4_H4",
+        "ACT_T080_020_R100_L080_S0_B1_D_NQ028_B4_H4",
+        "ACT_T080_020_R100_L080_S1_B2_D_NQ028_B4_H4",
+        "ACT_T080_020_R100_L080_S2_B3_D_NQ028_B4_H4",
+        "ACT_T080_020_R100_L080_S3_B4_D_NQ028_B4_H4",
+        "ACT_T080_020_R100_L080_S4_B4_D_NQ028_B4_H4"
+      ],
+      "source_case_count": 8,
+      "safety_projection_rule": "DOWN only; block new sets but never truncate active Q.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "DOWN only; block new sets but never truncate active Q.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    },
+    {
+      "token_id": "T09_FALLBACK",
+      "token_class": "FALLBACK",
+      "action_type": "BASELINE",
+      "nq_ticks": 46,
+      "gamma_u": 1,
+      "block_opportunities": 0,
+      "hold_cycles": 0,
+      "applicable_direction": "BOTH",
+      "physical_interpretation": "Fail-safe baseline for OOD, uncertainty, timeout, or empty mask.",
+      "source_pareto_cases": [],
+      "source_case_count": 0,
+      "safety_projection_rule": "Mandatory projection for OOD, empty mask, uncertainty, or timeout.",
+      "exact_tuple_traceable": true,
+      "safety_projection_rules": {
+        "summary": "Mandatory projection for OOD, empty mask, uncertainty, or timeout.",
+        "preserve_q_high_ticks": 46,
+        "preserve_minimum_q_low_ticks": 21,
+        "same_phase_acceptance": "M*5 >= nq_ticks + 21",
+        "no_overlap_bound": "nq_ticks <= 5*min(phase_slot_updates)",
+        "predicted_peak_limit_A": 34.5,
+        "baseline_ocp_free_required": true,
+        "unsafe_pair_policy": "REJECTED_BY_SAFETY_NO_SIMULATION"
+      }
+    }
+  ]
+}

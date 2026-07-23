@@ -1,0 +1,86 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-policy-signature-v2",
+  "lifecycle_state": "FINAL",
+  "signed_at": "2026-07-18T17:47:47.190Z",
+  "payload": {
+    "policy_config": {
+      "schema_version": "transient-supervisor-policy-i4-policy-config-v1",
+      "cost_weights": {
+        "peak_residual": 1,
+        "IAE": 0.8,
+        "settling": 0.4,
+        "peak_current": 0.3,
+        "overlap": 0.2,
+        "action_effort": 0.1
+      },
+      "cost_definition": "J uses per-state baseline-normalized peak architecture residual, IAE and settling plus 34.5-A normalized peak current, horizon-normalized overlap and frozen token action effort",
+      "hard_safety_definition": "eligible iff result_state=PASS, posthoc_safety_pass=1, OCP=0, shoot-through=0 and interface_bypass=0; unsafe is never assigned a finite cost",
+      "minimum_peak_residual_normalizer_mV": 0.1,
+      "minimum_IAE_normalizer_Vs": 1E-12,
+      "minimum_settling_normalizer_s": 1E-7,
+      "projected_peak_limit_A": 34.5,
+      "test_transitions": [
+        "T050_100",
+        "T080_020"
+      ],
+      "validation_snapshot_suffix": "S4_B4",
+      "group_definition": "snapshot_case_id + transition_id",
+      "split_seed": 2.0260718E+7,
+      "load_bin_edges_A": [
+        0,
+        40,
+        70,
+        90,
+        121
+      ],
+      "load_bin_names": [
+        "L000_039",
+        "L040_069",
+        "L070_089",
+        "L090_120"
+      ],
+      "minimum_test_cost_improvement": 1E-6,
+      "analytic_selector": {
+        "up_strength_weights": [
+          0.35,
+          0.45,
+          0.2
+        ],
+        "down_strength_weights": [
+          0.35,
+          0.45,
+          0.2
+        ],
+        "headroom_reference_A": 5,
+        "definition": "causal D2 ranking uses direction, pre-event current/headroom, u/M and exact token parameters only; no measured action outcome"
+      },
+      "policies": [
+        "B0_BASELINE_ONLY",
+        "B1_GLOBAL_FIXED",
+        "B2_DIRECTION_LOAD_LUT",
+        "B3_D2_ANALYTIC"
+      ],
+      "fallback_token_id": "T09_FALLBACK",
+      "baseline_token_id": "T00_BASELINE"
+    },
+    "state_action_matrix_sha256": "acbbfa8fc6712dc32904d76591cda2cdec8b60dd507891db2733b5b5150fd485",
+    "frozen_semantics": {
+      "TON_COUNT_MAX": 44,
+      "registered_q_high_ticks": 46,
+      "MIN_OFF_TICKS": 20,
+      "minimum_q_low_ticks": 21,
+      "powergui_sample_s": 2E-9,
+      "maximum_step_s": 2E-9
+    },
+    "base_commit": "a23eb614021970c7816881a22677421019e0df11"
+  },
+  "canonical_payload_json": "{\"policy_config\":{\"schema_version\":\"transient-supervisor-policy-i4-policy-config-v1\",\"cost_weights\":{\"peak_residual\":1,\"IAE\":0.8,\"settling\":0.4,\"peak_current\":0.3,\"overlap\":0.2,\"action_effort\":0.1},\"cost_definition\":\"J uses per-state baseline-normalized peak architecture residual, IAE and settling plus 34.5-A normalized peak current, horizon-normalized overlap and frozen token action effort\",\"hard_safety_definition\":\"eligible iff result_state=PASS, posthoc_safety_pass=1, OCP=0, shoot-through=0 and interface_bypass=0; unsafe is never assigned a finite cost\",\"minimum_peak_residual_normalizer_mV\":0.1,\"minimum_IAE_normalizer_Vs\":1E-12,\"minimum_settling_normalizer_s\":1E-7,\"projected_peak_limit_A\":34.5,\"test_transitions\":[\"T050_100\",\"T080_020\"],\"validation_snapshot_suffix\":\"S4_B4\",\"group_definition\":\"snapshot_case_id + transition_id\",\"split_seed\":2.0260718E+7,\"load_bin_edges_A\":[0,40,70,90,121],\"load_bin_names\":[\"L000_039\",\"L040_069\",\"L070_089\",\"L090_120\"],\"minimum_test_cost_improvement\":1E-6,\"analytic_selector\":{\"up_strength_weights\":[0.35,0.45,0.2],\"down_strength_weights\":[0.35,0.45,0.2],\"headroom_reference_A\":5,\"definition\":\"causal D2 ranking uses direction, pre-event current/headroom, u/M and exact token parameters only; no measured action outcome\"},\"policies\":[\"B0_BASELINE_ONLY\",\"B1_GLOBAL_FIXED\",\"B2_DIRECTION_LOAD_LUT\",\"B3_D2_ANALYTIC\"],\"fallback_token_id\":\"T09_FALLBACK\",\"baseline_token_id\":\"T00_BASELINE\"},\"state_action_matrix_sha256\":\"acbbfa8fc6712dc32904d76591cda2cdec8b60dd507891db2733b5b5150fd485\",\"frozen_semantics\":{\"TON_COUNT_MAX\":44,\"registered_q_high_ticks\":46,\"MIN_OFF_TICKS\":20,\"minimum_q_low_ticks\":21,\"powergui_sample_s\":2E-9,\"maximum_step_s\":2E-9},\"base_commit\":\"a23eb614021970c7816881a22677421019e0df11\"}",
+  "payload_sha256": "61e8763831dd97c3d4902a2f95588d9d284cecf80af80e34ef7323a1e0b6e568",
+  "config_file": {
+    "path": "C:/Users/zengruize/Documents/design_i4/verification/transient_supervisor_policy_i4/policy_i4_config.m",
+    "sha256": "3ae3973a7e58e25856b54e0ad5c78e77d2820b4bc21396dcb0a893cdc308e851",
+    "bytes": 1905,
+    "mtime_epoch_ms": 1.784396453909E+12
+  },
+  "criteria_frozen_before_evaluation": true
+}

@@ -1,0 +1,17 @@
+TRANSIENT_I4_A0_MODEL_DIFF=0
+TRANSIENT_I4_A0_RTL_DIFF=0
+TRANSIENT_I4_A0_I1_DIFF=0
+TRANSIENT_I4_A0_I2_DIFF=0
+TRANSIENT_I4_A0_I3_NORMATIVE_DIFF=0
+TRANSIENT_I4_A0_BRANCH_IS_CORRECT=1
+TRANSIENT_I4_A0_BASE_IS_DESCENDANT=1
+TRANSIENT_I4_A0_PASS=1
+{无法识别的字段名称 "request"。
+
+出错 validate_state_action_matrix_i4>buildBaseStates (第 406 行)
+            canonicalRequest = loaded.event_case.metadata.request;
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_state_action_matrix_i4 (第 90 行)
+baseStates = buildBaseStates(i4, config, source, smoke);
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 

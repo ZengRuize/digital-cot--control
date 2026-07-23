@@ -1,0 +1,59 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+TRANSIENT_I4_A0_MODEL_DIFF=0
+TRANSIENT_I4_A0_RTL_DIFF=0
+TRANSIENT_I4_A0_I1_DIFF=0
+TRANSIENT_I4_A0_I2_DIFF=0
+TRANSIENT_I4_A0_I3_NORMATIVE_DIFF=0
+TRANSIENT_I4_A0_BRANCH_IS_CORRECT=1
+TRANSIENT_I4_A0_BASE_IS_DESCENDANT=1
+TRANSIENT_I4_A0_PASS=1
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[24-Jul-2026 00:49:48] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[24-Jul-2026 00:49:52] 已完成 1 次仿真运行，共 8 次
+[24-Jul-2026 00:49:55] 已完成 2 次仿真运行，共 8 次
+[24-Jul-2026 00:49:57] 已完成 3 次仿真运行，共 8 次
+[24-Jul-2026 00:50:00] 已完成 4 次仿真运行，共 8 次
+[24-Jul-2026 00:50:03] 已完成 5 次仿真运行，共 8 次
+[24-Jul-2026 00:50:06] 已完成 6 次仿真运行，共 8 次
+[24-Jul-2026 00:50:09] 已完成 7 次仿真运行，共 8 次
+[24-Jul-2026 00:50:12] 已完成 8 次仿真运行，共 8 次
+[24-Jul-2026 00:50:17] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[24-Jul-2026 00:50:22] 已完成 1 次仿真运行，共 4 次
+[24-Jul-2026 00:50:24] 已完成 2 次仿真运行，共 4 次
+[24-Jul-2026 00:50:27] 已完成 3 次仿真运行，共 4 次
+[24-Jul-2026 00:50:30] 已完成 4 次仿真运行，共 4 次
+I4_G_EXECUTION_STATUS=PASS
+I4_ONLINE_SUPERVISOR_STATE=MODEL_FAIL
+I4_G_DISABLED_EQUIVALENCE=1
+I4_G_CASE_COUNT=16
+I4_G_CACHE_HIT=0

@@ -1,0 +1,149 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-b-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "scientific_state": "NOT_MATERIAL",
+  "event_phase_causality_state": "NOT_MATERIAL",
+  "started_at": "2026-07-18T16:32:33.838Z",
+  "finished_at": "2026-07-18T16:32:57.752Z",
+  "run_key": "955adad42ab5279778215ce3039c843d04d5571672a693b068d0e99664541dae",
+  "smoke": false,
+  "config_signature_sha256": "25ec08a01c72d22d8463f65d72b3bfa5aff516c7a5eae2dd2ecd03681480b129",
+  "source_case_count": 160,
+  "source_case_csv": {
+    "path": "results/transient_event_charge_i3/transient_cases.csv",
+    "sha256": "d46bb1669771f7d456754e2c8cf7a948c9610ac1ccc5ba8e6d5beb829c00c8b1",
+    "bytes": 92505
+  },
+  "reachable_state_only": true,
+  "counterfactual_internal_state_written": false,
+  "match_definition": "within exact transition/direction/slew/initial/final group; eligible pairs sorted by physical distance ascending then event distance descending; greedy no-reuse matching",
+  "cv_group_definition": "source snapshot_case_id + transition_id",
+  "predictor_parameter_budget": 7,
+  "pair_summary": {
+    "eligible_group_count": 8,
+    "matched_pair_count": 72,
+    "minimum_required_pair_count": 16,
+    "data_quality_pass": true,
+    "maximum_physical_distance": 0.94790345376578167,
+    "minimum_event_distance": 0.31622784605917453,
+    "same_transition_direction_slew_loads_all": true
+  },
+  "predictor_summary": [
+    {
+      "predictor": "P_PHYS",
+      "target": "PEAK_MV",
+      "parameter_budget": 7,
+      "MAE": 1.9867960331923222,
+      "RMSE": 2.3611451760626894,
+      "mean_relative_abs_error_percent": 7.4446524897746631
+    },
+    {
+      "predictor": "P_EVENT",
+      "target": "PEAK_MV",
+      "parameter_budget": 7,
+      "MAE": 2.2915536180116773,
+      "RMSE": 2.5907294463291537,
+      "mean_relative_abs_error_percent": 8.639981904143
+    },
+    {
+      "predictor": "P_FULL",
+      "target": "PEAK_MV",
+      "parameter_budget": 7,
+      "MAE": 1.9752195924668321,
+      "RMSE": 2.2962344549040705,
+      "mean_relative_abs_error_percent": 7.3988595847447129
+    },
+    {
+      "predictor": "P_PHYS",
+      "target": "IAE_VS",
+      "parameter_budget": 7,
+      "MAE": 8.8510637505322225E-8,
+      "RMSE": 1.0500584485860753E-7,
+      "mean_relative_abs_error_percent": 23.976435497418468
+    },
+    {
+      "predictor": "P_EVENT",
+      "target": "IAE_VS",
+      "parameter_budget": 7,
+      "MAE": 8.5474855356310014E-8,
+      "RMSE": 1.0357127347910798E-7,
+      "mean_relative_abs_error_percent": 22.665670950158152
+    },
+    {
+      "predictor": "P_FULL",
+      "target": "IAE_VS",
+      "parameter_budget": 7,
+      "MAE": 8.4415968347816328E-8,
+      "RMSE": 1.0199223001428613E-7,
+      "mean_relative_abs_error_percent": 22.709048100374126
+    }
+  ],
+  "statistics": {
+    "bootstrap_count": 2000,
+    "alpha": 0.05,
+    "peak_practical_effect_mV": 1,
+    "IAE_practical_effect_percent": 5,
+    "matched_peak_effect": {
+      "estimate": 0.22311267471360952,
+      "lower_95": 0.18176369714815607,
+      "upper_95": 0.26711874816915454,
+      "lower_one_sided_95": 0.18745574230866163,
+      "upper_one_sided_95": 0.25948098078629961,
+      "sample_or_group_count": 72
+    },
+    "matched_IAE_effect_percent": {
+      "estimate": 1.04033902431033,
+      "lower_95": 0.82278589894729381,
+      "upper_95": 1.2734889340107385,
+      "lower_one_sided_95": 0.85788401869927078,
+      "upper_one_sided_95": 1.2324720406459704,
+      "sample_or_group_count": 72
+    },
+    "P_FULL_minus_P_PHYS_peak_MAE_improvement_mV": {
+      "estimate": 0.011576440725490267,
+      "lower_95": -0.15615364208362653,
+      "upper_95": 0.18414086026400131,
+      "lower_one_sided_95": -0.13471032809491088,
+      "upper_one_sided_95": 0.15465465552033594,
+      "sample_or_group_count": 80
+    },
+    "P_FULL_minus_P_PHYS_IAE_error_improvement_percent_points": {
+      "estimate": 1.2673873970443437,
+      "lower_95": -1.0846773741298568,
+      "upper_95": 3.70371102747935,
+      "lower_one_sided_95": -0.75755944416288734,
+      "upper_one_sided_95": 3.3063067131366175,
+      "sample_or_group_count": 80
+    },
+    "peak_equivalence_supported": true,
+    "IAE_equivalence_supported": true,
+    "peak_material_effect_supported": false,
+    "IAE_material_effect_supported": false,
+    "peak_predictive_gain_supported": false,
+    "IAE_predictive_gain_supported": false
+  },
+  "matched_pairs_artifact": {
+    "path": "results/transient_supervisor_policy_i4/event_phase_matched_pairs.csv",
+    "sha256": "f139a80d173d83acb83beb37afc85ce99dda694a2fab07afaed81dedfdfe4bc1",
+    "bytes": 23695
+  },
+  "ablation_artifact": {
+    "path": "results/transient_supervisor_policy_i4/event_phase_ablation.csv",
+    "sha256": "2487e54711ca9cd8e28d26a033243c7df8190f13e160485dd811124b5ddcfe92",
+    "bytes": 133109
+  },
+  "mat_artifact": {
+    "path": "results/transient_supervisor_policy_i4/event_phase_causality.mat",
+    "sha256": "6d0f52409e7d3239b1308c94ce457d00446ccf5441fab75eae446fac9c1bc90c",
+    "bytes": 353784
+  },
+  "png_artifact": {
+    "path": "results/transient_supervisor_policy_i4/event_phase_causality.png",
+    "sha256": "ef054302d59fc839a731811b62835876d364c7467c5a969d516360b64c0e620f",
+    "bytes": 100621
+  },
+  "pass": true,
+  "first_failure": "",
+  "first_scientific_limitation": ""
+}

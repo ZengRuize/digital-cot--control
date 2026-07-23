@@ -1,0 +1,62 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-d-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "action_token_library_state": "PASS",
+  "started_at": "2026-07-18T17:02:51.228Z",
+  "finished_at": "2026-07-18T17:02:54.066Z",
+  "run_key": "7a9c4cdbb1faac4e85560ce8fcb7b67e0ba6083b34088d85b9e5cca993fd7124",
+  "source": {
+    "pareto_front": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/pareto_front.csv",
+      "sha256": "37cf9f19f47cfdbe37ac2c81856a040d432d679c2c3eac15a0f7920ccaa50c01",
+      "bytes": 29404,
+      "mtime_epoch_ms": 1.784388676018E+12
+    },
+    "action_primitives": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/action_primitives.csv",
+      "sha256": "8e28cf4e812ce2cd0e013b925eff8c4f920ceb5be86154cd5e86ff44d382dfce",
+      "bytes": 123389,
+      "mtime_epoch_ms": 1.784388673825E+12
+    },
+    "baseline_equivalence": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_event_charge_i3/action_baseline_equivalence.csv",
+      "sha256": "cbbaac1d6a6b34a1f09bbf3b1797e3ee9e368a21938616000536e1392cd8630d",
+      "bytes": 14711,
+      "mtime_epoch_ms": 1.784388672537E+12
+    }
+  },
+  "pareto_case_count": 35,
+  "discrete_cluster_count": 8,
+  "epsilon_nondominated_cluster_count": 2,
+  "token_count": 10,
+  "baseline_token_count": 1,
+  "fallback_token_count": 1,
+  "up_token_count": 4,
+  "down_token_count": 4,
+  "all_exact_action_tuples_traceable_to_pareto": true,
+  "frozen_q_high_ticks": 46,
+  "frozen_minimum_q_low_ticks": 21,
+  "artifacts": {
+    "csv": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/action_tokens.csv",
+      "sha256": "b4db92db2fa2a43b8639c5a4915f40f8019a47b7d8fc8b4836f3cfc41c310530",
+      "bytes": 3520,
+      "mtime_epoch_ms": 1.784394173939E+12
+    },
+    "json": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/action_tokens.json",
+      "sha256": "2cd0aa43edfe14b70cbbd0fe70e2c071907dd3306be31ae5038419fde9f98641",
+      "bytes": 19013,
+      "mtime_epoch_ms": 1.784394174037E+12
+    },
+    "derivation": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/action_token_derivation.md",
+      "sha256": "d70e104ff001200c77063e7c5ba07347c153203dbe486cfe749b7acc656d8fa3",
+      "bytes": 1688,
+      "mtime_epoch_ms": 1.784394174058E+12
+    }
+  },
+  "first_failure": "",
+  "pass": true
+}

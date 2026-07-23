@@ -1,0 +1,222 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-c-calibration-v1",
+  "lifecycle_state": "FINAL",
+  "calibrated_at": "2026-07-18T16:46:01.598Z",
+  "run_key": "e8ef36e27988a7de2ff362358eb4f14beef72a1faee2ea813a4e537e206d7f21",
+  "config_signature_sha256": "87745a7a825ae08a1b041f0c8f12101aa94f0c7be1cb6a05aba6ad9c15d71b78",
+  "calibration_case_ids": [
+    "T020_080_R010_L020_S0_B1",
+    "T020_080_R010_L020_S4_B4",
+    "T020_080_R100_L020_S0_B1",
+    "T020_080_R100_L020_S4_B4",
+    "T050_100_R010_L050_S0_B1",
+    "T050_100_R010_L050_S4_B4",
+    "T050_100_R100_L050_S0_B1",
+    "T050_100_R100_L050_S4_B4",
+    "T100_050_R010_L100_S0_B1",
+    "T100_050_R010_L100_S4_B4",
+    "T100_050_R100_L100_S0_B1",
+    "T100_050_R100_L100_S4_B4",
+    "T080_020_R010_L080_S0_B1",
+    "T080_020_R010_L080_S4_B4",
+    "T080_020_R100_L080_S0_B1",
+    "T080_020_R100_L080_S4_B4"
+  ],
+  "calibration_case_count": 16,
+  "primitive_noise_scales": {
+    "UP": [
+      2.2685002739006435,
+      1,
+      267.65451929470561,
+      85.351916666666625
+    ],
+    "DOWN": [
+      2.3244174606479175,
+      1,
+      178.39951187380382,
+      56.550208333333472
+    ],
+    "feature_names": [
+      "voltage_error",
+      "voltage_derivative",
+      "u_jump",
+      "iave_derivative"
+    ],
+    "percentile": 0.999,
+    "uses_only_calibration_negative_windows": true
+  },
+  "thresholds": [
+    {
+      "detector": "VOLTAGE_ERROR_HYST",
+      "threshold_up": 1.25,
+      "threshold_down": 1.25,
+      "threshold_units": "normalized calibration-noise units",
+      "calibration_only": true
+    },
+    {
+      "detector": "VOLTAGE_DERIV_CONFIRM",
+      "threshold_up": 2,
+      "threshold_down": 2,
+      "threshold_units": "normalized calibration-noise units",
+      "calibration_only": true
+    },
+    {
+      "detector": "U_JUMP",
+      "threshold_up": 1.25,
+      "threshold_down": 1.25,
+      "threshold_units": "normalized calibration-noise units",
+      "calibration_only": true
+    },
+    {
+      "detector": "IAVE_DERIV",
+      "threshold_up": 0.75,
+      "threshold_down": 0.5,
+      "threshold_units": "normalized calibration-noise units",
+      "calibration_only": true
+    },
+    {
+      "detector": "TWO_STAGE_FAST_CONFIRM",
+      "threshold_up": 1.25,
+      "threshold_down": 1.25,
+      "threshold_units": "normalized calibration-noise units",
+      "calibration_only": true
+    },
+    {
+      "detector": "CUSUM_SEQUENTIAL",
+      "threshold_up": 20,
+      "threshold_down": 24,
+      "threshold_units": "normalized calibration-noise units",
+      "calibration_only": true
+    }
+  ],
+  "candidate_aggregate": [
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "VOLTAGE_ERROR_HYST",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 95,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_false_positive_episode_count": 95,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 733.33333333333314,
+      "maximum_latency_ns": 758.33333333333724,
+      "detected_before_action_deadline_fraction": 0.625,
+      "DCM_false_positive_episode_count": 53,
+      "BCM_false_positive_episode_count": 8,
+      "CCM_false_positive_episode_count": 34,
+      "data_quality_pass": true,
+      "acceptance_pass": false
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "VOLTAGE_DERIV_CONFIRM",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 15,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_false_positive_episode_count": 15,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 4237.4999999999991,
+      "maximum_latency_ns": 4437.5000000000009,
+      "detected_before_action_deadline_fraction": 0.5,
+      "DCM_false_positive_episode_count": 0,
+      "BCM_false_positive_episode_count": 0,
+      "CCM_false_positive_episode_count": 15,
+      "data_quality_pass": true,
+      "acceptance_pass": false
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "U_JUMP",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 244,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_false_positive_episode_count": 244,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 643.75,
+      "maximum_latency_ns": 749.9999999999992,
+      "detected_before_action_deadline_fraction": 0.75,
+      "DCM_false_positive_episode_count": 48,
+      "BCM_false_positive_episode_count": 103,
+      "CCM_false_positive_episode_count": 93,
+      "data_quality_pass": true,
+      "acceptance_pass": false
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "IAVE_DERIV",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 1331,
+      "pre_step_false_positive_episode_count": 112,
+      "recovery_false_positive_episode_count": 1211,
+      "wrong_direction_episode_count": 8,
+      "P95_latency_ns": 279.16666666667021,
+      "maximum_latency_ns": 279.16666666667021,
+      "detected_before_action_deadline_fraction": 1,
+      "DCM_false_positive_episode_count": 93,
+      "BCM_false_positive_episode_count": 131,
+      "CCM_false_positive_episode_count": 1099,
+      "data_quality_pass": true,
+      "acceptance_pass": false
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "TWO_STAGE_FAST_CONFIRM",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 217,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_false_positive_episode_count": 217,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 748.95833333333189,
+      "maximum_latency_ns": 758.33333333333724,
+      "detected_before_action_deadline_fraction": 0.625,
+      "DCM_false_positive_episode_count": 42,
+      "BCM_false_positive_episode_count": 85,
+      "CCM_false_positive_episode_count": 90,
+      "data_quality_pass": true,
+      "acceptance_pass": false
+    },
+    {
+      "dataset_split": "CALIBRATION",
+      "detector": "CUSUM_SEQUENTIAL",
+      "case_count": 16,
+      "detected_count": 16,
+      "miss_count": 0,
+      "false_positive_episode_count": 32,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_false_positive_episode_count": 32,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 529.16666666666947,
+      "maximum_latency_ns": 566.66666666667038,
+      "detected_before_action_deadline_fraction": 0.875,
+      "DCM_false_positive_episode_count": 2,
+      "BCM_false_positive_episode_count": 2,
+      "CCM_false_positive_episode_count": 12,
+      "data_quality_pass": true,
+      "acceptance_pass": false
+    }
+  ],
+  "selected_candidate": "VOLTAGE_DERIV_CONFIRM",
+  "selection_policy": "lexicographic miss count, false-positive episodes, P95 latency, maximum latency, then larger threshold",
+  "evaluation_cases_read_before_selection": false,
+  "thresholds_updated_from_evaluation": false,
+  "online_prohibited_signal_used": false,
+  "acceptance": {
+    "minimum_calibration_case_count": 16,
+    "minimum_evaluation_case_count": 144,
+    "maximum_miss_count": 0,
+    "maximum_false_positive_episode_count": 0,
+    "maximum_P95_latency_ns": 400,
+    "maximum_latency_ns": 500,
+    "minimum_before_action_deadline_fraction": 0.95
+  }
+}

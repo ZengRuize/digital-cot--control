@@ -1,0 +1,20 @@
+{错误使用 assert
+ADC or logic trace lacks a required field.
+
+出错 extract_causal_timeline_i3>assertTraceSchema (第 189 行)
+assert(all(isfield(trace.adc, adcNames)) && ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 extract_causal_timeline_i3 (第 17 行)
+assertTraceSchema(trace);
+^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_online_supervisor_i4>makeCaseRecord (第 605 行)
+[timeline, metrics] = extract_causal_timeline_i3(trace, request);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_online_supervisor_i4>buildAndRunCases (第 401 行)
+    caseRecord = makeCaseRecord(out.logsout, item.request, config, i4);
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_online_supervisor_i4 (第 117 行)
+[plan, progress] = buildAndRunCases(states, tokens, policies, ...
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

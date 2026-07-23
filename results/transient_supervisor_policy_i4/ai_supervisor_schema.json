@@ -1,0 +1,337 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-ai-schema-v1",
+  "run_key": "374e37b306a6eaf9fd4ce02b13ad39576b80678dbb26543b248c5e50c1e2b5cf",
+  "smoke": false,
+  "sample_count": 40,
+  "sample_unit": "one representative physical/event base state",
+  "token_order": [
+    "T00_BASELINE",
+    "T01_UP_CONSERVATIVE",
+    "T02_UP_BALANCED",
+    "T03_UP_PEAK_PRIORITY",
+    "T04_UP_EXTENDED_NQ",
+    "T05_DOWN_CONSERVATIVE",
+    "T06_DOWN_LIGHT_BLOCK",
+    "T07_DOWN_PEAK_PRIORITY",
+    "T08_DOWN_STRONG_BLOCK",
+    "T09_FALLBACK"
+  ],
+  "token_exact_parameters": [
+    {
+      "token_id": "T00_BASELINE",
+      "action_type": "BASELINE",
+      "nq_ticks": 46,
+      "gamma_u": 1,
+      "block_opportunities": 0,
+      "hold_cycles": 0
+    },
+    {
+      "token_id": "T01_UP_CONSERVATIVE",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 1.25,
+      "block_opportunities": 0,
+      "hold_cycles": 1
+    },
+    {
+      "token_id": "T02_UP_BALANCED",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 1.5,
+      "block_opportunities": 0,
+      "hold_cycles": 2
+    },
+    {
+      "token_id": "T03_UP_PEAK_PRIORITY",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 46,
+      "gamma_u": 2,
+      "block_opportunities": 0,
+      "hold_cycles": 2
+    },
+    {
+      "token_id": "T04_UP_EXTENDED_NQ",
+      "action_type": "UP_GAMMA_NQ",
+      "nq_ticks": 52,
+      "gamma_u": 1.25,
+      "block_opportunities": 0,
+      "hold_cycles": 1
+    },
+    {
+      "token_id": "T05_DOWN_CONSERVATIVE",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 0,
+      "hold_cycles": 4
+    },
+    {
+      "token_id": "T06_DOWN_LIGHT_BLOCK",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 2,
+      "hold_cycles": 4
+    },
+    {
+      "token_id": "T07_DOWN_PEAK_PRIORITY",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 4,
+      "hold_cycles": 2
+    },
+    {
+      "token_id": "T08_DOWN_STRONG_BLOCK",
+      "action_type": "DOWN_BLOCK_NQ",
+      "nq_ticks": 28,
+      "gamma_u": 1,
+      "block_opportunities": 4,
+      "hold_cycles": 4
+    },
+    {
+      "token_id": "T09_FALLBACK",
+      "action_type": "BASELINE",
+      "nq_ticks": 46,
+      "gamma_u": 1,
+      "block_opportunities": 0,
+      "hold_cycles": 0
+    }
+  ],
+  "state_features": [
+    {
+      "name": "fsm_state",
+      "type": "uint8",
+      "unit": "code",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "accumulator_counts",
+      "type": "double",
+      "unit": "counts",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "accumulator_fraction",
+      "type": "double",
+      "unit": "1",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "u_counts",
+      "type": "double",
+      "unit": "counts",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "M_code",
+      "type": "double",
+      "unit": "update_ticks",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "code_boundary_distance_counts",
+      "type": "double",
+      "unit": "counts",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "next_threshold_distance_counts",
+      "type": "double",
+      "unit": "counts",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "q_pattern",
+      "type": "string",
+      "unit": "bits",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "q_age1_ticks",
+      "type": "double",
+      "unit": "logic_ticks",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "q_age2_ticks",
+      "type": "double",
+      "unit": "logic_ticks",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "q_age3_ticks",
+      "type": "double",
+      "unit": "logic_ticks",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "q_age4_ticks",
+      "type": "double",
+      "unit": "logic_ticks",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "vout_initial_V",
+      "type": "double",
+      "unit": "V",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "il1_initial_A",
+      "type": "double",
+      "unit": "A",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "il2_initial_A",
+      "type": "double",
+      "unit": "A",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "il3_initial_A",
+      "type": "double",
+      "unit": "A",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "il4_initial_A",
+      "type": "double",
+      "unit": "A",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "isum_initial_A",
+      "type": "double",
+      "unit": "A",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "initial_load_A",
+      "type": "double",
+      "unit": "A",
+      "deployable_at_trigger": true
+    },
+    {
+      "name": "final_load_A",
+      "type": "double",
+      "unit": "A",
+      "deployable_at_trigger": false
+    },
+    {
+      "name": "slew_A_per_us",
+      "type": "double",
+      "unit": "A/us",
+      "deployable_at_trigger": false
+    }
+  ],
+  "labels": [
+    {
+      "name": "safe_token_mask_bits",
+      "definition": "binary mask in exact token_order"
+    },
+    {
+      "name": "all_token_cost_vector_json",
+      "definition": "frozen F cost; null denotes unsafe/unavailable"
+    },
+    {
+      "name": "best_safe_token_id",
+      "definition": "argmin finite safe switch-level cost"
+    },
+    {
+      "name": "baseline_cost_J",
+      "definition": "T00_BASELINE frozen F cost"
+    },
+    {
+      "name": "architecture_LB_mV",
+      "definition": "i3 architecture-bound transient lower bound"
+    }
+  ],
+  "safe_mask_definition": "1 iff the corresponding state-action row has finite frozen F cost and scientific_eligible=1",
+  "cost_vector_order": "action_tokens.csv stable row order; null means unsafe/unavailable",
+  "cost_definition": "J uses per-state baseline-normalized peak architecture residual, IAE and settling plus 34.5-A normalized peak current, horizon-normalized overlap and frozen token action effort",
+  "hard_safety_definition": "eligible iff result_state=PASS, posthoc_safety_pass=1, OCP=0, shoot-through=0 and interface_bypass=0; unsafe is never assigned a finite cost",
+  "ood_definitions": {
+    "out_of_range_state": "reserved inference-time flag; all 40 curated representative states are inside the frozen training-domain envelope",
+    "empty_safe_mask": "no finite safe-token label",
+    "uncertain_direction": "missing expected direction or wrong direction observed",
+    "small_cost_margin": "difference between the two lowest finite safe-token costs is less than 0.05 frozen cost units",
+    "near_ocp_uvp_ovp": "state safety_zone is not SAFE or the best-safe action peak phase current is within 1 A of the frozen 34.5-A projected limit",
+    "timeout": "deployable-trigger G case has no observed trigger"
+  },
+  "fallback_token_id": "T00_BASELINE",
+  "fallback_definition": "T00_BASELINE exact no-action token; no fabricated safe label",
+  "causal_note": "final_load_A and slew_A_per_us are provenance/stratification fields and are marked non-causal for deployable inference",
+  "frozen_semantics": {
+    "TON_COUNT_MAX": 44,
+    "registered_q_high_ticks": 46,
+    "MIN_OFF_TICKS": 20,
+    "minimum_q_low_ticks": 21,
+    "powergui_sample_s": 2E-9,
+    "maximum_step_s": 2E-9
+  },
+  "projected_peak_limit_A": 34.5,
+  "source_identity": {
+    "states": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_base_states.csv",
+      "sha256": "74b1f0334732ac909899bee5fa5a848e2ed10c2482e0648497c0f5e13da7f2e9",
+      "bytes": 48052,
+      "mtime_epoch_ms": 1.784396795281E+12
+    },
+    "matrix": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_matrix.csv",
+      "sha256": "acbbfa8fc6712dc32904d76591cda2cdec8b60dd507891db2733b5b5150fd485",
+      "bytes": 262814,
+      "mtime_epoch_ms": 1.784396795356E+12
+    },
+    "tokens": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/action_tokens.csv",
+      "sha256": "b4db92db2fa2a43b8639c5a4915f40f8019a47b7d8fc8b4836f3cfc41c310530",
+      "bytes": 3520,
+      "mtime_epoch_ms": 1.784394173939E+12
+    },
+    "policies": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/policy_baseline_results.csv",
+      "sha256": "bfbb19e7ffbbf3dc3bebbde9c8e7cedb0e5080014dc23f5e1b1e6f5f5fe9e0c7",
+      "bytes": 51728,
+      "mtime_epoch_ms": 1.784396870426E+12
+    },
+    "trigger": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/deployable_trigger.json",
+      "sha256": "c66f049621ff5825677bb97721ccc2f9c222e15202ec8c5a8ddee71fe5a386a0",
+      "bytes": 8135,
+      "mtime_epoch_ms": 1.784393183251E+12
+    },
+    "token_report": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/action_token_library.json",
+      "sha256": "21955c06dea03271ef28ca7dafff9a68dd481a504775c47287523441caa47b3c",
+      "bytes": 2509,
+      "mtime_epoch_ms": 1.784394174093E+12
+    },
+    "matrix_report": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/state_action_matrix.json",
+      "sha256": "b2774104cd5fd746f6a1067cbf85950a5fd5681387907ca4b23c1d052d930eea",
+      "bytes": 5242,
+      "mtime_epoch_ms": 1.784396803E+12
+    },
+    "policy_report": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/policy_baseline_summary.json",
+      "sha256": "dadb12732c22d4958c7fff759e37b4e29e56d93c3e586afb794411c6a304e2fa",
+      "bytes": 8037,
+      "mtime_epoch_ms": 1.784396875506E+12
+    },
+    "online_results": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/online_supervisor_results.csv",
+      "sha256": "e946f0183fe6549cb61a8cfc1eb43b8ff9f49a1d97bdd1bcc107e8ac35d64d2f",
+      "bytes": 100086,
+      "mtime_epoch_ms": 1.78482654516E+12
+    },
+    "online_report": {
+      "path": "C:/Users/zengruize/Documents/design_i4/results/transient_supervisor_policy_i4/online_supervisor_summary.json",
+      "sha256": "b84fbd6d5d8c3be0dee2659d22ace32ab527534ff382ab8db6e5e7bb601497c4",
+      "bytes": 5115,
+      "mtime_epoch_ms": 1.784826566226E+12
+    }
+  }
+}
