@@ -1,0 +1,149 @@
+{
+  "schema_version": "transient-safety-dataset-i5-f-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "state_action_matrix_state": "PASS",
+  "started_at": "2026-07-27T09:25:02.582Z",
+  "finished_at": "2026-07-27T09:25:18.192Z",
+  "run_key": "bd70c13c965d064251fbeb02850a8a8a5cb767f88d769839c82d9b8e48f2efaf",
+  "smoke": true,
+  "validation_script_sha256": "6b4396a262c8adaaa72e41ca8072ad828f2ed701f29bbe2345c9786ecc49fd88",
+  "state_count": 4,
+  "controllable_state_count": 3,
+  "abstain_required_state_count": 0,
+  "ocp_boundary_state_count": 1,
+  "token_count": 10,
+  "pair_count": 40,
+  "robust_safe_pair_count": 18,
+  "rejected_pair_count": 22,
+  "switch_level_simulation_count": 18,
+  "posthoc_safety_failure_count": 0,
+  "false_safe_count": 0,
+  "action_induced_posthoc_failure_count": 0,
+  "implementation_failure_count": 0,
+  "interface_bypass_count": 0,
+  "minimum_q_low_pass": true,
+  "dead_time_pass": true,
+  "executor_semantics_pass": true,
+  "controllable_empty_safe_mask_count": 0,
+  "states_with_at_least_2_safe_tokens_fraction": 1,
+  "fsm_states_covered": 0,
+  "accumulator_bins_covered": 1,
+  "q_patterns_covered": 1,
+  "operating_modes_covered": "CCM",
+  "slew_A_per_us_covered": 100,
+  "model_identity_unchanged_during_run": true,
+  "case_bank_normative": false,
+  "snapshot_bank_normative": false,
+  "case_artifact_count": 18,
+  "source": {
+    "model": {
+      "path": "C:/Users/zengruize/Documents/design_i5/verification/transient_safety_dataset_i5/generated/four_phase_dcot_supervisor_harness_i4.slx",
+      "sha256": "249e490b012015924cbf5453e5ad844d9909a43fd47fdf968cb1f03594744c8d",
+      "bytes": 802434,
+      "mtime_epoch_ms": 1.785137047035E+12
+    },
+    "model_init": {
+      "path": "C:/Users/zengruize/Documents/design_i5/verification/transient_safety_dataset_i5/generated/init_four_phase_dcot.m",
+      "sha256": "e7ff640c3561e15cc3d53120464a2979963a716abdea31d3b5f293a6eb5ba1c8",
+      "bytes": 2773,
+      "mtime_epoch_ms": 1.785137047037E+12
+    },
+    "event_phase_snapshots": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_event_charge_i3/event_phase_snapshots.csv",
+      "sha256": "32635f27efddda554cc43bb4039c1116111f35cbf732108a100e47f94c783ea7",
+      "bytes": 43169,
+      "mtime_epoch_ms": 1.785137045663E+12
+    },
+    "transient_cases": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_event_charge_i3/transient_cases.csv",
+      "sha256": "d46bb1669771f7d456754e2c8cf7a948c9610ac1ccc5ba8e6d5beb829c00c8b1",
+      "bytes": 92505,
+      "mtime_epoch_ms": 1.785137046569E+12
+    },
+    "reachable_bounds": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_event_charge_i3/reachable_bounds.csv",
+      "sha256": "945e15d2fabe706291e6db3f3345490e3422a63f140e453a9fe86c88a22879d1",
+      "bytes": 40330,
+      "mtime_epoch_ms": 1.785137045779E+12
+    },
+    "i4_states": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_supervisor_policy_i4/state_action_base_states.csv",
+      "sha256": "74b1f0334732ac909899bee5fa5a848e2ed10c2482e0648497c0f5e13da7f2e9",
+      "bytes": 48052,
+      "mtime_epoch_ms": 1.785137046824E+12
+    },
+    "i4_matrix": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_supervisor_policy_i4/state_action_matrix.csv",
+      "sha256": "acbbfa8fc6712dc32904d76591cda2cdec8b60dd507891db2733b5b5150fd485",
+      "bytes": 262814,
+      "mtime_epoch_ms": 1.78513704683E+12
+    },
+    "tokens": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_supervisor_policy_i4/action_tokens.csv",
+      "sha256": "b4db92db2fa2a43b8639c5a4915f40f8019a47b7d8fc8b4836f3cfc41c310530",
+      "bytes": 3520,
+      "mtime_epoch_ms": 1.785137046648E+12
+    },
+    "trigger_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/stateful_trigger.mat",
+      "sha256": "0cfdbe2077f075e03c9dcd7d55cc8dd57f27a22e037aeb6240e33d614112184a",
+      "bytes": 401640,
+      "mtime_epoch_ms": 1.785140886673E+12
+    }
+  },
+  "artifacts": {
+    "states_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_state_catalog_smoke.csv",
+      "sha256": "31ddddb465dd9a66f46bd4a9df2e403539fc9df780dc21e29c26d9dadaf916d0",
+      "bytes": 3160,
+      "mtime_epoch_ms": 1.78514430945E+12
+    },
+    "domain_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_domain_partition_smoke.csv",
+      "sha256": "59b32e895cf3ada1c43fc3233d08058ecac52455f56dabf18c9107e83b65f47e",
+      "bytes": 1061,
+      "mtime_epoch_ms": 1.785144309488E+12
+    },
+    "matrix_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_state_action_matrix_smoke.csv",
+      "sha256": "e7e4ea7dd1ee12a9ad7745e1455887567d340b69f4ba78a244b1f6c772e3dd38",
+      "bytes": 30152,
+      "mtime_epoch_ms": 1.785144309536E+12
+    },
+    "state_summary_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_state_summary_smoke.csv",
+      "sha256": "58caca6e0e29d5ee5c029fa4288610e6e796d7e86613b77b39f195dbfce9352c",
+      "bytes": 1725,
+      "mtime_epoch_ms": 1.785144309553E+12
+    },
+    "matrix_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_state_action_smoke.mat",
+      "sha256": "89e738d075f82d1c23e5058762ad05b5a90ca50b53738ab7fbf27a4b80259f77",
+      "bytes": 417040,
+      "mtime_epoch_ms": 1.785144309627E+12
+    },
+    "tradeoff_png": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_state_action_tradeoff_smoke.png",
+      "sha256": "26a00fd2f8045be307794a8b791389e4cc63724bce1cdf5a9fac00aee7fc6efe",
+      "bytes": 99709,
+      "mtime_epoch_ms": 1.785144317875E+12
+    },
+    "projection_ucb_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_projection_residual_ucb_smoke.json",
+      "sha256": "6c074f3650bff1e070f78e946d46d07c05112b1a34308411a20f0f355b97ca1c",
+      "bytes": 3409,
+      "mtime_epoch_ms": 1.785144303015E+12
+    },
+    "progress_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/expanded_state_action_case_bank/bd70c13c965d0642/expanded_state_action_progress.json",
+      "sha256": "d7cc726292e81d7f711fa673e7025586226fc6aaffd0aa7369d4abee8d716b58",
+      "bytes": 479,
+      "mtime_epoch_ms": 1.785144318185E+12
+    }
+  },
+  "first_execution_failure": "",
+  "first_scientific_failure": "",
+  "first_failure": "",
+  "pass": true
+}

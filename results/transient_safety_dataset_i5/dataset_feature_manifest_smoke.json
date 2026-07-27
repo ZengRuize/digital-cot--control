@@ -1,0 +1,70 @@
+{
+  "schema_version": "transient-safety-dataset-i5-feature-manifest-v1",
+  "main_decision_dataset": {
+    "online_feature_columns": [
+      "direction_code",
+      "operating_mode_code",
+      "causal_load_estimate_A",
+      "u_counts",
+      "M_code",
+      "code_boundary_distance_counts",
+      "next_threshold_distance_counts",
+      "D2_controllable_residual_mV",
+      "reachable_margin_mV",
+      "trigger_feature_quality_pass"
+    ],
+    "excluded_event_phase_columns": [
+      "fsm_state",
+      "accumulator_bin",
+      "accumulator_counts",
+      "accumulator_fraction",
+      "q_pattern",
+      "q_age1_ticks",
+      "q_age2_ticks",
+      "q_age3_ticks",
+      "q_age4_ticks"
+    ],
+    "label_or_provenance_only_columns": [
+      "label_initial_load_A",
+      "label_final_load_A",
+      "label_slew_A_per_us",
+      "audit_trigger_latency_ns",
+      "best_token",
+      "second_best_token",
+      "safe_token_mask_bits"
+    ],
+    "causal_load_estimate_definition": "mean of frozen i3 iave samples in the final 1 us strictly before the step, divided by 50 counts/A; initial/final load commands and slew labels are not numerical estimator inputs"
+  },
+  "safety_only_features": [
+    "fsm_state",
+    "q_age1_ticks",
+    "q_age2_ticks",
+    "q_age3_ticks",
+    "q_age4_ticks"
+  ],
+  "event_phase_ablation": {
+    "artifact": "results/transient_safety_dataset_i5/decision_dataset_with_event_phase_smoke.csv",
+    "allowed_for_primary_training": false,
+    "purpose": "NOT_MATERIAL audit only; not the main AI feature set"
+  },
+  "cost_interval": {
+    "method": "95% split-conformal output-peak UCB propagated through the frozen peak-residual cost weight",
+    "alpha": 0.05,
+    "output_peak_residual_ucb_mV": 0.10843642832729827,
+    "evaluation_used_for_selection": false
+  },
+  "split_policy": {
+    "TRAIN": [
+      "T020_080",
+      "T100_050"
+    ],
+    "TEST_HELD_OUT": [
+      "T080_020"
+    ],
+    "OOD": [
+      "T050_100"
+    ],
+    "split_unit": "complete transition group",
+    "exact_alias_forced_same_split": true
+  }
+}

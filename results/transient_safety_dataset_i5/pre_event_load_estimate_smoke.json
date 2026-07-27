@@ -1,0 +1,65 @@
+{
+  "schema_version": "transient-safety-dataset-i5-causal-load-v1",
+  "generated_at": "2026-07-27T10:35:17.539Z",
+  "smoke": true,
+  "row_count": 4,
+  "command_or_future_label_used": false,
+  "rows": [
+    {
+      "snapshot_case_id": "L020_S0_B1",
+      "causal_load_estimate_A": 20.439666666666668,
+      "causal_load_estimate_std_A": 2.0795750826568518,
+      "pre_event_window_start_s": 1E-6,
+      "pre_event_window_end_s_exclusive": 2E-6,
+      "pre_event_sample_count": 240,
+      "current_counts_per_A": 50,
+      "source_case_id": "T020_080_R010_L020_S0_B1",
+      "source_case_content_hash": "1eed89881d4fefff56716276448d7a2f8eba25b48393b5426a7c9bdb179a72fb",
+      "source_case_mat": "results/transient_event_charge_i3/event_case_bank/79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd/cases/T020_080_R010_L020_S0_B1_1eed89881d4fefff56716276448d7a2f8eba25b48393b5426a7c9bdb179a72fb.mat",
+      "source_case_mat_sha256": "606fd2ccc0db1ab6fd1eac7eb131dd9b3679aab4d753dd994e9e19798cc4ca5c",
+      "provenance_hash": "78537ec1d6d07ea0aa5678aa0072cc0630c2cb76652f8d16fcc7f2ca51536d63"
+    },
+    {
+      "snapshot_case_id": "L050_S0_B1",
+      "causal_load_estimate_A": 51.081,
+      "causal_load_estimate_std_A": 1.9518417008314488,
+      "pre_event_window_start_s": 1E-6,
+      "pre_event_window_end_s_exclusive": 2E-6,
+      "pre_event_sample_count": 240,
+      "current_counts_per_A": 50,
+      "source_case_id": "T050_100_R010_L050_S0_B1",
+      "source_case_content_hash": "ba3a7b355e2e6619b7a32d441e5bb5ed94668a3523fd6fd89869ee579c879a34",
+      "source_case_mat": "results/transient_event_charge_i3/event_case_bank/79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd/cases/T050_100_R010_L050_S0_B1_ba3a7b355e2e6619b7a32d441e5bb5ed94668a3523fd6fd89869ee579c879a34.mat",
+      "source_case_mat_sha256": "d154401b073852aca2df108b996812fb12bf70b76360614efc934eed12f2b4f1",
+      "provenance_hash": "5f1a0be233e6b1300cec0b2548e772ce7b47c4e68a842da8a1d9cee766067db7"
+    },
+    {
+      "snapshot_case_id": "L080_S0_B1",
+      "causal_load_estimate_A": 81.940416666666664,
+      "causal_load_estimate_std_A": 1.9017459037858473,
+      "pre_event_window_start_s": 1E-6,
+      "pre_event_window_end_s_exclusive": 2E-6,
+      "pre_event_sample_count": 240,
+      "current_counts_per_A": 50,
+      "source_case_id": "T080_020_R010_L080_S0_B1",
+      "source_case_content_hash": "d67a0813a2921255c2b7511281e073eec935e4ff029510024ffac94014b0e717",
+      "source_case_mat": "results/transient_event_charge_i3/event_case_bank/79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd/cases/T080_020_R010_L080_S0_B1_d67a0813a2921255c2b7511281e073eec935e4ff029510024ffac94014b0e717.mat",
+      "source_case_mat_sha256": "572710e67b852519cc40611640aa21b69e8031e21f4ed03edc8219506bf28875",
+      "provenance_hash": "8b0b6f0bd22fa4a1eb5ff4b27fc3503ce5623f3e9d0a24b3c0ea130f06c84ce2"
+    },
+    {
+      "snapshot_case_id": "L100_S0_B1",
+      "causal_load_estimate_A": 102.66016666666667,
+      "causal_load_estimate_std_A": 1.7943173820435121,
+      "pre_event_window_start_s": 1E-6,
+      "pre_event_window_end_s_exclusive": 2E-6,
+      "pre_event_sample_count": 240,
+      "current_counts_per_A": 50,
+      "source_case_id": "T100_050_R010_L100_S0_B1",
+      "source_case_content_hash": "f7167fdee3d8536b1f05364d59b298ae484ae42e8f20b2f8c9ebb70328dfd167",
+      "source_case_mat": "results/transient_event_charge_i3/event_case_bank/79815eec051672de57b58e9073e1289e5c98f3d430cd7178a654ea782f5fefbd/cases/T100_050_R010_L100_S0_B1_f7167fdee3d8536b1f05364d59b298ae484ae42e8f20b2f8c9ebb70328dfd167.mat",
+      "source_case_mat_sha256": "2449cc865a1dc0aeb593af0c805ba47c5c0ced4222f79d481001f8e724b200aa",
+      "provenance_hash": "afb98aa847e0d3530288ffea6b3bfc34fb46af2c6b0cef7407dfae701e4dc3cc"
+    }
+  ]
+}

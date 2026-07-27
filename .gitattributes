@@ -39,3 +39,13 @@ results/transient_event_charge_i3/*.json binary
 results/transient_event_charge_i3/**/*.json binary
 results/transient_event_charge_i3/*.log binary
 results/transient_event_charge_i3/**/*.log binary
+
+# Preserve generated i5 evidence byte-for-byte.
+results/transient_safety_dataset_i5/** -text !eol
+results/transient_safety_dataset_i5/*.csv binary
+results/transient_safety_dataset_i5/**/*.csv binary
+results/transient_safety_dataset_i5/*.json binary
+results/transient_safety_dataset_i5/**/*.json binary
+results/transient_safety_dataset_i5/*.log binary
+results/transient_safety_dataset_i5/**/*.log binary
+results/transient_safety_dataset_i5/SHA256SUMS.txt binary

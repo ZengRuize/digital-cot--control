@@ -1,0 +1,96 @@
+{
+  "schema_version": "transient-safety-dataset-i5-f-projection-ucb-v1",
+  "lifecycle_state": "FINAL",
+  "generated_at": "2026-07-27T09:25:02.969Z",
+  "method": "token-stratified one-sided split conformal order statistic",
+  "alpha": 0.05,
+  "calibration_transition_groups": [
+    "T020_080",
+    "T100_050"
+  ],
+  "evaluation_or_expanded_outcome_used_for_selection": false,
+  "ucb_can_only_remove_tokens": true,
+  "predictor_definition": "frozen baseline maximum phase current plus the exact NQ-induced inductor-current increment",
+  "rows": [
+    {
+      "token_id": "T00_BASELINE",
+      "calibration_sample_count": 20,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": 0,
+      "maximum_residual_A": 0,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T01_UP_CONSERVATIVE",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -1.7260286540891023,
+      "maximum_residual_A": -0.62921501704470018,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T02_UP_BALANCED",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -4.9503885141746018,
+      "maximum_residual_A": -2.3170748225371014,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T03_UP_PEAK_PRIORITY",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -7.0525877113107036,
+      "maximum_residual_A": -2.4554366012974,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T04_UP_EXTENDED_NQ",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -3.8389976324981028,
+      "maximum_residual_A": -2.5300419381763,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T05_DOWN_CONSERVATIVE",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -0.019643032401599925,
+      "maximum_residual_A": 0,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T06_DOWN_LIGHT_BLOCK",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -0.019643032401599925,
+      "maximum_residual_A": 0,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T07_DOWN_PEAK_PRIORITY",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -0.019643032401599925,
+      "maximum_residual_A": 0,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T08_DOWN_STRONG_BLOCK",
+      "calibration_sample_count": 10,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": -0.019643032401599925,
+      "maximum_residual_A": 0,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    },
+    {
+      "token_id": "T09_FALLBACK",
+      "calibration_sample_count": 20,
+      "residual_ucb_A": 0,
+      "minimum_residual_A": 0,
+      "maximum_residual_A": 0,
+      "predictor_definition": "frozen i3/i4 baseline peak + exact NQ extra-current"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "transient-safety-dataset-i5-h-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "online_supervisor_state": "PASS",
+  "started_at": "2026-07-27T10:35:19.603Z",
+  "finished_at": "2026-07-27T10:35:40.013Z",
+  "run_key": "e221d3776dc6a7bcde39bb5d613999faca5225d4f1ce0f75e19082c8139283d7",
+  "smoke": true,
+  "validation_script_sha256": "52ca1dec7d2a8c89488fa7ee755f993541877f993ad70fec4d878f1ed7f5c5f5",
+  "selected_policy": "B3_D2_ANALYTIC",
+  "state_count": 4,
+  "controllable_state_count": 3,
+  "abstain_state_count": 1,
+  "switch_level_causal_replay_count": 3,
+  "implementation_failure_count": 0,
+  "action_induced_posthoc_failure_count": 0,
+  "retrigger_count": 0,
+  "action_disabled_exact_equivalence": true,
+  "fallback_abstain_verified": true,
+  "online_safety_gate_pass": true,
+  "defined_benefit_retention_count": 3,
+  "undefined_benefit_retention_count": 0,
+  "median_benefit_retention": 0.99999999999999678,
+  "P10_benefit_retention": 0.86120710947649681,
+  "mean_oracle_gain_J": 0.44577161992503006,
+  "mean_deployable_gain_J": 0.43768193109025244,
+  "mean_selection_loss_J": 0.0043655854833533807,
+  "mean_trigger_loss_J": 0.0037241033514242203,
+  "mean_safety_projection_loss_J": 0,
+  "mean_unreachable_physical_loss_J": 105.7084372112496,
+  "loss_definitions": {
+    "selection_loss": "J(policy token at oracle time)-J(safe oracle)",
+    "trigger_loss": "J(causal delayed replay)-J(policy token at oracle time)",
+    "safety_projection_loss": "J(projected token)-J(proposed token), only when the proposal is itself simulated safe; otherwise N/A",
+    "unreachable_physical_loss": "normalized first-peak gap between the safe oracle and the frozen physical lower bound",
+    "benefit_retention": "(J_B0-J_deploy)/(J_B0-J_oracle), N/A if denominator<=0"
+  },
+  "harness_architecture": "TWO_PASS_CAUSAL_SWITCH_LEVEL_REPLAY",
+  "case_bank_normative": false,
+  "first_execution_failure": "",
+  "first_scientific_failure": "",
+  "first_failure": "",
+  "artifacts": {
+    "results_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/online_supervisor_results_smoke.csv",
+      "sha256": "74cec8a3fe553645cdfe0eea189d4773eb8a976cd033eb1869fb2802ad3bef2b",
+      "bytes": 3605,
+      "mtime_epoch_ms": 1.785148539129E+12
+    },
+    "results_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/online_supervisor_smoke.mat",
+      "sha256": "25a365edbddd7f851c8ee0ee595216d239dc66f06d5f710c310c285a1ee5a861",
+      "bytes": 157144,
+      "mtime_epoch_ms": 1.785148539152E+12
+    },
+    "figure_png": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/online_benefit_retention_smoke.png",
+      "sha256": "f152b4069a7a219b57e9078220ced085a5f74a2ffec10600e058e36c49bb60ab",
+      "bytes": 59305,
+      "mtime_epoch_ms": 1.785148539855E+12
+    },
+    "harness_manifest_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/online_supervisor_harness_manifest_smoke.json",
+      "sha256": "40549e2f4bce283b64ad769dfd41fffc0dade9f3cc82b5007992b622cf1f6f56",
+      "bytes": 1315,
+      "mtime_epoch_ms": 1.785148539997E+12
+    }
+  },
+  "pass": true
+}

@@ -1,0 +1,17 @@
+{错误使用 assert
+Event request lacks a required causal-timeline field.
+
+出错 extract_causal_timeline_i3 (第 14 行)
+assert(all(isfield(request, requiredRequest)), ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_expanded_state_action_i5>makeCaseRecord (第 1252 行)
+[timeline, metrics] = extract_causal_timeline_i3(trace, request);
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_expanded_state_action_i5>runRobustSafePairs (第 1055 行)
+        caseRecord = makeCaseRecord(out(local).logsout, ...
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_expanded_state_action_i5 (第 103 行)
+[casePlan, progress] = runRobustSafePairs( ...
+                       ^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

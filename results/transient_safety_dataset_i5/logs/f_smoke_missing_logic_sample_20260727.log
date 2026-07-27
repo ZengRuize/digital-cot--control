@@ -1,0 +1,41 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31516)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+TRANSIENT_I5_A0_RELEASE_DIFF=0
+TRANSIENT_I5_A0_I1_DIFF=0
+TRANSIENT_I5_A0_I2_DIFF=0
+TRANSIENT_I5_A0_I3_DIFF=0
+TRANSIENT_I5_A0_I4_DIFF=0
+TRANSIENT_I5_A0_Q_HIGH=46
+TRANSIENT_I5_A0_Q_LOW=21
+TRANSIENT_I5_A0_PASS=1
+[27-Jul-2026 17:09:35] 正在运行仿真...
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+[27-Jul-2026 17:09:50] 已完成 1 次仿真运行，共 8 次
+[27-Jul-2026 17:09:54] 已完成 2 次仿真运行，共 8 次
+[27-Jul-2026 17:09:57] 已完成 3 次仿真运行，共 8 次
+[27-Jul-2026 17:10:00] 已完成 4 次仿真运行，共 8 次
+[27-Jul-2026 17:10:03] 已完成 5 次仿真运行，共 8 次
+[27-Jul-2026 17:10:06] 已完成 6 次仿真运行，共 8 次
+[27-Jul-2026 17:10:09] 已完成 7 次仿真运行，共 8 次
+[27-Jul-2026 17:10:11] 已完成 8 次仿真运行，共 8 次

@@ -1,0 +1,168 @@
+{
+  "schema_version": "transient-safety-dataset-i5-i-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "ai_dataset_readiness_state": "PASS",
+  "generated_at": "2026-07-27T10:57:49.012Z",
+  "smoke": false,
+  "decision_sample_count": 126,
+  "abstain_sample_count": 42,
+  "safety_sample_count": 1680,
+  "decision_split_counts": {
+    "TRAIN": 84,
+    "TEST_HELD_OUT": 42,
+    "OOD": 0
+  },
+  "abstain_split_counts": {
+    "TRAIN": 0,
+    "TEST_HELD_OUT": 0,
+    "OOD": 42
+  },
+  "safety_split_counts": {
+    "TRAIN": 840,
+    "TEST_HELD_OUT": 420,
+    "OOD": 420
+  },
+  "controllable_state_count": 126,
+  "false_safe_count": 0,
+  "robust_safe_outcome_incomplete_count": 0,
+  "controllable_empty_safe_mask": 0,
+  "best_label_available_fraction": 1,
+  "states_with_at_least_2_safe_tokens_fraction": 1,
+  "train_group_leakage": 0,
+  "exact_alias_leakage": 0,
+  "train_ood_count": 0,
+  "trigger_gate_pass": true,
+  "online_safety_gate_pass": true,
+  "fallback_abstain_verified": true,
+  "FULL_REGRESSION_PASS": 1,
+  "full_regression": {
+    "schema_version": "transient-safety-dataset-i5-regression-v1",
+    "lifecycle_state": "FINAL",
+    "execution_status": "PASS",
+    "tested_commit": "5bf9774b03819b4baa1a8eb8f67017ce3b5048fe",
+    "evidence_only": false,
+    "started_at": "2026-07-27T10:49:39.7351000Z",
+    "finished_at": "2026-07-27T10:56:32.0835981Z",
+    "command": "pwsh -NoProfile -File .\\verification\\run_full_regression.ps1",
+    "log_path": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+    "log_sha256": "67628796213b94ff7f52cc23e8a9fd98559fbabdc7dc469f464278da3869040e",
+    "marker_counts": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 1,
+      "NATIVE_RTL_UNKNOWN_COUNT": 1,
+      "JOINT_COSIM_TOTAL_MISMATCH": 1,
+      "JOINT_COSIM_UNKNOWN_COUNT": 1,
+      "AB_Q_MISMATCH": 1,
+      "AB_MAX_DV_MV": 1,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 1,
+      "FULL_REGRESSION_PASS": 1
+    },
+    "metric_sources": {
+      "NATIVE_RTL_TOTAL_MISMATCH": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "NATIVE_RTL_UNKNOWN_COUNT": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "JOINT_COSIM_TOTAL_MISMATCH": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "JOINT_COSIM_UNKNOWN_COUNT": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "AB_Q_MISMATCH": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "AB_MAX_DV_MV": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "FULL_REGRESSION_PASS": "results/transient_safety_dataset_i5/logs/final_full_regression_20260727T104939724Z.log",
+      "AB_INTERNAL_MISMATCH": "results/equivalence/closed_loop_ab_metrics.json#internal_mismatch_count",
+      "AB_MAX_DI_A": "results/equivalence/closed_loop_ab_metrics.json#phase_current_max_abs_delta_A"
+    },
+    "metrics": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+      "FULL_REGRESSION_PASS": 1,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DI_A": 0
+    },
+    "expected": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "AB_MAX_DI_A": 0,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+      "FULL_REGRESSION_PASS": 1
+    },
+    "first_failure": "",
+    "pass": true
+  },
+  "main_feature_set_excludes_event_phase": true,
+  "with_event_phase_is_ablation_only": true,
+  "i6_training_recommended": true,
+  "first_execution_failure": "",
+  "first_scientific_failure": "",
+  "first_failure": "",
+  "artifacts": {
+    "decision_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/decision_dataset.csv",
+      "sha256": "d71c6e60884c01cfa90fa36c95ec6e7829d6ae969e37df18c63f091ec287cace",
+      "bytes": 171005,
+      "mtime_epoch_ms": 1.785149867742E+12
+    },
+    "decision_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/decision_dataset.json",
+      "sha256": "cd24f56e1c5e48aefb3809e7de7d92ca2c14610d6348ce8c9d3869937cc35ae2",
+      "bytes": 437256,
+      "mtime_epoch_ms": 1.785149868003E+12
+    },
+    "event_phase_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/decision_dataset_with_event_phase.csv",
+      "sha256": "308ce203dc39a388e0b0dea0c4b4406d0f12c397c9c4594612c9f7719623202d",
+      "bytes": 176066,
+      "mtime_epoch_ms": 1.785149867774E+12
+    },
+    "event_phase_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/decision_dataset_with_event_phase.json",
+      "sha256": "20316701812a07d5da98bd0e466fb667d748c1f038af85ac06c8121748c35b18",
+      "bytes": 475537,
+      "mtime_epoch_ms": 1.785149868099E+12
+    },
+    "abstain_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/abstain_dataset.csv",
+      "sha256": "fa41c484d1a29ce0ac6bfbdca77f1f219f326a4994d3aa8fe0022ca9d7a7cbb3",
+      "bytes": 16350,
+      "mtime_epoch_ms": 1.785149867787E+12
+    },
+    "abstain_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/abstain_dataset.json",
+      "sha256": "d49345fbd7118e75a147e1ccfe1ff4f5a70352a29dbef4c52f049132c5fe8fda",
+      "bytes": 41014,
+      "mtime_epoch_ms": 1.785149868123E+12
+    },
+    "safety_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/safety_dataset.csv",
+      "sha256": "aca264144a08902758477635709bcdb196a163b0fb299035733030fd3827f8ab",
+      "bytes": 1.010876E+6,
+      "mtime_epoch_ms": 1.785149867908E+12
+    },
+    "safety_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/safety_dataset.json",
+      "sha256": "0bfc30f501532ad73e18460cdde3cf61de6543ef8b121a08d85273498cced8a6",
+      "bytes": 3.193278E+6,
+      "mtime_epoch_ms": 1.785149868801E+12
+    },
+    "feature_manifest_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/dataset_feature_manifest.json",
+      "sha256": "f77074f41646a56d04e43626c661cb50bc9354bccb4cfcb4892e94b72f4c9834",
+      "bytes": 2042,
+      "mtime_epoch_ms": 1.785149869005E+12
+    },
+    "causal_load_estimate_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/pre_event_load_estimate.csv",
+      "sha256": "0159db2816b27ed8b975efcef57548d0e123e3e5f14f6de0df066f6e0037bef1",
+      "bytes": 28123,
+      "mtime_epoch_ms": 1.78514856636E+12
+    }
+  },
+  "pass": true
+}

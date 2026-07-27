@@ -1,0 +1,8 @@
+results/transient_safety_dataset_i5/logs/**
+results/transient_safety_dataset_i5/fresh_replay_case_bank/**
+results/transient_safety_dataset_i5/expanded_state_action_case_bank/**
+results/transient_safety_dataset_i5/online_supervisor_case_bank/**
+results/transient_safety_dataset_i5/**/*_smoke.*
+results/transient_safety_dataset_i5/**/*.tmp
+case banks are content-addressed/resumable and non-normative
+logs and historical failed-smoke evidence are retained, not deleted
