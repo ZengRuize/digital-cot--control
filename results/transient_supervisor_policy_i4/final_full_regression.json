@@ -1,0 +1,60 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-regression-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "tested_commit": "8dc7d69093f598814df5295e57176ddf2c5affa2",
+  "evidence_only": true,
+  "started_at": "2026-07-23T17:21:35.2369210Z",
+  "finished_at": "2026-07-23T17:21:35.3261126Z",
+  "command": "pwsh -NoProfile -File .\\verification\\run_full_regression.ps1",
+  "log_path": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+  "log_sha256": "d7dd8d916064972994c4de79075414e08f41a1c7a9b2f47ba742b54f98449b6b",
+  "marker_counts": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 1,
+    "NATIVE_RTL_UNKNOWN_COUNT": 1,
+    "JOINT_COSIM_TOTAL_MISMATCH": 1,
+    "JOINT_COSIM_UNKNOWN_COUNT": 1,
+    "AB_Q_MISMATCH": 1,
+    "AB_MAX_DV_MV": 1,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 1,
+    "FULL_REGRESSION_PASS": 1
+  },
+  "metric_sources": {
+    "NATIVE_RTL_TOTAL_MISMATCH": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "NATIVE_RTL_UNKNOWN_COUNT": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "JOINT_COSIM_TOTAL_MISMATCH": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "JOINT_COSIM_UNKNOWN_COUNT": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "AB_Q_MISMATCH": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "AB_MAX_DV_MV": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "FULL_REGRESSION_PASS": "results/transient_supervisor_policy_i4/logs/final_full_regression_20260723T171241284Z.log",
+    "AB_INTERNAL_MISMATCH": "results/equivalence/closed_loop_ab_metrics.json#internal_mismatch_count",
+    "AB_MAX_DI_A": "results/equivalence/closed_loop_ab_metrics.json#phase_current_max_abs_delta_A"
+  },
+  "metrics": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 0.0,
+    "NATIVE_RTL_UNKNOWN_COUNT": 0.0,
+    "JOINT_COSIM_TOTAL_MISMATCH": 0.0,
+    "JOINT_COSIM_UNKNOWN_COUNT": 0.0,
+    "AB_Q_MISMATCH": 0.0,
+    "AB_MAX_DV_MV": 0.0,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0.0,
+    "FULL_REGRESSION_PASS": 1.0,
+    "AB_INTERNAL_MISMATCH": 0.0,
+    "AB_MAX_DI_A": 0.0
+  },
+  "expected": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 0,
+    "NATIVE_RTL_UNKNOWN_COUNT": 0,
+    "JOINT_COSIM_TOTAL_MISMATCH": 0,
+    "JOINT_COSIM_UNKNOWN_COUNT": 0,
+    "AB_Q_MISMATCH": 0,
+    "AB_INTERNAL_MISMATCH": 0,
+    "AB_MAX_DV_MV": 0,
+    "AB_MAX_DI_A": 0,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+    "FULL_REGRESSION_PASS": 1
+  },
+  "first_failure": "",
+  "pass": true
+}

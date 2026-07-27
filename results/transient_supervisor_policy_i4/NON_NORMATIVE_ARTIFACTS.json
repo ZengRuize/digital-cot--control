@@ -1,0 +1,55 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-non-normative-v1",
+  "generated_at": "2026-07-23T17:22:51.577Z",
+  "policy": "These files are retained for resume, diagnostics, and failure traceability but are excluded from normative aggregation.",
+  "patterns": [
+    {
+      "pattern": "results/transient_supervisor_policy_i4/logs/**",
+      "reason": "运行日志与保留的失败证据",
+      "file_count": 55,
+      "total_bytes": 4.469175E+6
+    },
+    {
+      "pattern": "results/transient_supervisor_policy_i4/state_action_case_bank/**",
+      "reason": "内容寻址的 E case 缓存",
+      "file_count": 899,
+      "total_bytes": 1.068248599E+9
+    },
+    {
+      "pattern": "results/transient_supervisor_policy_i4/online_supervisor_case_bank/**",
+      "reason": "内容寻址的 G snapshot/case 缓存",
+      "file_count": 264,
+      "total_bytes": 7.3627327E+8
+    },
+    {
+      "pattern": "results/transient_supervisor_policy_i4/a1_replay_bank/**",
+      "reason": "A1 重放内容寻址缓存",
+      "file_count": 17,
+      "total_bytes": 4.452328E+6
+    },
+    {
+      "pattern": "results/transient_supervisor_policy_i4/snapshot_replay_bank/**",
+      "reason": "A1 smoke/诊断重放缓存",
+      "file_count": 1,
+      "total_bytes": 260776
+    },
+    {
+      "pattern": "results/transient_supervisor_policy_i4/*_smoke.*",
+      "reason": "smoke 聚合，仅用于阶段门控",
+      "file_count": 30,
+      "total_bytes": 1.825099E+6
+    },
+    {
+      "pattern": "results/transient_supervisor_policy_i4/*_v2.json",
+      "reason": "历史失败配置签名",
+      "file_count": 2,
+      "total_bytes": 15033
+    },
+    {
+      "pattern": "results/transient_supervisor_policy_i4/*_v3.json",
+      "reason": "历史/迁移配置签名",
+      "file_count": 1,
+      "total_bytes": 10220
+    }
+  ]
+}

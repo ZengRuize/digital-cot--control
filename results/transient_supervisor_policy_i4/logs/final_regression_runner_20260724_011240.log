@@ -1,0 +1,546 @@
+Reading D:/modelsim/tcl/vsim/pref.tcl
+
+# 10.6d
+
+# do sim/modelsim/run_equivalence.do
+# C:/Users/zengruize/Documents/design_i4
+# C:/Users/zengruize/Documents/design_i4/sim/modelsim
+# 12000
+# 324508639
+# 12000
+# 324508639
+# C:/Users/zengruize/Documents/design_i4/results
+# C:/Users/zengruize/Documents/design_i4/results/rtl_equivalence_trace.csv
+# C:/Users/zengruize/Documents/design_i4/results/rtl_equivalence_status.txt
+# C:/Users/zengruize/Documents/design_i4
+# C:/Users/zengruize/Documents/design_i4/sim/modelsim
+# C:/Users/zengruize/Documents/design_i4/sim/modelsim/work_equivalence
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap -c 
+# Copying D:/modelsim/win64/../modelsim.ini to modelsim.ini
+# Model Technology ModelSim SE-64 vmap 10.6d Lib Mapping Utility 2018.02 Feb 24 2018
+# vmap work C:/Users/zengruize/Documents/design_i4/sim/modelsim/work_equivalence 
+# Modifying modelsim.ini
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018
+# Start time: 01:12:43 on Jul 24,2026
+# vlog -sv -work work C:/Users/zengruize/Documents/design_i4/rtl/dcot_state_5cycle.v C:/Users/zengruize/Documents/design_i4/rtl/dcot_average_current_4phase.v C:/Users/zengruize/Documents/design_i4/rtl/dcot_control_4phase.v C:/Users/zengruize/Documents/design_i4/rtl/dcot_pulse_gen.v C:/Users/zengruize/Documents/design_i4/rtl/dcot_ton_gen.v C:/Users/zengruize/Documents/design_i4/rtl/dcot_pwm_latch.v C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_top.v C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_cosim_wrapper.v C:/Users/zengruize/Documents/design_i4/rtl/tb_dcot_equivalence.sv 
+# -- Compiling module dcot_state_5cycle
+# -- Compiling module dcot_average_current_4phase
+# -- Compiling module dcot_control_4phase
+# -- Compiling module dcot_pulse_gen
+# -- Compiling module dcot_ton_gen
+# -- Compiling module dcot_pwm_latch
+# -- Compiling module dcot_4phase_top
+# -- Compiling module dcot_4phase_cosim_wrapper
+# -- Compiling module tb_dcot_equivalence
+# 
+# Top level modules:
+# 	tb_dcot_equivalence
+# End time: 01:12:43 on Jul 24,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+COMPILE_PASS library=C:/Users/zengruize/Documents/design_i4/sim/modelsim/work_equivalence
+# vsim -quiet work.tb_dcot_equivalence "+CYCLES=12000" "+SEED=324508639" "+CSV=C:/Users/zengruize/Documents/design_i4/results/rtl_equivalence_trace.csv" "+STATUS=C:/Users/zengruize/Documents/design_i4/results/rtl_equivalence_status.txt" 
+# Start time: 01:12:43 on Jul 24,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# //  ModelSim SE-64 10.6d Feb 24 2018
+# //
+# //  Copyright 1991-2018 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim SE-64 and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# PASS tb_dcot_equivalence cycles=12000 random=11488 negative=10783 q_edges=29,29,30,30
+# Break at C:/Users/zengruize/Documents/design_i4/rtl/tb_dcot_equivalence.sv line 325
+# Stopped at C:/Users/zengruize/Documents/design_i4/rtl/tb_dcot_equivalence.sv line 325
+# file6c12270
+# PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30
+# file6bf6280
+# 0
+# 12001
+RUN_PASS PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30 csv=C:/Users/zengruize/Documents/design_i4/results/rtl_equivalence_trace.csv lines=12001
+# End time: 01:12:45 on Jul 24,2026, Elapsed time: 0:00:02
+# Errors: 0, Warnings: 0
+PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30
+CSV=C:\Users\zengruize\Documents\design_i4\results\rtl_equivalence_trace.csv
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+NATIVE_RTL_TOTAL_MISMATCH=0
+NATIVE_RTL_UNKNOWN_COUNT=0
+NATIVE_RTL_FORBIDDEN_BLOCKS=0
+NATIVE_RTL_EQUIVALENCE_PASS=1
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+Reading D:/modelsim/tcl/vsim/pref.tcl 
+ 
+# 10.6d 
+ 
+# Create design library 
+vlib work 
+# Create and open project 
+project new . compile_project 
+# Loading project compile_project 
+project open compile_project 
+# Resolve the repository from this DO file. The generated MATLAB helper feeds 
+# this file through stdin, where [info script] is empty, after cd'ing here. 
+set DO_SCRIPT [info script] 
+if {$DO_SCRIPT eq ""} { 
+    set DO_DIR [file normalize [pwd]] 
+} else { 
+    set DO_DIR [file dirname [file normalize $DO_SCRIPT]] 
+} 
+# C:/Users/zengruize/Documents/design_i4/verification/cosim_modelsim 
+set REPO_ROOT [file normalize [file join $DO_DIR .. ..]] 
+# C:/Users/zengruize/Documents/design_i4 
+set SRC1 [file normalize [file join $REPO_ROOT rtl]] 
+# C:/Users/zengruize/Documents/design_i4/rtl 
+puts "HDLVERIFIER_COMPILED_RTL_ROOT=$SRC1" 
+HDLVERIFIER_COMPILED_RTL_ROOT=C:/Users/zengruize/Documents/design_i4/rtl 
+# Add source files to project 
+project addfile "$SRC1/dcot_state_5cycle.v" 
+project addfile "$SRC1/dcot_average_current_4phase.v" 
+project addfile "$SRC1/dcot_control_4phase.v" 
+project addfile "$SRC1/dcot_pulse_gen.v" 
+project addfile "$SRC1/dcot_ton_gen.v" 
+project addfile "$SRC1/dcot_pwm_latch.v" 
+project addfile "$SRC1/dcot_4phase_top.v" 
+project addfile "$SRC1/dcot_4phase_cosim_wrapper.v" 
+# Calculate compilation order 
+project calculateorder 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:43 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_state_5cycle.v  
+# -- Compiling module dcot_state_5cycle 
+#  
+# Top level modules: 
+# 	dcot_state_5cycle 
+# End time: 01:13:43 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_state_5cycle.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:43 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_average_current_4phase.v  
+# -- Compiling module dcot_average_current_4phase 
+#  
+# Top level modules: 
+# 	dcot_average_current_4phase 
+# End time: 01:13:43 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_average_current_4phase.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:43 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_control_4phase.v  
+# -- Compiling module dcot_control_4phase 
+#  
+# Top level modules: 
+# 	dcot_control_4phase 
+# End time: 01:13:44 on Jul 24,2026, Elapsed time: 0:00:01 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_control_4phase.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:44 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_pulse_gen.v  
+# -- Compiling module dcot_pulse_gen 
+#  
+# Top level modules: 
+# 	dcot_pulse_gen 
+# End time: 01:13:44 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_pulse_gen.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:44 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_ton_gen.v  
+# -- Compiling module dcot_ton_gen 
+#  
+# Top level modules: 
+# 	dcot_ton_gen 
+# End time: 01:13:44 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_ton_gen.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:44 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_pwm_latch.v  
+# -- Compiling module dcot_pwm_latch 
+#  
+# Top level modules: 
+# 	dcot_pwm_latch 
+# End time: 01:13:44 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_pwm_latch.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:44 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_top.v  
+# -- Compiling module dcot_4phase_top 
+#  
+# Top level modules: 
+# 	dcot_4phase_top 
+# End time: 01:13:44 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_4phase_top.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:13:44 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_cosim_wrapper.v  
+# -- Compiling module dcot_4phase_cosim_wrapper 
+#  
+# Top level modules: 
+# 	dcot_4phase_cosim_wrapper 
+# End time: 01:13:44 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_4phase_cosim_wrapper.v was successful. 
+# All compile dependencies have been resolved. 
+set compcmd [project compileall -n] 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_state_5cycle.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_average_current_4phase.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_control_4phase.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_pulse_gen.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_ton_gen.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_pwm_latch.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_top.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_cosim_wrapper.v 
+# Close project 
+project close 
+# reading modelsim.ini 
+# Compile all files and report error 
+if [catch {eval $compcmd}] { 
+    exit -code 1 
+} 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_state_5cycle 
+#  
+# Top level modules: 
+# 	dcot_state_5cycle 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_average_current_4phase 
+#  
+# Top level modules: 
+# 	dcot_average_current_4phase 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_control_4phase 
+#  
+# Top level modules: 
+# 	dcot_control_4phase 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_pulse_gen 
+#  
+# Top level modules: 
+# 	dcot_pulse_gen 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_ton_gen 
+#  
+# Top level modules: 
+# 	dcot_ton_gen 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_pwm_latch 
+#  
+# Top level modules: 
+# 	dcot_pwm_latch 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_4phase_top 
+#  
+# Top level modules: 
+# 	dcot_4phase_top 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_4phase_cosim_wrapper 
+#  
+# Top level modules: 
+# 	dcot_4phase_cosim_wrapper 
+#  
+# <EOF> 
+[警告: Unsupported version of HDL simulator '10.6'.  See <a href="matlab:helpview('hdlverifier', 'ThirdPartyReqs');">product requirements</a>. Will attempt to continue launching
+HDL simulator.] 
+[> 位置：hdlsim
+位置: hdlsim
+位置: vsim (第 110 行)
+位置: launch_modelsim_cosim_batch (第 21 行)
+位置: run_joint_cosim_equivalence (第 23 行)] 
+JOINT_COSIM_TOTAL_MISMATCH=0
+JOINT_COSIM_UNKNOWN_COUNT=0
+JOINT_COSIM_EQUIVALENCE_PASS=1
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+Reading D:/modelsim/tcl/vsim/pref.tcl 
+ 
+# 10.6d 
+ 
+# Create design library 
+vlib work 
+# ** Warning: (vlib-34) Library already exists at "work". 
+# Create and open project 
+project new . compile_project 
+# Loading project compile_project 
+project open compile_project 
+# Resolve the repository from this DO file. The generated MATLAB helper feeds 
+# this file through stdin, where [info script] is empty, after cd'ing here. 
+set DO_SCRIPT [info script] 
+if {$DO_SCRIPT eq ""} { 
+    set DO_DIR [file normalize [pwd]] 
+} else { 
+    set DO_DIR [file dirname [file normalize $DO_SCRIPT]] 
+} 
+# C:/Users/zengruize/Documents/design_i4/verification/cosim_modelsim 
+set REPO_ROOT [file normalize [file join $DO_DIR .. ..]] 
+# C:/Users/zengruize/Documents/design_i4 
+set SRC1 [file normalize [file join $REPO_ROOT rtl]] 
+# C:/Users/zengruize/Documents/design_i4/rtl 
+puts "HDLVERIFIER_COMPILED_RTL_ROOT=$SRC1" 
+HDLVERIFIER_COMPILED_RTL_ROOT=C:/Users/zengruize/Documents/design_i4/rtl 
+# Add source files to project 
+project addfile "$SRC1/dcot_state_5cycle.v" 
+project addfile "$SRC1/dcot_average_current_4phase.v" 
+project addfile "$SRC1/dcot_control_4phase.v" 
+project addfile "$SRC1/dcot_pulse_gen.v" 
+project addfile "$SRC1/dcot_ton_gen.v" 
+project addfile "$SRC1/dcot_pwm_latch.v" 
+project addfile "$SRC1/dcot_4phase_top.v" 
+project addfile "$SRC1/dcot_4phase_cosim_wrapper.v" 
+# Calculate compilation order 
+project calculateorder 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:21 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_state_5cycle.v  
+# -- Compiling module dcot_state_5cycle 
+#  
+# Top level modules: 
+# 	dcot_state_5cycle 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:01 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_state_5cycle.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:22 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_average_current_4phase.v  
+# -- Compiling module dcot_average_current_4phase 
+#  
+# Top level modules: 
+# 	dcot_average_current_4phase 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_average_current_4phase.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:22 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_control_4phase.v  
+# -- Compiling module dcot_control_4phase 
+#  
+# Top level modules: 
+# 	dcot_control_4phase 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_control_4phase.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:22 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_pulse_gen.v  
+# -- Compiling module dcot_pulse_gen 
+#  
+# Top level modules: 
+# 	dcot_pulse_gen 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_pulse_gen.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:22 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_ton_gen.v  
+# -- Compiling module dcot_ton_gen 
+#  
+# Top level modules: 
+# 	dcot_ton_gen 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_ton_gen.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:22 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_pwm_latch.v  
+# -- Compiling module dcot_pwm_latch 
+#  
+# Top level modules: 
+# 	dcot_pwm_latch 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_pwm_latch.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:22 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_top.v  
+# -- Compiling module dcot_4phase_top 
+#  
+# Top level modules: 
+# 	dcot_4phase_top 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_4phase_top.v was successful. 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# Start time: 01:16:22 on Jul 24,2026 
+# vlog -work work -vopt C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_cosim_wrapper.v  
+# -- Compiling module dcot_4phase_cosim_wrapper 
+#  
+# Top level modules: 
+# 	dcot_4phase_cosim_wrapper 
+# End time: 01:16:22 on Jul 24,2026, Elapsed time: 0:00:00 
+# Errors: 0, Warnings: 0 
+# Compile of dcot_4phase_cosim_wrapper.v was successful. 
+# All compile dependencies have been resolved. 
+set compcmd [project compileall -n] 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_state_5cycle.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_average_current_4phase.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_control_4phase.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_pulse_gen.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_ton_gen.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_pwm_latch.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_top.v 
+# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design_i4/rtl/dcot_4phase_cosim_wrapper.v 
+# Close project 
+project close 
+# reading modelsim.ini 
+# Compile all files and report error 
+if [catch {eval $compcmd}] { 
+    exit -code 1 
+} 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_state_5cycle 
+#  
+# Top level modules: 
+# 	dcot_state_5cycle 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_average_current_4phase 
+#  
+# Top level modules: 
+# 	dcot_average_current_4phase 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_control_4phase 
+#  
+# Top level modules: 
+# 	dcot_control_4phase 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_pulse_gen 
+#  
+# Top level modules: 
+# 	dcot_pulse_gen 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_ton_gen 
+#  
+# Top level modules: 
+# 	dcot_ton_gen 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_pwm_latch 
+#  
+# Top level modules: 
+# 	dcot_pwm_latch 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_4phase_top 
+#  
+# Top level modules: 
+# 	dcot_4phase_top 
+# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 
+# -- Compiling module dcot_4phase_cosim_wrapper 
+#  
+# Top level modules: 
+# 	dcot_4phase_cosim_wrapper 
+#  
+# <EOF> 
+[警告: Unsupported version of HDL simulator '10.6'.  See <a href="matlab:helpview('hdlverifier', 'ThirdPartyReqs');">product requirements</a>. Will attempt to continue
+launching HDL simulator.] 
+[> 位置：hdlsim
+位置: hdlsim
+位置: vsim (第 110 行)
+位置: launch_modelsim_cosim_batch (第 21 行)
+位置: run_closed_loop_ab>runOneModel (第 98 行)
+位置: run_closed_loop_ab (第 23 行)] 
+DCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks
+NATIVE_CLOSED_LOOP_PASS=1
+RTL_CLOSED_LOOP_PASS=1
+AB_MAX_DV_MV=0
+AB_Q_MISMATCH=0
+CLOSED_LOOP_AB_PASS=1
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+FINAL_MODEL_AUDIT_FORBIDDEN_NATIVE=0
+FINAL_MODEL_AUDIT_FORBIDDEN_RTL=0
+FINAL_MODEL_AUDIT_PARAMETER_MISMATCH=0
+FINAL_MODEL_AUDIT_PASS=1
+SHA256_MANIFEST=C:\Users\zengruize\Documents\design_i4\results\equivalence\SHA256SUMS.txt
+SHA256_FILE_COUNT=70
+FULL_REGRESSION_PASS=1

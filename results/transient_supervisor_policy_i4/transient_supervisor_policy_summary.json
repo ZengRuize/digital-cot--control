@@ -1,0 +1,212 @@
+{
+  "schema_version": "transient-supervisor-policy-i4-final-summary-v1",
+  "lifecycle_state": "FINAL",
+  "branch": "research/transient-supervisor-policy-i4",
+  "base_commit": "a23eb614021970c7816881a22677421019e0df11",
+  "generated_at": "2026-07-23T17:22:51.479Z",
+  "smoke": false,
+  "execution_status": "PASS",
+  "overall_scientific_state": "MODEL_FAIL",
+  "event_phase_causality_state": "NOT_MATERIAL",
+  "deployable_trigger_state": "MODEL_FAIL",
+  "action_token_library_state": "PASS",
+  "state_action_matrix_state": "MODEL_FAIL",
+  "baseline_policy_state": "MODEL_FAIL",
+  "online_supervisor_state": "MODEL_FAIL",
+  "ai_dataset_readiness_state": "MODEL_FAIL",
+  "final_full_regression_state": "PASS",
+  "protected_tree_pass": true,
+  "metrics": {
+    "event_phase": {
+      "matched_pair_count": 72,
+      "peak_effect_estimate_mV": 0.22311267471360952,
+      "IAE_effect_estimate_percent": 1.04033902431033,
+      "peak_equivalence_supported": true,
+      "IAE_equivalence_supported": true
+    },
+    "trigger": {
+      "selected_candidate": "VOLTAGE_DERIV_CONFIRM",
+      "miss_count": 0,
+      "false_positive_episode_count": 127,
+      "P95_latency_ns": 4137.2916666666642,
+      "maximum_latency_ns": 4474.9999999999955,
+      "detected_before_action_deadline_fraction": 0.5
+    },
+    "tokens": {
+      "token_count": 10,
+      "exact_parameters": [
+        {
+          "token_id": "T00_BASELINE",
+          "action_type": "BASELINE",
+          "nq_ticks": 46,
+          "gamma_u": 1,
+          "block_opportunities": 0,
+          "hold_cycles": 0
+        },
+        {
+          "token_id": "T01_UP_CONSERVATIVE",
+          "action_type": "UP_GAMMA_NQ",
+          "nq_ticks": 46,
+          "gamma_u": 1.25,
+          "block_opportunities": 0,
+          "hold_cycles": 1
+        },
+        {
+          "token_id": "T02_UP_BALANCED",
+          "action_type": "UP_GAMMA_NQ",
+          "nq_ticks": 46,
+          "gamma_u": 1.5,
+          "block_opportunities": 0,
+          "hold_cycles": 2
+        },
+        {
+          "token_id": "T03_UP_PEAK_PRIORITY",
+          "action_type": "UP_GAMMA_NQ",
+          "nq_ticks": 46,
+          "gamma_u": 2,
+          "block_opportunities": 0,
+          "hold_cycles": 2
+        },
+        {
+          "token_id": "T04_UP_EXTENDED_NQ",
+          "action_type": "UP_GAMMA_NQ",
+          "nq_ticks": 52,
+          "gamma_u": 1.25,
+          "block_opportunities": 0,
+          "hold_cycles": 1
+        },
+        {
+          "token_id": "T05_DOWN_CONSERVATIVE",
+          "action_type": "DOWN_BLOCK_NQ",
+          "nq_ticks": 28,
+          "gamma_u": 1,
+          "block_opportunities": 0,
+          "hold_cycles": 4
+        },
+        {
+          "token_id": "T06_DOWN_LIGHT_BLOCK",
+          "action_type": "DOWN_BLOCK_NQ",
+          "nq_ticks": 28,
+          "gamma_u": 1,
+          "block_opportunities": 2,
+          "hold_cycles": 4
+        },
+        {
+          "token_id": "T07_DOWN_PEAK_PRIORITY",
+          "action_type": "DOWN_BLOCK_NQ",
+          "nq_ticks": 28,
+          "gamma_u": 1,
+          "block_opportunities": 4,
+          "hold_cycles": 2
+        },
+        {
+          "token_id": "T08_DOWN_STRONG_BLOCK",
+          "action_type": "DOWN_BLOCK_NQ",
+          "nq_ticks": 28,
+          "gamma_u": 1,
+          "block_opportunities": 4,
+          "hold_cycles": 4
+        },
+        {
+          "token_id": "T09_FALLBACK",
+          "action_type": "BASELINE",
+          "nq_ticks": 46,
+          "gamma_u": 1,
+          "block_opportunities": 0,
+          "hold_cycles": 0
+        }
+      ]
+    },
+    "state_action": {
+      "state_count": 40,
+      "pair_count": 400,
+      "safe_labeled_pair_count": 200,
+      "rejected_by_safety_count": 200,
+      "simulation_executed_i4_count": 0,
+      "simulation_reused_from_i3_count": 80,
+      "simulation_reused_from_i4_count": 80,
+      "posthoc_safety_failure_count": 20
+    },
+    "policy": {
+      "train_group_count": 8,
+      "validation_group_count": 2,
+      "test_group_count": 10,
+      "empty_safe_mask_state_count": 10,
+      "any_heldout_policy_beats_B0": true,
+      "heldout_beating_policies": [
+        "B2_DIRECTION_LOAD_LUT",
+        "B3_D2_ANALYTIC"
+      ]
+    },
+    "online_supervisor": {
+      "state_count": 40,
+      "snapshot_count": 20,
+      "case_count": 160,
+      "disabled_equivalence_pass": true,
+      "disabled_q_mismatch_count": 0,
+      "disabled_maximum_vout_delta_V": 0,
+      "disabled_maximum_phase_current_delta_A": 0,
+      "posthoc_safety_failure_count": 40,
+      "oracle_vs_deployable_gain_difference_J": 0,
+      "oracle_vs_deployable_gain_difference_mV": 0,
+      "loss_metrics": {
+        "mean_selection_loss_J": 0,
+        "median_selection_loss_J": 0,
+        "mean_trigger_loss_J": 0,
+        "median_trigger_loss_J": 0,
+        "mean_unreachable_physical_loss_mV": 0.0316059161435569,
+        "median_unreachable_physical_loss_mV": 0,
+        "mean_oracle_gain_J": 0,
+        "mean_deployable_gain_J": 0,
+        "mean_oracle_deployable_gain_difference_J": 0,
+        "mean_oracle_gain_mV": 0,
+        "mean_deployable_gain_mV": 0,
+        "mean_oracle_deployable_gain_difference_mV": 0
+      }
+    },
+    "ai_dataset": {
+      "sample_count": 40,
+      "train_sample_count": 16,
+      "validation_sample_count": 4,
+      "test_sample_count": 20,
+      "train_group_count": 8,
+      "validation_group_count": 2,
+      "test_group_count": 10,
+      "group_leakage_count": false,
+      "empty_safe_mask_state_count": 10,
+      "ood_state_count": 40,
+      "fallback_verified": true
+    },
+    "full_regression": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+      "FULL_REGRESSION_PASS": 1,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DI_A": 0
+    }
+  },
+  "unresolved_issues": [
+    "Deployable trigger fails frozen acceptance: fp=127, P95=4137.29 ns, max=4475 ns, deadline fraction=0.5.",
+    "State-action matrix has 20 posthoc safety failures.",
+    "Policy evidence has 10 empty-safe-mask states.",
+    "Online supervisor has 40 posthoc safety failures.",
+    "AI dataset is published for research but is not training-ready."
+  ],
+  "first_execution_failure": "",
+  "first_scientific_failure": "C deployable trigger state=MODEL_FAIL",
+  "first_failure": "C deployable trigger state=MODEL_FAIL",
+  "frozen_semantics": {
+    "TON_COUNT_MAX": 44,
+    "registered_q_high_ticks": 46,
+    "MIN_OFF_TICKS": 20,
+    "minimum_q_low_ticks": 21,
+    "powergui_sample_s": 2E-9,
+    "maximum_step_s": 2E-9
+  },
+  "pass": true
+}

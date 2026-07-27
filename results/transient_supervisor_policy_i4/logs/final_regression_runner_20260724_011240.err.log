@@ -1,0 +1,5 @@
+[31;1mException: [0mC:\Users\zengruize\Documents\design_i4\verification\transient_supervisor_policy_i4\run_final_full_regression_i4.ps1:126[0m
+[31;1m[0m[36;1mLine |[0m
+[31;1m[0m[36;1m[36;1m 126 | [0m         [36;1mthrow $Failure[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m     | [31;1m         ~~~~~~~~~~~~~~[0m
+[31;1m[0m[36;1m[36;1m[0m[36;1m[0m[36;1m[31;1m[31;1m[36;1m     | [31;1mAB_INTERNAL_MISMATCH marker count is 0; expected 1.[0m
