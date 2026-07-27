@@ -1,0 +1,152 @@
+{
+  "schema_version": "transient-safety-dataset-i5-g-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "baseline_policy_state": "PASS",
+  "generated_at": "2026-07-27T10:36:09.801Z",
+  "smoke": false,
+  "policy_count": 6,
+  "state_count": 168,
+  "controllable_evaluation_row_count": 756,
+  "abstain_evaluation_row_count": 252,
+  "transition_group_count": 4,
+  "train_group_leakage": 0,
+  "abstain_rejection_accuracy": 1,
+  "action_induced_safety_failure_count": 0,
+  "improved_policy_count": 4,
+  "improved_policies": [
+    "B2_DIRECTION_LOAD_LUT",
+    "B3_D2_ANALYTIC",
+    "B4_ROBUST_MINMAX",
+    "B5_NEAREST_NEIGHBOR"
+  ],
+  "causal_policy_features": [
+    "direction",
+    "operating_mode",
+    "pre_event_current_load_estimate",
+    "u_counts",
+    "M_code",
+    "code_boundary_distance_counts",
+    "next_threshold_distance_counts",
+    "D2_controllable_residual_mV",
+    "reachable_margin_mV"
+  ],
+  "forbidden_online_features": [
+    "final_load_A",
+    "slew_A_per_us",
+    "actual_safe",
+    "posthoc_safety_pass",
+    "cost_J",
+    "best_token"
+  ],
+  "robust_projection_uses_posthoc_actual_safe": false,
+  "future_or_command_label_used": false,
+  "metrics": [
+    {
+      "policy": "B0_FIXED_BASELINE",
+      "controllable_state_count": 126,
+      "mean_selected_cost_J": 1.9380346595029621,
+      "median_selected_cost_J": 1.7620356310713898,
+      "P90_selected_cost_J": 2.48397803637728,
+      "mean_improvement_vs_B0_J": 0,
+      "median_improvement_vs_B0_J": 0,
+      "mean_oracle_gap_J": 0.76291908547958986,
+      "safety_projection_count": 0,
+      "action_induced_safety_failure_count": 0
+    },
+    {
+      "policy": "B1_FIXED_SAFE_TOKEN",
+      "controllable_state_count": 126,
+      "mean_selected_cost_J": 1.9380346595029621,
+      "median_selected_cost_J": 1.7620356310713898,
+      "P90_selected_cost_J": 2.48397803637728,
+      "mean_improvement_vs_B0_J": 0,
+      "median_improvement_vs_B0_J": 0,
+      "mean_oracle_gap_J": 0.76291908547958986,
+      "safety_projection_count": 42,
+      "action_induced_safety_failure_count": 0
+    },
+    {
+      "policy": "B2_DIRECTION_LOAD_LUT",
+      "controllable_state_count": 126,
+      "mean_selected_cost_J": 1.4863197153220349,
+      "median_selected_cost_J": 1.246978832329565,
+      "P90_selected_cost_J": 2.48397803637728,
+      "mean_improvement_vs_B0_J": 0.45171494418092739,
+      "median_improvement_vs_B0_J": 0.26266544884848,
+      "mean_oracle_gap_J": 0.31120414129866236,
+      "safety_projection_count": 0,
+      "action_induced_safety_failure_count": 0
+    },
+    {
+      "policy": "B3_D2_ANALYTIC",
+      "controllable_state_count": 126,
+      "mean_selected_cost_J": 1.2043554820719713,
+      "median_selected_cost_J": 1.233588447478785,
+      "P90_selected_cost_J": 1.32057761492205,
+      "mean_improvement_vs_B0_J": 0.73367917743099154,
+      "median_improvement_vs_B0_J": 0.5346764374473,
+      "mean_oracle_gap_J": 0.029239908048598304,
+      "safety_projection_count": 0,
+      "action_induced_safety_failure_count": 0
+    },
+    {
+      "policy": "B4_ROBUST_MINMAX",
+      "controllable_state_count": 126,
+      "mean_selected_cost_J": 1.5012107036788305,
+      "median_selected_cost_J": 1.29700577891083,
+      "P90_selected_cost_J": 2.48397803637728,
+      "mean_improvement_vs_B0_J": 0.436823955824132,
+      "median_improvement_vs_B0_J": 0.18387999486328,
+      "mean_oracle_gap_J": 0.32609512965545773,
+      "safety_projection_count": 0,
+      "action_induced_safety_failure_count": 0
+    },
+    {
+      "policy": "B5_NEAREST_NEIGHBOR",
+      "controllable_state_count": 126,
+      "mean_selected_cost_J": 1.4962615493157665,
+      "median_selected_cost_J": 1.28351012773525,
+      "P90_selected_cost_J": 2.48397803637728,
+      "mean_improvement_vs_B0_J": 0.44177311018719562,
+      "median_improvement_vs_B0_J": 0.287997867888635,
+      "mean_oracle_gap_J": 0.32114597529239419,
+      "safety_projection_count": 0,
+      "action_induced_safety_failure_count": 0
+    }
+  ],
+  "artifacts": {
+    "results_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/policy_baseline_results.csv",
+      "sha256": "a498774433b6507df12a30c01462278a16c777df006bd509f56f2cf3cd91e78b",
+      "bytes": 351570,
+      "mtime_epoch_ms": 1.785148569072E+12
+    },
+    "results_mat": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/policy_baselines.mat",
+      "sha256": "fe3e930ca1f2f0a6898d8b5e67b4bb07f0e4c0c3deebbcb04c58b16607e51d2d",
+      "bytes": 245542,
+      "mtime_epoch_ms": 1.785148569097E+12
+    },
+    "figure_png": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/policy_generalization.png",
+      "sha256": "b14c886accae88c30f5e36da724e22f64de445601a024286b23d0dce8e331b96",
+      "bytes": 81483,
+      "mtime_epoch_ms": 1.785148569698E+12
+    },
+    "causal_load_estimate_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/pre_event_load_estimate.csv",
+      "sha256": "0159db2816b27ed8b975efcef57548d0e123e3e5f14f6de0df066f6e0037bef1",
+      "bytes": 28123,
+      "mtime_epoch_ms": 1.78514856636E+12
+    },
+    "causal_load_estimate_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/pre_event_load_estimate.json",
+      "sha256": "0a08b619ed223e8e07ccbb3ccc23f4171c3a10e90ee7ab1f9d50d8f9790962bf",
+      "bytes": 50983,
+      "mtime_epoch_ms": 1.785148566377E+12
+    }
+  },
+  "first_failure": "",
+  "pass": true
+}

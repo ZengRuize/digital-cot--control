@@ -1,0 +1,23 @@
+{
+  "schema_version": "transient-safety-dataset-i5-residual-ucb-v1",
+  "lifecycle_state": "FINAL",
+  "generated_at": "2026-07-27T08:37:42.002Z",
+  "method": "one-sided split empirical conformal order statistic",
+  "alpha": 0.05,
+  "calibration_transition_groups": [
+    "T020_080",
+    "T100_050"
+  ],
+  "evaluation_transition_groups": [
+    "T050_100",
+    "T080_020"
+  ],
+  "calibration_sample_count": 120,
+  "evaluation_sample_count": 80,
+  "current_residual_ucb_A": 5.7747724529046,
+  "output_peak_residual_ucb_mV": 0.10843642832729827,
+  "current_evaluation_coverage": 1,
+  "output_evaluation_coverage": 0.95,
+  "ucb_can_only_remove_tokens": true,
+  "evaluation_used_for_ucb_selection": false
+}

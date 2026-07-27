@@ -1,0 +1,116 @@
+{
+  "schema_version": "transient-safety-dataset-i5-cde-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "posthoc_root_cause_state": "PASS",
+  "domain_partition_state": "PASS",
+  "safety_closure_state": "PASS",
+  "started_at": "2026-07-27T08:37:34.201Z",
+  "finished_at": "2026-07-27T08:37:43.847Z",
+  "run_key": "70e6437374b355a7709b183a5a86386641e29b80b7c7663ef2277845d1e341b3",
+  "root_cause_metrics": {
+    "matrix_failure_count": 20,
+    "online_failure_count": 40,
+    "total_failure_count": 60,
+    "baseline_inherited_failure_count": 60,
+    "action_induced_failure_count": 0,
+    "counts": {
+      "BASELINE_INHERITED": 60,
+      "ACTION_INDUCED": 0,
+      "ALIAS_ERROR": 0,
+      "PREDICTOR_UNDERBOUND": 0,
+      "IMPLEMENTATION_SEMANTICS": 0
+    },
+    "every_failure_uniquely_classified": true
+  },
+  "domain_metrics": {
+    "CONTROLLABLE_DOMAIN": 30,
+    "ABSTAIN_REQUIRED": 0,
+    "BASELINE_UNSAFE_OCP_BOUNDARY": 10,
+    "total_state_count": 40
+  },
+  "safety_metrics": {
+    "evaluation_pair_count": 200,
+    "evaluation_state_count": 20,
+    "false_safe_count": 0,
+    "action_induced_posthoc_failure_count": 0,
+    "unsafe_recall": 1,
+    "safe_mask_precision": 1,
+    "controllable_domain_coverage": 1,
+    "conservative_reject_count": 0,
+    "controllable_domain_empty_safe_mask_count": 0,
+    "calibration_pair_count": 120,
+    "evaluation_coverage_pair_count": 80,
+    "ucb_alpha": 0.05,
+    "current_residual_ucb_A": 5.7747724529046,
+    "output_peak_residual_ucb_mV": 0.10843642832729827,
+    "ucb_current_evaluation_coverage": 1,
+    "ucb_output_evaluation_coverage": 0.95
+  },
+  "first_execution_failure": "",
+  "first_scientific_failure": "",
+  "first_failure": "",
+  "artifacts": {
+    "root_cause_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/posthoc_failure_root_cause.csv",
+      "sha256": "1cec96bb72fe3cdf75f789015d59eb44fac3e254078fd914ae94b4b18c6d94ba",
+      "bytes": 48891,
+      "mtime_epoch_ms": 1.785141461129E+12
+    },
+    "root_cause_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/posthoc_failure_root_cause.json",
+      "sha256": "885e90db3d67d08c1ff5ee099b726c1e7892eccd8242e150e1ec9c9d7190879e",
+      "bytes": 115280,
+      "mtime_epoch_ms": 1.785141461174E+12
+    },
+    "domain_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/domain_partition.csv",
+      "sha256": "cc2306ef9da02f8ffe68320d93118e9afd6d480b9f53ec912ad0313d56f409cd",
+      "bytes": 8010,
+      "mtime_epoch_ms": 1.78514146152E+12
+    },
+    "domain_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/domain_partition.json",
+      "sha256": "a0ddbc8d90e8bb1e0c4ff05c329b693c57d96bbe0c79ce2d8e7824f669abfe97",
+      "bytes": 28293,
+      "mtime_epoch_ms": 1.785141461558E+12
+    },
+    "closure_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/robust_safety_closure.csv",
+      "sha256": "16cf3a1687ee04fe232d8ff472d4381615a9d063771faae3f7d31d0ff0b7f05e",
+      "bytes": 52571,
+      "mtime_epoch_ms": 1.785141462029E+12
+    },
+    "closure_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/robust_safety_closure.json",
+      "sha256": "deb9add117836970ad97de958e75ca86eb158cb0b2a66ab6df819fc3cc6201bf",
+      "bytes": 1967,
+      "mtime_epoch_ms": 1.785141463797E+12
+    },
+    "mask_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/robust_safe_mask.csv",
+      "sha256": "c45604925f75c069aafcd02b8926b9a885943129a659da13f4ef10632a103b0e",
+      "bytes": 2335,
+      "mtime_epoch_ms": 1.785141462047E+12
+    },
+    "ucb_json": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/safety_residual_ucb.json",
+      "sha256": "d408e1f48ce172c08ec10a6c35591749cfadaf03d13c0f8ad98bf04ac8395987",
+      "bytes": 700,
+      "mtime_epoch_ms": 1.785141462055E+12
+    },
+    "closure_png": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/robust_safety_closure.png",
+      "sha256": "426e229e32effd1fc4aeed1f31c9cd45049998ce706f6cb72915144387d1c624",
+      "bytes": 57151,
+      "mtime_epoch_ms": 1.785141463639E+12
+    },
+    "mat": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/safety_closure.mat",
+      "sha256": "23eeba127b6ac3482b563153bb98ece47ac5e208a5f647ccbb78bb7f4a20f362",
+      "bytes": 327296,
+      "mtime_epoch_ms": 1.785141463838E+12
+    }
+  },
+  "pass": true
+}

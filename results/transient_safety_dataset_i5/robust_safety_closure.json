@@ -1,0 +1,58 @@
+{
+  "schema_version": "transient-safety-dataset-i5-safety-closure-v1",
+  "lifecycle_state": "FINAL",
+  "generated_at": "2026-07-27T08:37:43.752Z",
+  "analytic_projection_audit": {
+    "same_phase_acceptance_pass": true,
+    "no_overlap_bounded_overlap_pass": true,
+    "predicted_peak_pass": true,
+    "min_off_pass": true,
+    "dead_time_pass": true,
+    "latch_hold_gamma_block_pass": true,
+    "interface_bypass_pass": true,
+    "pass": true
+  },
+  "residual_ucb": {
+    "schema_version": "transient-safety-dataset-i5-residual-ucb-v1",
+    "lifecycle_state": "FINAL",
+    "generated_at": "2026-07-27T08:37:42.002Z",
+    "method": "one-sided split empirical conformal order statistic",
+    "alpha": 0.05,
+    "calibration_transition_groups": [
+      "T020_080",
+      "T100_050"
+    ],
+    "evaluation_transition_groups": [
+      "T050_100",
+      "T080_020"
+    ],
+    "calibration_sample_count": 120,
+    "evaluation_sample_count": 80,
+    "current_residual_ucb_A": 5.7747724529046,
+    "output_peak_residual_ucb_mV": 0.10843642832729827,
+    "current_evaluation_coverage": 1,
+    "output_evaluation_coverage": 0.95,
+    "ucb_can_only_remove_tokens": true,
+    "evaluation_used_for_ucb_selection": false
+  },
+  "metrics": {
+    "evaluation_pair_count": 200,
+    "evaluation_state_count": 20,
+    "false_safe_count": 0,
+    "action_induced_posthoc_failure_count": 0,
+    "unsafe_recall": 1,
+    "safe_mask_precision": 1,
+    "controllable_domain_coverage": 1,
+    "conservative_reject_count": 0,
+    "controllable_domain_empty_safe_mask_count": 0,
+    "calibration_pair_count": 120,
+    "evaluation_coverage_pair_count": 80,
+    "ucb_alpha": 0.05,
+    "current_residual_ucb_A": 5.7747724529046,
+    "output_peak_residual_ucb_mV": 0.10843642832729827,
+    "ucb_current_evaluation_coverage": 1,
+    "ucb_output_evaluation_coverage": 0.95
+  },
+  "mask_is_never_less_conservative_than_i4_projection": true,
+  "fallback_is_not_safe_on_baseline_unsafe_boundary": true
+}

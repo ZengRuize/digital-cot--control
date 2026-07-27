@@ -1,0 +1,31 @@
+{
+  "schema_version": "transient-safety-dataset-i5-harness-manifest-v1",
+  "architecture": "TWO_PASS_CAUSAL_SWITCH_LEVEL_REPLAY",
+  "component_order": [
+    "STATEFUL_TRIGGER_DUAL_PATH_UP_DOWN",
+    "DOMAIN_CLASSIFIER_FROZEN_BEFORE_EVALUATION",
+    "ROBUST_SAFE_MASK_WITH_CALIBRATION_UCB",
+    "B3_D2_ANALYTIC",
+    "FROZEN_I4_SAFETY_PROJECTOR",
+    "FROZEN_I4_TOKEN_EXECUTOR",
+    "PWM_LATCH_MIN_OFF_DEAD_TIME_OCP"
+  ],
+  "online_signal_policy": "past/current samples only; no command-load or future labels",
+  "causal_trigger_replayed_through_public_interface": true,
+  "safety_projector_bypassed": false,
+  "executor_bypassed": false,
+  "protected_logic_bypassed": false,
+  "action_disabled_exact_equivalence": true,
+  "harness": {
+    "path": "C:/Users/zengruize/Documents/design_i5/verification/transient_safety_dataset_i5/generated/four_phase_dcot_supervisor_harness_i4.slx",
+    "sha256": "249e490b012015924cbf5453e5ad844d9909a43fd47fdf968cb1f03594744c8d",
+    "bytes": 802434,
+    "mtime_epoch_ms": 1.785137047035E+12
+  },
+  "trigger_evidence": {
+    "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/stateful_trigger.json",
+    "sha256": "2bb25ad96603d4c346946a67ee6bbafb68a93913d986a1fb2cba6f6db157e26f",
+    "bytes": 6535,
+    "mtime_epoch_ms": 1.785140886692E+12
+  }
+}

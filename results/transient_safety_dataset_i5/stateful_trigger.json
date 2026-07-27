@@ -1,0 +1,183 @@
+{
+  "schema_version": "transient-safety-dataset-i5-b-v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "stateful_trigger_state": "PASS",
+  "started_at": "2026-07-27T08:27:49.678Z",
+  "finished_at": "2026-07-27T08:28:06.684Z",
+  "run_key": "9cdb4b39c1073697aab4d207b75733d1efda0b3871f26939c3ce8eced499233f",
+  "selected_candidate": "DUAL_PATH_UP_DOWN",
+  "candidate_count": 5,
+  "calibration_case_count": 80,
+  "evaluation_case_count": 80,
+  "calibration_transition_groups": [
+    "T020_080",
+    "T100_050"
+  ],
+  "evaluation_transition_groups": [
+    "T050_100",
+    "T080_020"
+  ],
+  "group_leakage_count": 0,
+  "thresholds_updated_from_evaluation": false,
+  "online_features_are_causal": true,
+  "online_prohibited_signal_used": false,
+  "raw_physical_current_use": "offline mode annotation and false-positive stratification only",
+  "state_sequence": [
+    "INITIALIZE",
+    "IDLE",
+    "FAST_ARM",
+    "CONFIRM",
+    "FIRED",
+    "HOLD_OFF",
+    "REARM_CHECK"
+  ],
+  "selected_metrics": {
+    "case_count": 80,
+    "miss_count": 0,
+    "pre_step_false_positive_episode_count": 0,
+    "recovery_retrigger_episode_count": 0,
+    "wrong_direction_episode_count": 0,
+    "P95_latency_ns": 370.83333333333456,
+    "maximum_latency_ns": 408.33333333332871,
+    "detected_before_action_deadline_fraction": 1,
+    "maximum_fire_count_per_episode": 1,
+    "DCM_false_positive_episode_count": 0,
+    "BCM_false_positive_episode_count": 0,
+    "CCM_false_positive_episode_count": 0,
+    "state_path_complete_fraction": 1,
+    "data_quality_pass": true,
+    "confirmation_timeout_adc_samples": 3
+  },
+  "candidate_aggregate": [
+    {
+      "candidate": "FAST_IAVE_SIGN_CONFIRM",
+      "case_count": 80,
+      "miss_count": 38,
+      "pre_step_false_positive_episode_count": 38,
+      "recovery_retrigger_episode_count": 0,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 1866.4583333333285,
+      "maximum_latency_ns": 2179.166666666662,
+      "detected_before_action_deadline_fraction": 0.1875,
+      "maximum_fire_count_per_episode": 1,
+      "DCM_false_positive_episode_count": 0,
+      "BCM_false_positive_episode_count": 0,
+      "CCM_false_positive_episode_count": 38,
+      "data_quality_pass": true
+    },
+    {
+      "candidate": "FAST_IAVE_U_CONFIRM",
+      "case_count": 80,
+      "miss_count": 0,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_retrigger_episode_count": 0,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 554.79166666666367,
+      "maximum_latency_ns": 787.50000000000682,
+      "detected_before_action_deadline_fraction": 0.8375,
+      "maximum_fire_count_per_episode": 1,
+      "DCM_false_positive_episode_count": 0,
+      "BCM_false_positive_episode_count": 0,
+      "CCM_false_positive_episode_count": 0,
+      "data_quality_pass": true
+    },
+    {
+      "candidate": "CUSUM_STATEFUL",
+      "case_count": 80,
+      "miss_count": 0,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_retrigger_episode_count": 0,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 429.99999999999409,
+      "maximum_latency_ns": 466.666666666668,
+      "detected_before_action_deadline_fraction": 1,
+      "maximum_fire_count_per_episode": 1,
+      "DCM_false_positive_episode_count": 0,
+      "BCM_false_positive_episode_count": 0,
+      "CCM_false_positive_episode_count": 0,
+      "data_quality_pass": true
+    },
+    {
+      "candidate": "DUAL_PATH_UP_DOWN",
+      "case_count": 80,
+      "miss_count": 0,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_retrigger_episode_count": 0,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 370.83333333333456,
+      "maximum_latency_ns": 408.33333333332871,
+      "detected_before_action_deadline_fraction": 1,
+      "maximum_fire_count_per_episode": 1,
+      "DCM_false_positive_episode_count": 0,
+      "BCM_false_positive_episode_count": 0,
+      "CCM_false_positive_episode_count": 0,
+      "data_quality_pass": true
+    },
+    {
+      "candidate": "MODE_NORMALIZED_ZSCORE",
+      "case_count": 80,
+      "miss_count": 0,
+      "pre_step_false_positive_episode_count": 0,
+      "recovery_retrigger_episode_count": 0,
+      "wrong_direction_episode_count": 0,
+      "P95_latency_ns": 408.33333333332871,
+      "maximum_latency_ns": 450.00000000000546,
+      "detected_before_action_deadline_fraction": 1,
+      "maximum_fire_count_per_episode": 1,
+      "DCM_false_positive_episode_count": 0,
+      "BCM_false_positive_episode_count": 0,
+      "CCM_false_positive_episode_count": 0,
+      "data_quality_pass": true
+    }
+  ],
+  "i4_false_positive_root_cause": {
+    "selected_detector": "VOLTAGE_DERIV_CONFIRM",
+    "pre_step_fp": 0,
+    "recovery_retrigger": 127,
+    "wrong_direction": 0,
+    "miss": 0,
+    "false_positive_total": 127,
+    "all_false_positives_are_recovery_retrigger": true
+  },
+  "data_quality_pass": true,
+  "acceptance": {
+    "miss_count": 0,
+    "wrong_direction_episode_count": 0,
+    "pre_step_false_positive_episode_count": 0,
+    "recovery_retrigger_episode_count": 0,
+    "P95_latency_ns": 400,
+    "maximum_latency_ns": 500,
+    "detected_before_action_deadline_fraction": 0.95
+  },
+  "artifacts": {
+    "evaluation_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/stateful_trigger_evaluation.csv",
+      "sha256": "ed7408da6c83c6a773d8866a45b3a28e9636ea791fca2628e1f7331cec12e1c8",
+      "bytes": 74398,
+      "mtime_epoch_ms": 1.785140884857E+12
+    },
+    "root_cause_csv": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/i4_trigger_false_positive_root_cause.csv",
+      "sha256": "3483bc97339eda963276d910138024148a1f83db6a1f46e03e92caea5e98384a",
+      "bytes": 628,
+      "mtime_epoch_ms": 1.785140884876E+12
+    },
+    "timeline_png": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/stateful_trigger_timeline.png",
+      "sha256": "8953a090dbc7d7b3e90efe948a3d70498ed0a6341890b042303c495292b6eafc",
+      "bytes": 93229,
+      "mtime_epoch_ms": 1.785140886439E+12
+    },
+    "mat": {
+      "path": "C:/Users/zengruize/Documents/design_i5/results/transient_safety_dataset_i5/stateful_trigger.mat",
+      "sha256": "0cfdbe2077f075e03c9dcd7d55cc8dd57f27a22e037aeb6240e33d614112184a",
+      "bytes": 401640,
+      "mtime_epoch_ms": 1.785140886673E+12
+    }
+  },
+  "first_execution_failure": "",
+  "first_scientific_failure": "",
+  "first_failure": "",
+  "pass": true
+}
