@@ -1,0 +1,13 @@
+# i6A non-normative or local-only artifacts
+
+results/ton_code_only_vivado_cosim_i6a/case_bank/** | local content-addressed replay cache; never commit
+results/ton_code_only_vivado_cosim_i6a/vivado_work/** | local Vivado work products; never commit
+verification/ton_code_only_vivado_cosim_i6a/generated/wizard_work/** | local Wizard project; never commit
+verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/** | local Wizard project; never commit
+verification/ton_code_only_vivado_cosim_i6a/generated/fixed_ref_wiz/** | local Wizard project; never commit
+verification/ton_code_only_vivado_cosim_i6a/generated/fixed_reference_wizard_work/** | local Wizard project; never commit
+verification/ton_code_only_vivado_cosim_i6a/generated/xelab.* | local Vivado elaboration work product; never commit
+verification/ton_code_only_vivado_cosim_i6a/generated/xvlog.* | local Vivado compile work product; never commit
+results/ton_code_only_vivado_cosim_i6a/logs/*first_failure* | preserved failure evidence; committed when applicable but excluded from normative SHA
+results/ton_code_only_vivado_cosim_i6a/logs/static_* | diagnostic launch logs; committed selectively and excluded from normative SHA
+*.autosave, slprj/**, *.slxc, *.wlf | local generated products; never commit

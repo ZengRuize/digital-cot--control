@@ -52,7 +52,10 @@ function Get-GitBlobBytes {
         if ($process.ExitCode -ne 0) {
             throw "git cat-file blob $ObjectSpec failed: $stderr"
         }
-        return $stream.ToArray()
+        # Prevent PowerShell from enumerating a byte array into pipeline
+        # elements.  In particular, preserve an empty Git blob as byte[0]
+        # instead of converting it to a null pipeline result.
+        return ,$stream.ToArray()
     }
     finally {
         $stream.Dispose()
@@ -61,12 +64,21 @@ function Get-GitBlobBytes {
 }
 
 function Get-Sha256Hex {
-    param([byte[]]$Bytes)
+    param(
+        [Parameter(Mandatory = $false)]
+        [AllowNull()]
+        [AllowEmptyCollection()]
+        [byte[]]$Bytes
+    )
 
     $algorithm = [Security.Cryptography.SHA256]::Create()
     try {
+        if ($null -eq $Bytes) {
+            $Bytes = [byte[]]::new(0)
+        }
         return [Convert]::ToHexString(
-            $algorithm.ComputeHash($Bytes)).ToLowerInvariant()
+            $algorithm.ComputeHash(
+                $Bytes, 0, $Bytes.Length)).ToLowerInvariant()
     }
     finally {
         $algorithm.Dispose()

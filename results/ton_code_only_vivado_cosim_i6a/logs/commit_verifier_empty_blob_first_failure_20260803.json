@@ -1,0 +1,19 @@
+{
+  "schema_version": "i6a.commit_artifact_verifier_failure.v1",
+  "generated_utc": "2026-08-03T01:54:25.5695835Z",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "COMMIT_VERIFIER_EMPTY_BLOB_HASH_OVERLOAD_AMBIGUITY",
+  "attempted_commit": "4f3713881924e5832287931a7aafcdf0d8275813",
+  "verifier": "verification/ton_code_only_vivado_cosim_i6a/verify_ton_i6a_commit_artifacts.ps1",
+  "verifier_sha256_before_fix": "02a5626371343da317e79f3c08888ac04f55a9cbf6dab5342a42d3a618e781aa",
+  "failing_line_before_fix": 68,
+  "error_message": "Multiple ambiguous overloads found for ComputeHash and the argument count: 1.",
+  "root_cause": "PowerShell enumerated an empty byte array returned for a zero-byte Git blob into a null pipeline result, leaving the one-argument ComputeHash overload ambiguous.",
+  "corrective_action": "Return byte arrays without enumeration, normalize null to byte[0], and call the unambiguous ComputeHash(byte[], offset, count) overload.",
+  "artifact_hash_mismatch_observed": false,
+  "protected_tree_changed": false,
+  "model_or_rtl_changed": false,
+  "q_high_ticks": 46,
+  "minimum_q_low_ticks": 21,
+  "power_sample_s": 2e-9
+}

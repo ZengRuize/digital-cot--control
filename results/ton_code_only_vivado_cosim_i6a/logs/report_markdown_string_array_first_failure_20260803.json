@@ -1,0 +1,18 @@
+{
+  "schema_version": "i6a.report_generation_failure.v1",
+  "generated_utc": "2026-08-03T01:49:26.5124057Z",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "REPORT_MARKDOWN_STRING_ARRAY_ASSIGNMENT",
+  "scientific_evidence_commit": "2cc69a0ed1f365eaa7a5be4f06a040d12457aa96",
+  "generator": "verification/ton_code_only_vivado_cosim_i6a/generate_ton_i6a_report.m",
+  "generator_sha256_before_fix": "19357197a8a57ef8588bbc54471d967225056bfaec86dcf5767a43ddd0d50489",
+  "failing_line": 261,
+  "error_message": "无法执行赋值，因为左侧和右侧的元素数目不同。",
+  "root_cause": "Adjacent MATLAB string literals inside square brackets formed a 1-by-3 string array, but the left side selected one scalar element.",
+  "corrective_action": "Concatenate the three literals with string plus operators before assigning the scalar report line.",
+  "scientific_criteria_changed": false,
+  "model_or_rtl_changed": false,
+  "q_high_ticks": 46,
+  "minimum_q_low_ticks": 21,
+  "power_sample_s": 2e-9
+}
