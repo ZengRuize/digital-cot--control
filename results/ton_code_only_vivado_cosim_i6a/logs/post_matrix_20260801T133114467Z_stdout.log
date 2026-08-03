@@ -1,0 +1,68 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31516)
+
+===============================================
+Result: PASS
+
+I6A_PROTECTED_CHANGE_COUNT=0
+I6A_PROTECTED_TREE_STATE=PASS
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+I6A_VIVADO_VERSION=2023.1
+I6A_VIVADO_ENVIRONMENT_PASS=1
+I6A_HDLSETUPTOOLPATH_PASS=1
+I6A_COSIM_WIZARD_PASS=1
+I6A_VIVADOSIMLIB_LOAD_PASS=1
+I6A_VIVADO_TOOLCHAIN_STATE=PASS
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+I6A_STATIC_SIGNATURE=44806EA5613C4C97
+I6A_STATIC_MODEL_SHA256=0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF
+I6A_STATIC_LOAD_COUNT=10
+I6A_STATIC_CODE_COUNT=10
+I6A_STATIC_RUN_LOAD_A=10
+I6A_STATIC_RUN_LOAD_A=12.5
+I6A_STATIC_RUN_LOAD_A=15
+I6A_STATIC_RUN_LOAD_A=17.5
+I6A_STATIC_RUN_LOAD_A=20
+I6A_STATIC_RUN_LOAD_A=21
+I6A_STATIC_RUN_LOAD_A=22.5
+I6A_STATIC_RUN_LOAD_A=25
+I6A_STATIC_RUN_LOAD_A=30
+I6A_STATIC_RUN_LOAD_A=60
+I6A_STATIC_EXECUTION_STATUS=PASS
+I6A_STATIC_SCIENTIFIC_STATUS=MODEL_FAIL
+I6A_STATIC_FIRST_SCIENTIFIC_FAILURE=DCM_IDEAL_CHARGE_MODEL_OUTSIDE_FROZEN_CRITERIA
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+I6A_TRANSIENT_RUN_KEY=a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c
+I6A_TRANSIENT_STATE_COUNT=196
+I6A_TRANSIENT_PAIR_COUNT=1960
+I6A_TRANSIENT_REPLAY_MODE=FULL_FROM_ZERO
+I6A_TRANSIENT_EXECUTION_STATUS=PASS
+I6A_TRANSIENT_COMPLETED_PAIR_COUNT=1960
+I6A_SAFETY_EXECUTION_STATUS=PASS
+I6A_SAFETY_STATE=PASS
+I6A_SAFETY_FALSE_SAFE_COUNT=0

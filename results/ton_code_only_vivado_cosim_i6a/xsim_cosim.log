@@ -1,0 +1,235 @@
+
+--------------------------------------------------------------------------------
+             Access violation detected at 2026-07-29 16:59:52 +0800
+--------------------------------------------------------------------------------
+
+Configuration:
+  Crash Decoding           : Disabled - No sandbox or build area path
+  Crash Mode               : continue (default)
+  Default Encoding         : UTF-8
+  Deployed                 : false
+  Graphics Driver          : Uninitialized hardware 
+  Graphics card 1          : NVIDIA ( 0x10de ) NVIDIA GeForce RTX 3060 Laptop GPU Version 32.0.15.9621 (2026-4-13)
+  Graphics card 2          : GameViewer ( 0x0 ) GameViewer Virtual Display Adapter Version 15.6.5.199 (2026-2-28)
+  Java Version             : Java 1.8.0_202-b08 with Oracle Corporation Java HotSpot(TM) 64-Bit Server VM mixed mode
+  MATLAB Architecture      : win64
+  MATLAB Entitlement ID    : 1852012
+  MATLAB Root              : D:\MATLAB
+  MATLAB Version           : 24.2.0.2740171 (R2024b) Update 1
+  OpenGL                   : hardware
+  Operating System         : Microsoft Windows 11 家庭版 中文版
+  Process ID               : 80672
+  Processor ID             : x86 Family 25 Model 80 Stepping 0, AuthenticAMD
+  Session Key              : 33cbc8cb-af81-440e-9eed-ad2adbb10079
+  Window System            : Version 10.0 (Build 26200)
+
+Fault Count: 1
+
+
+Abnormal termination:
+Access violation
+
+Current Thread: 'MCR 0 interpreter thread' id 81236
+
+Register State (from fault):
+  RAX = 00000000000000a0  RBX = 0000022c1224cfb0
+  RCX = 0000022c1224cfb0  RDX = 0000022c1224e458
+  RSP = 0000002cd23f1f70  RBP = 0000000000000000
+  RSI = 000000000000000c  RDI = 0000000000000000
+ 
+   R8 = 0000000000000000   R9 = 0000000000000010
+  R10 = 0000022c1224aaf0  R11 = 0000000000000001
+  R12 = 0000000066e8a16e  R13 = 00007fffc5c4c46e
+  R14 = 0000000000000003  R15 = 0000000066e87140
+ 
+  RIP = 00007fffc59cfaf3  EFL = 00010202
+ 
+   CS = 0033   FS = 0053   GS = 002b
+
+Stack Trace (from fault):
+[  0] 0x00007fffc59cfaf3 E:\AMDDesignTools\Vivado\2023.1\lib\win64.o\librdi_simulator_kernel.dll+00719603 iki_vlog_schedule_transaction_signal_slow_dd0+00000019
+[  1] 0x0000000066e86324 C:\Users\zengruize\Documents\design\work\design_i6a\verification\ton_code_only_vivado_cosim_i6a\generated\wizard_work\wizard_97BB4FA7112091A5\xsim.dir\design\xsimk.dll+00025380
+[  2] 0x00007fffc5adcf21 E:\AMDDesignTools\Vivado\2023.1\lib\win64.o\librdi_simulator_kernel.dll+01822497 xsi_trace_all+00071377
+[  3] 0x00007fffc5adf8a8 E:\AMDDesignTools\Vivado\2023.1\lib\win64.o\librdi_simulator_kernel.dll+01833128 xsi_trace_all+00082008
+[  4] 0x00007fffc5af7fe0 E:\AMDDesignTools\Vivado\2023.1\lib\win64.o\librdi_simulator_kernel.dll+01933280 iki_vcd_dumpvars+00002704
+[  5] 0x00007fffc59bcfed E:\AMDDesignTools\Vivado\2023.1\lib\win64.o\librdi_simulator_kernel.dll+00643053 iki_create_ccp_design+00000765
+[  6] 0x00007fffc59bd506 E:\AMDDesignTools\Vivado\2023.1\lib\win64.o\librdi_simulator_kernel.dll+00644358 iki_create_design+00000102
+[  7] 0x0000000066e872ac C:\Users\zengruize\Documents\design\work\design_i6a\verification\ton_code_only_vivado_cosim_i6a\generated\wizard_work\wizard_97BB4FA7112091A5\xsim.dir\design\xsimk.dll+00029356 xsi_open+00000276
+[  8] 0x00007fffcf93ba65 D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00244325 mexFunction+00065717
+[  9] 0x00007fffcf906076 D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00024694
+[ 10] 0x00007fffcf911785 D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00071557
+[ 11] 0x00007fffcf93c0dd D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00245981 mexFunction+00067373
+[ 12] 0x00007fffcf926fe7 D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00159719
+[ 13] 0x00007fffcf92194b D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00137547
+[ 14] 0x00007fffcf9242ee D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00148206
+[ 15] 0x00007fffcf92a505 D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00173317
+[ 16] 0x00007fffcf92cb6b D:\MATLAB\toolbox\edalink\foundation\hdllink\shdlcosimxsi.mexw64+00183147 mexFunction+00004539
+[ 17] 0x00007ff8dfad6149                     D:\MATLAB\bin\win64\libmex.dll+00680265 mexfile::Inspector::needs_upgrade+00023801
+[ 18] 0x00007ff8dfad9152                     D:\MATLAB\bin\win64\libmex.dll+00692562 MexRetrieveVersion+00009074
+[ 19] 0x00007ff8dfad94b8                     D:\MATLAB\bin\win64\libmex.dll+00693432 MexRetrieveVersion+00009944
+[ 20] 0x00007ff8dfabb6b8                     D:\MATLAB\bin\win64\libmex.dll+00571064 mexUnlock+00018024
+[ 21] 0x00007ff8deff2a48               D:\MATLAB\bin\win64\m_dispatcher.dll+01190472 Mfh_file::dispatch_file_common+00000152
+[ 22] 0x00007ff8deff156a               D:\MATLAB\bin\win64\m_dispatcher.dll+01185130 Mfh_error::lookup+00011498
+[ 23] 0x00007ff8deff295d               D:\MATLAB\bin\win64\m_dispatcher.dll+01190237 Mfh_file::dispatch+00000045
+[ 24] 0x00007ff8def638c7               D:\MATLAB\bin\win64\m_dispatcher.dll+00604359 mdDoMatlabFcnCall+00000103
+[ 25] 0x00007ff85c0ea3ea                 D:\MATLAB\bin\win64\sl_utility.dll+00566250 SimpleUserException::~SimpleUserException+00000122
+[ 26] 0x00007ff87cc9eb7e           D:\MATLAB\bin\win64\libmwsl_services.dll+02681726 CMatlabCommandNoWatermark::execute+00000078
+[ 27] 0x00007ff85c0eae30                 D:\MATLAB\bin\win64\sl_utility.dll+00568880 slDoMatlabFcnCall+00000096
+[ 28] 0x00007ff87e36239b              D:\MATLAB\bin\win64\libmwsimulink.dll+14558107 sfun_cstate::checkCStatesConsistency+00183851
+[ 29] 0x00007ff87e35f84e              D:\MATLAB\bin\win64\libmwsimulink.dll+14547022 sfun_cstate::checkCStatesConsistency+00172766
+[ 30] 0x00007ff87e362945              D:\MATLAB\bin\win64\libmwsimulink.dll+14559557 sfun_cstate::checkCStatesConsistency+00185301
+[ 31] 0x00007ff87e340d99              D:\MATLAB\bin\win64\libmwsimulink.dll+14421401 sfun_cstate::checkCStatesConsistency+00047145
+[ 32] 0x00007ff87e340fd9              D:\MATLAB\bin\win64\libmwsimulink.dll+14421977 sfun_cstate::checkCStatesConsistency+00047721
+[ 33] 0x00007ff87e342b7c              D:\MATLAB\bin\win64\libmwsimulink.dll+14429052 sfun_cstate::checkCStatesConsistency+00054796
+[ 34] 0x00007ff87e31a1f9              D:\MATLAB\bin\win64\libmwsimulink.dll+14262777 slNotifyStateflowLoaded+00379865
+[ 35] 0x00007ff85c425da5              D:\MATLAB\bin\win64\SimulinkBlock.dll+01269157 ContextEvalDlgPrms+00000293
+[ 36] 0x00007ff87e1a283a              D:\MATLAB\bin\win64\libmwsimulink.dll+12724282 openDefaultDialog+00008010
+[ 37] 0x00007ff87e1acbed              D:\MATLAB\bin\win64\libmwsimulink.dll+12766189 BlockSetLocation+00003453
+[ 38] 0x00007ff87e1a9e61              D:\MATLAB\bin\win64\libmwsimulink.dll+12754529 BlockEvalParams+00002209
+[ 39] 0x00007ff87ba8fc8b             D:\MATLAB\bin\win64\sl_lang_blocks.dll+12188811 SubsystemBlock::EvalSubsystemChild+00000219
+[ 40] 0x00007ff87ba8f4d2             D:\MATLAB\bin\win64\sl_lang_blocks.dll+12186834 SubsystemBlock::CheckSetRTWFileName+00000946
+[ 41] 0x00007ff87bb1cd54             D:\MATLAB\bin\win64\sl_lang_blocks.dll+12766548 SubsystemDecoratorList::EvalSubsystemChildren+00001684
+[ 42] 0x00007ff87ba8ecf1             D:\MATLAB\bin\win64\sl_lang_blocks.dll+12184817 SubsystemBlock::CheckPrmsAndCreateDlgPrmCache+00000849
+[ 43] 0x00007ff87e1a23c2              D:\MATLAB\bin\win64\libmwsimulink.dll+12723138 openDefaultDialog+00006866
+[ 44] 0x00007ff85c425dc1              D:\MATLAB\bin\win64\SimulinkBlock.dll+01269185 ContextEvalDlgPrms+00000321
+[ 45] 0x00007ff87e1a283a              D:\MATLAB\bin\win64\libmwsimulink.dll+12724282 openDefaultDialog+00008010
+[ 46] 0x00007ff87e1acbed              D:\MATLAB\bin\win64\libmwsimulink.dll+12766189 BlockSetLocation+00003453
+[ 47] 0x00007ff87e1a9e61              D:\MATLAB\bin\win64\libmwsimulink.dll+12754529 BlockEvalParams+00002209
+[ 48] 0x00007ff854d49e67                 D:\MATLAB\bin\win64\sl_compile.dll+04890215 EvalAllBusRegisterBlocks+00001223
+[ 49] 0x00007ff854d497bc                 D:\MATLAB\bin\win64\sl_compile.dll+04888508 EvalAllBlockParamsAndModelArgs+00001996
+[ 50] 0x00007ff854d49295                 D:\MATLAB\bin\win64\sl_compile.dll+04887189 EvalAllBlockParamsAndModelArgs+00000677
+[ 51] 0x00007ff854b4e0c2                 D:\MATLAB\bin\win64\sl_compile.dll+02810050 SLCompDiagramImpl+00036306
+[ 52] 0x00007ff854b8339f                 D:\MATLAB\bin\win64\sl_compile.dll+03027871 VarHiddenConnectionInfo::setNIForRemoval+00006527
+[ 53] 0x00007ff854b83520                 D:\MATLAB\bin\win64\sl_compile.dll+03028256 VarHiddenConnectionInfo::setNIForRemoval+00006912
+[ 54] 0x00007ff854b49c8a                 D:\MATLAB\bin\win64\sl_compile.dll+02792586 SLCompDiagramImpl+00018842
+[ 55] 0x00007ff854b45708                 D:\MATLAB\bin\win64\sl_compile.dll+02774792 SLCompDiagramImpl+00001048
+[ 56] 0x00007ff854b2f51a                 D:\MATLAB\bin\win64\sl_compile.dll+02684186 slcomp::CreateAndCompileBlockDiagram+00000490
+[ 57] 0x00007ff854b2f353                 D:\MATLAB\bin\win64\sl_compile.dll+02683731 slcomp::CreateAndCompileBlockDiagram+00000035
+[ 58] 0x00007ff854f38773                 D:\MATLAB\bin\win64\sl_compile.dll+06915955 mdlref::ModelrefUpdateCanonicalIO::updateCanonicalIO+00021427
+[ 59] 0x00007ff854f3bfd5                 D:\MATLAB\bin\win64\sl_compile.dll+06930389 slBlockListToCellArrayOfBlockHandles+00001509
+[ 60] 0x00007ff854f099fc                 D:\MATLAB\bin\win64\sl_compile.dll+06724092 mdlref::ModelRefCompileHierarchy::compileHierarchy+00001068
+[ 61] 0x00007ff854b54ba5                 D:\MATLAB\bin\win64\sl_compile.dll+02837413 mdlref::ModelRefCompileHierarchy::~ModelRefCompileHierarchy+00002853
+[ 62] 0x00007ff854b8339f                 D:\MATLAB\bin\win64\sl_compile.dll+03027871 VarHiddenConnectionInfo::setNIForRemoval+00006527
+[ 63] 0x00007ff854b83520                 D:\MATLAB\bin\win64\sl_compile.dll+03028256 VarHiddenConnectionInfo::setNIForRemoval+00006912
+[ 64] 0x00007ff854b49c8a                 D:\MATLAB\bin\win64\sl_compile.dll+02792586 SLCompDiagramImpl+00018842
+[ 65] 0x00007ff854b45708                 D:\MATLAB\bin\win64\sl_compile.dll+02774792 SLCompDiagramImpl+00001048
+[ 66] 0x00007ff87abb25a7                 D:\MATLAB\bin\win64\sl_link_bd.dll+01254823 slink::CreateSlModelForLink+00000551
+[ 67] 0x00007ff87abb23a3                 D:\MATLAB\bin\win64\sl_link_bd.dll+01254307 slink::CreateSlModelForLink+00000035
+[ 68] 0x00007ff87e39e0e6              D:\MATLAB\bin\win64\libmwsimulink.dll+14803174 slsim::stopModelAfterConditionMet+00059142
+[ 69] 0x00007ff87e3a3929              D:\MATLAB\bin\win64\libmwsimulink.dll+14825769 slsim::stopModelAfterConditionMet+00081737
+[ 70] 0x00007ff87e3abfd6              D:\MATLAB\bin\win64\libmwsimulink.dll+14860246 slsim::stopModelAfterConditionMet+00116214
+[ 71] 0x00007ff87e3ab440              D:\MATLAB\bin\win64\libmwsimulink.dll+14857280 slsim::stopModelAfterConditionMet+00113248
+[ 72] 0x00007ff87e3e1f90              D:\MATLAB\bin\win64\libmwsimulink.dll+15081360 slsim::stopModelAfterConditionMet+00337328
+[ 73] 0x00007ff87dd4efe9              D:\MATLAB\bin\win64\libmwsimulink.dll+08187881 slAccRegPrmChangeFcn+00097465
+[ 74] 0x00007ff87dc9c26c              D:\MATLAB\bin\win64\libmwsimulink.dll+07455340 slFullSimulate+00000556
+[ 75] 0x00007ff82cbe1438         D:\MATLAB\bin\win64\sl_proxy_interface.dll+00070712 wrapper_matl_sim+00000136
+[ 76] 0x00007ff82c7fd202 D:\MATLAB\bin\win64\builtins\sl_proxy_interface\mwsl_proxy_interface_builtinimpl.dll+00053762 us_set_bundle_context_instance_com_mathworks_sl_proxy_interface_builtinimpl+00000050
+[ 77] 0x00007ff8e08cc22d                    D:\MATLAB\bin\win64\builtin.dll+00180781 MathWorks::builtin::BuiltinFcn::invoke+00001581
+[ 78] 0x00007ff8def288bf               D:\MATLAB\bin\win64\m_dispatcher.dll+00362687 mdLoadModuleForPackageOrClass+00008143
+[ 79] 0x00007ff8def28a55               D:\MATLAB\bin\win64\m_dispatcher.dll+00363093 mdLoadModuleForPackageOrClass+00008549
+[ 80] 0x00007ff8deedce94               D:\MATLAB\bin\win64\m_dispatcher.dll+00052884
+[ 81] 0x00007ff8deefe77d               D:\MATLAB\bin\win64\m_dispatcher.dll+00190333 Mfh_MATLAB_fn_impl::dispatch+00000045
+[ 82] 0x00007ff8b6ff51bb                  D:\MATLAB\bin\win64\mcos_impl.dll+05460411 mustBeA+00204427
+[ 83] 0x00007ff8defea569               D:\MATLAB\bin\win64\m_dispatcher.dll+01156457 mdBuiltinAsBuiltinFcn+00000233
+[ 84] 0x00007ff8e08cc22d                    D:\MATLAB\bin\win64\builtin.dll+00180781 MathWorks::builtin::BuiltinFcn::invoke+00001581
+[ 85] 0x00007ff8def288bf               D:\MATLAB\bin\win64\m_dispatcher.dll+00362687 mdLoadModuleForPackageOrClass+00008143
+[ 86] 0x00007ff8def28a55               D:\MATLAB\bin\win64\m_dispatcher.dll+00363093 mdLoadModuleForPackageOrClass+00008549
+[ 87] 0x00007ff8deedd329               D:\MATLAB\bin\win64\m_dispatcher.dll+00054057
+[ 88] 0x00007ff8deefe7bd               D:\MATLAB\bin\win64\m_dispatcher.dll+00190397 Mfh_MATLAB_fn_impl::dispatch+00000045
+[ 89] 0x00007ff8ddce752d       D:\MATLAB\bin\win64\libmwlxemainservices.dll+00423213 coretypes::array::Array<MathWorks::String::detail::StringArrayVariant,MathWorks::String::detail::StringArrayPolicy,coretypes::array::ArrayTypeList<MathWorks::String::detail::StringArrayVariant> >::resize+00351613
+[ 90] 0x00007ff8ddcf638e       D:\MATLAB\bin\win64\libmwlxemainservices.dll+00484238 coretypes::array::Array<MathWorks::String::detail::StringArrayVariant,MathWorks::String::detail::StringArrayPolicy,coretypes::array::ArrayTypeList<MathWorks::String::detail::StringArrayVariant> >::resize+00412638
+[ 91] 0x00007ff8ce230fe6                      D:\MATLAB\bin\win64\m_lxe.dll+06361062 MathWorks::lxe::ReadOnlyXvaluePtr::operator=+00006966
+[ 92] 0x00007ff8ce232e2b                      D:\MATLAB\bin\win64\m_lxe.dll+06368811 MathWorks::lxe::ReadOnlyXvaluePtr::operator=+00014715
+[ 93] 0x00007ff8ce15e7e8                      D:\MATLAB\bin\win64\m_lxe.dll+05498856 MathWorks::lxe::XvalueFactory::XvalueDeleter::XvalueDeleter+00225192
+[ 94] 0x00007ff8ce17dbc9                      D:\MATLAB\bin\win64\m_lxe.dll+05626825 MathWorks::lxe::XvalueFactory::XvalueDeleter::XvalueDeleter+00353161
+[ 95] 0x00007ff8cdf15f76                      D:\MATLAB\bin\win64\m_lxe.dll+03104630 MathWorks::lxe::LXEConstants::IsIfElse+00547062
+[ 96] 0x00007ff8cdf1a162                      D:\MATLAB\bin\win64\m_lxe.dll+03121506 MathWorks::lxe::LXEConstants::IsY+00012018
+[ 97] 0x00007ff8cdf17983                      D:\MATLAB\bin\win64\m_lxe.dll+03111299 MathWorks::lxe::LXEConstants::IsY+00001811
+[ 98] 0x00007ff8cdf1b265                      D:\MATLAB\bin\win64\m_lxe.dll+03125861 MathWorks::lxe::LXEConstants::IsY+00016373
+[ 99] 0x00007ff8cdf1b513                      D:\MATLAB\bin\win64\m_lxe.dll+03126547 MathWorks::lxe::LXEConstants::IsY+00017059
+[100] 0x00007ff8cdf1ae7e                      D:\MATLAB\bin\win64\m_lxe.dll+03124862 MathWorks::lxe::LXEConstants::IsY+00015374
+[101] 0x00007ff8cdf170c6                      D:\MATLAB\bin\win64\m_lxe.dll+03109062 MathWorks::lxe::LxeTypes::GetTypeXvalueOf+00000262
+[102] 0x00007ff8ce013e67                      D:\MATLAB\bin\win64\m_lxe.dll+04144743 MathWorks::lxe::SetEngineImplUnlinkFlagForAllCallsOnStack+00049303
+[103] 0x00007ff8ce0179e5                      D:\MATLAB\bin\win64\m_lxe.dll+04159973 MathWorks::lxe::SetEngineImplUnlinkFlagForAllCallsOnStack+00064533
+[104] 0x00007ff8ddde9806       D:\MATLAB\bin\win64\libmwlxemainservices.dll+01480710 FeatureTestObservableWorkspace+00212358
+[105] 0x00007ff8ddd2b0e6       D:\MATLAB\bin\win64\libmwlxemainservices.dll+00700646 mwboost::archive::detail::pointer_oserializer<mwboost::archive::xml_oarchive,MathWorks::lxe::PreLineExecutionEvent>::save_object_ptr+00074918
+[106] 0x00007ff8ddd2cbe4       D:\MATLAB\bin\win64\libmwlxemainservices.dll+00707556 mwboost::archive::detail::pointer_oserializer<mwboost::archive::xml_oarchive,MathWorks::lxe::PreLineExecutionEvent>::save_object_ptr+00081828
+[107] 0x00007ff8dddacb67       D:\MATLAB\bin\win64\libmwlxemainservices.dll+01231719 mwboost::archive::detail::oserializer<mwboost::archive::text_oarchive,MathWorks::MatlabComponents::ComponentIdentifier>::save_object_data+00327655
+[108] 0x00007ff8dddae967       D:\MATLAB\bin\win64\libmwlxemainservices.dll+01239399 mwboost::archive::detail::oserializer<mwboost::archive::text_oarchive,MathWorks::MatlabComponents::ComponentIdentifier>::save_object_data+00335335
+[109] 0x00007ff8dddadc50       D:\MATLAB\bin\win64\libmwlxemainservices.dll+01236048 mwboost::archive::detail::oserializer<mwboost::archive::text_oarchive,MathWorks::MatlabComponents::ComponentIdentifier>::save_object_data+00331984
+[110] 0x00007ff9034d9ca9                D:\MATLAB\bin\win64\libmwbridge.dll+00302249 mnGetPrompt+00013993
+[111] 0x00007ff8dfd5b676                        D:\MATLAB\bin\win64\iqm.dll+00505462 iqm::Iqm::instance+00002358
+[112] 0x00007ff8dfdb4ed2                        D:\MATLAB\bin\win64\iqm.dll+00872146 iqm::UserEvalPlugin::execute+00001314
+[113] 0x00007ff8dfd8229f                        D:\MATLAB\bin\win64\iqm.dll+00664223 iqm::Iqm::setupIqmFcnPtrs+00110911
+[114] 0x00007ff8dfd8e32d                        D:\MATLAB\bin\win64\iqm.dll+00713517 iqm::Iqm::setupIqmFcnPtrs+00160205
+[115] 0x00007ff8dfd4ea0f                        D:\MATLAB\bin\win64\iqm.dll+00453135 iqm::Iqm::create+00010543
+[116] 0x00007ff9034a9546                D:\MATLAB\bin\win64\libmwbridge.dll+00103750 ioReadLine+00000406
+[117] 0x00007ff9034a9375                D:\MATLAB\bin\win64\libmwbridge.dll+00103285 ioReadLine+00000165
+[118] 0x00007ff9034da070                D:\MATLAB\bin\win64\libmwbridge.dll+00303216 mnGetCommandLineBuffer+00000288
+[119] 0x00007ff9034da517                D:\MATLAB\bin\win64\libmwbridge.dll+00304407 mnParser+00000487
+[120] 0x00007ff8dfbcd19f                        D:\MATLAB\bin\win64\mcr.dll+00446879 mcr_initialize_main+00016975
+[121] 0x00007ff8dfb791de                        D:\MATLAB\bin\win64\mcr.dll+00102878 mcrFunctionSignature::set_signature+00080062
+[122] 0x00007ff8dfb963c2                        D:\MATLAB\bin\win64\mcr.dll+00222146 mwboost::archive::codecvt_null<wchar_t>::`default constructor closure'+00017266
+[123] 0x00007ff8dfdafe2a                        D:\MATLAB\bin\win64\iqm.dll+00851498 iqm::PackagedTaskPlugin::execute+00000074
+[124] 0x00007ff8dfd8229f                        D:\MATLAB\bin\win64\iqm.dll+00664223 iqm::Iqm::setupIqmFcnPtrs+00110911
+[125] 0x00007ff8dfd4f32a                        D:\MATLAB\bin\win64\iqm.dll+00455466 iqm::Iqm::create+00012874
+[126] 0x00007ff8dfd4f811                        D:\MATLAB\bin\win64\iqm.dll+00456721 iqm::Iqm::create+00014129
+[127] 0x00007ff8dfd4ec9d                        D:\MATLAB\bin\win64\iqm.dll+00453789 iqm::Iqm::create+00011197
+
+
+Program State:
+
+Most Recent Simulink Activity:
+ Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:33:01 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:33:00 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:33:00 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:32:59 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:32:58 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:32:58 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:32:57 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:32:57 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:32:56 2026
+		 Connections through Hierarchies : OK in editor 1 at Wed Jul 29 16:32:56 2026
+		
+
+
+This error was detected while a MEX-file was running. If the MEX-file
+is not an official MathWorks function, please examine its source code
+for errors. Please consult the External Interfaces Guide for information
+on debugging MEX-files.
+** This crash report has been saved to disk as C:\Users\ZENGRU~1\AppData\Local\Temp\matlab-mcp-core-server-1167613304\matlab-session-3929294685-773912152\matlab_crash_dump.80672-1 **
+
+
+	-------------------------------------------------------------
+	This segmentation violation occurred while executing the 
+	S-function 'shdlcosimxsi' in block 'vivado_cosim_block/dcot_4phase_ton_cmd_cosim_wrapper/S-Function'.
+	A common cause of this segmentation violation is an incorrect
+	input port direct feedthrough setting. Each input port of the
+	S-function that is read (accessed) in mdlOutputs and/or
+	mdlGetTimeOfNextVarHit must specify that it needs its input
+	signal in these routines by setting direct feedthrough for
+	these input ports.
+	Another cause can be incorrect memory accesses which occur
+	when your code accesses beyond the end of an array. For example
+	if you access input port 5 and in mdlInitializeSizes specify
+	that you only have 4 input ports.
+	To debug your C-MEX S-function, you can enable diagnostics
+	by compiling the S-function source with the -g flag, e.g.,
+	  mex -g sfunction_name.c
+	-------------------------------------------------------------
+
+
+MATLAB is exiting because of fatal error
+I6A_COSIM_SMOKE_MODEL=C:\Users\zengruize\Documents\design\work\design_i6a\verification\ton_code_only_vivado_cosim_i6a\generated\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx
+I6A_COSIM_SMOKE_STOP_S=5.0000000000000004e-06
+I6A_COSIM_SMOKE_MODEL=C:\Users\zengruize\Documents\design\work\design_i6a\verification\ton_code_only_vivado_cosim_i6a\generated\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx
+I6A_COSIM_SMOKE_STOP_S=5.0000000000000004e-06
+I6A_COSIM_SMOKE_MODEL=C:\Users\zengruize\Documents\design\work\design_i6a\verification\ton_code_only_vivado_cosim_i6a\generated\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx
+I6A_COSIM_SMOKE_STOP_S=5.0000000000000004e-06
+I6A_COSIM_SMOKE_MODEL=C:\Users\zengruize\Documents\design\work\design_i6a\verification\ton_code_only_vivado_cosim_i6a\generated\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx
+I6A_COSIM_SMOKE_STOP_S=5.0000000000000004e-06
+I6A_COSIM_Q_RISE_COUNT=[2 2 2 3]
+I6A_COSIM_UNKNOWN_COUNT=0
+I6A_COSIM_FINAL_TON=46
+I6A_COSIM_VOUT_FINAL_V=1.004092516
+I6A_VIVADO_COSIM_SMOKE_STATE=PASS

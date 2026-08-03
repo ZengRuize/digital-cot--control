@@ -1,6 +1,6 @@
 {
-  "model": "C:\\Users\\zengruize\\Documents\\design\\model\\four_phase_dcot_logic_native.slx",
-  "rtl_trace": "C:\\Users\\zengruize\\Documents\\design\\results\\rtl_equivalence_trace.csv",
+  "model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\model\\four_phase_dcot_logic_native.slx",
+  "rtl_trace": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\rtl_equivalence_trace.csv",
   "cycle_count": 12000,
   "logic_sample_s": 4.1666666666666668E-9,
   "registered_alignment": "native sample k+1 == RTL cycle k",

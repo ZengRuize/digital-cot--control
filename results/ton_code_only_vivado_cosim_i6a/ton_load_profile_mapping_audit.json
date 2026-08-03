@@ -1,0 +1,17 @@
+{
+  "schema_version": "i6a.load_profile_mapping_audit.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx",
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "mapping_helper_sha256": "0B0121942E954ACA6FBB878B405A8B1843DB9C6269D6CAB476442DA920B474FA",
+  "validation_script_sha256": "DCCCECFF803A171FBEA097664F9C4FE5158AD33528A149675C20B06AD2AB71BB",
+  "case_count": 18,
+  "up_case_count": 12,
+  "down_case_count": 6,
+  "clamp_order_failure_count": 0,
+  "endpoint_failure_count": 0,
+  "csv_sha256": "0EAEB49C5E23A131542226885F6018BE747C68C25624A62CD7DEB6DCF7F686CE",
+  "pass": true,
+  "generated_utc": "2026-08-01T06:32:45.137Z"
+}

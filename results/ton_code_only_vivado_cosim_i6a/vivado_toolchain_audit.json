@@ -1,0 +1,79 @@
+{
+  "schema_version": "i6a.vivado_toolchain.v1",
+  "matlab_version": "24.2.0.2740171 (R2024b) Update 1",
+  "matlab_release": "2024b",
+  "simulink": {
+    "name": "Simulink",
+    "version": "24.2",
+    "release": "(R2024b)"
+  },
+  "hdl_verifier": {
+    "name": "HDL Verifier",
+    "version": "24.2",
+    "release": "(R2024b)"
+  },
+  "os_query_status": 0,
+  "os_version": "Microsoft Windows [版本 10.0.26200.8246]",
+  "vivado_bin": "E:\\AMDDesignTools\\Vivado\\2023.1\\bin",
+  "vivado_executable": "E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\vivado.bat",
+  "xvlog_executable": "E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xvlog.bat",
+  "xelab_executable": "E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xelab.bat",
+  "xsim_executable": "E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xsim.bat",
+  "executable_exists": {
+    "vivado": true,
+    "xvlog": true,
+    "xelab": true,
+    "xsim": true
+  },
+  "vivado_query_status": 0,
+  "vivado_version": "2023.1",
+  "vivado_version_console": "\n****** Vivado v2023.1 (64-bit)\n  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023\n  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023\n  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023\n    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.\n    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.\n\nsource {C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\vivado\\query_version.tcl} -notrace\nI6A_VIVADO_VERSION=2023.1\nINFO: [Common 17-206] Exiting Vivado at Mon Aug  3 09:21:46 2026...\n",
+  "hdlsetuptoolpath_pass": true,
+  "hdlsetuptoolpath_message": "",
+  "cosim_wizard_path": "D:\\MATLAB\\toolbox\\edalink\\foundation\\hdllink\\cosimWizard.p",
+  "cosim_wizard_pass": true,
+  "vivadosimlib_load_pass": true,
+  "vivadosimlib_message": "",
+  "source_models": {
+    "native_path": "E:\\Desktop\\cot\\four_phase_dcot_adc_full_pi_ton_ctrl_vivado_simulink.slx",
+    "native_exists": true,
+    "native_sha256": "D62DD8F228B64469A72F692956812FAD286C86C62697DCBFD40A2F26F972CFCB",
+    "cosim_path": "E:\\Desktop\\cot\\four_phase_dcot_adc_full_pi_ton_ctrl_vivado_cosim.slx",
+    "cosim_exists": true,
+    "cosim_sha256": "4F15615E1BFED956A7329E396C4806353FCAE38CD6712285F08C709B02174EC2"
+  },
+  "forbidden_modelsim_timing_scale_factor": "0.99999984",
+  "forbidden_modelsim_timing_scale_factor_reused": false,
+  "environment": {
+    "schema_version": "i6a.vivado_environment.v1",
+    "architecture_before": "AMD64",
+    "architecture_after": "AMD64",
+    "processor_architew6432_after": "AMD64",
+    "vivado_bin": "E:\\AMDDesignTools\\Vivado\\2023.1\\bin",
+    "vivado_lib": "E:\\AMDDesignTools\\Vivado\\2023.1\\lib\\win64.o",
+    "executable_names": [
+      "xvlog",
+      "xelab",
+      "xsim"
+    ],
+    "executable_paths": [
+      "E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xvlog.bat",
+      "E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xelab.bat",
+      "E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xsim.bat"
+    ],
+    "self_test_status": [
+      0,
+      0,
+      0
+    ],
+    "self_test_output": [
+      "Vivado Simulator v2023.1\n",
+      "Vivado Simulator v2023.1\n",
+      "Vivado Simulator v2023.1\nCopyright 1986-2023 Xilinx, Inc. All Rights Reserved.\n"
+    ],
+    "pass": true
+  },
+  "pass": true,
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE"
+}

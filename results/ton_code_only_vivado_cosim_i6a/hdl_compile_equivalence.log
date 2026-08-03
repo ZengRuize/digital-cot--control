@@ -1,0 +1,20 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_state_5cycle.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_state_5cycle
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_average_current_4phase.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_average_current_4phase
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_control_4phase_pi.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_control_4phase_pi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_pulse_gen.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_pulse_gen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_ton_gen.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_ton_gen
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_ton_gen_cmd.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_ton_gen_cmd
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_pwm_latch.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_pwm_latch
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_4phase_top_pi_fixed_ref.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_4phase_top_pi_fixed_ref
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_4phase_ton_cmd_top.v" into library work
+INFO: [VRFC 10-311] analyzing module dcot_4phase_ton_cmd_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/tb_disabled_logic_equivalence.sv" into library work
+INFO: [VRFC 10-311] analyzing module tb_disabled_logic_equivalence

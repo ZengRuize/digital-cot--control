@@ -1,0 +1,41 @@
+{
+  "schema_version": "i6a.full_regression.v1",
+  "stage": "initial",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "command": "pwsh -NoProfile -File .\\verification\\run_full_regression.ps1",
+  "project_root": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a",
+  "branch": "research/ton-code-only-vivado-cosim-i6a",
+  "head": "38d36a2ebe9d468a30531f18180d48c014ea3b8c",
+  "started_utc": "2026-07-29T18:48:53.6018719+00:00",
+  "finished_utc": "2026-07-29T18:56:43.9280839+00:00",
+  "exit_code": 0,
+  "FULL_REGRESSION_PASS": 1,
+  "metrics": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 0.0,
+    "NATIVE_RTL_UNKNOWN_COUNT": 0.0,
+    "JOINT_COSIM_TOTAL_MISMATCH": 0.0,
+    "JOINT_COSIM_UNKNOWN_COUNT": 0.0,
+    "AB_Q_MISMATCH": 0.0,
+    "AB_MAX_DV_MV": 0.0,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0.0,
+    "FULL_REGRESSION_PASS": 1.0,
+    "AB_INTERNAL_MISMATCH": 0.0,
+    "AB_MAX_DI_A": 0.0
+  },
+  "expected": {
+    "NATIVE_RTL_TOTAL_MISMATCH": 0,
+    "NATIVE_RTL_UNKNOWN_COUNT": 0,
+    "JOINT_COSIM_TOTAL_MISMATCH": 0,
+    "JOINT_COSIM_UNKNOWN_COUNT": 0,
+    "AB_Q_MISMATCH": 0,
+    "AB_INTERNAL_MISMATCH": 0,
+    "AB_MAX_DV_MV": 0,
+    "AB_MAX_DI_A": 0,
+    "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+    "FULL_REGRESSION_PASS": 1
+  },
+  "log_path": "results/ton_code_only_vivado_cosim_i6a/logs/initial_full_regression_20260729T184853597Z.log",
+  "log_sha256": "2676b4e52c2c060c8b8d6850361c26ff8ef2622c6d824538a52e4a9e0a1f941f",
+  "pass": true
+}

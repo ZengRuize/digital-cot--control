@@ -1,6 +1,6 @@
 {
-  "native_model": "C:\\Users\\zengruize\\Documents\\design\\model\\four_phase_dcot_native_bittrue.slx",
-  "rtl_model": "C:\\Users\\zengruize\\Documents\\design\\model\\four_phase_dcot_rtl_cosim.slx",
+  "native_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\model\\four_phase_dcot_native_bittrue.slx",
+  "rtl_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\model\\four_phase_dcot_rtl_cosim.slx",
   "native_forbidden_block_count": 0,
   "rtl_forbidden_block_count": 0,
   "rtl_hdl_cosimulation_block_count": 1,

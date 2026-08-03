@@ -1,0 +1,30 @@
+#-----------------------------------------------------------
+# xsim v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Wed Jul 29 15:26:41 2026
+# Process ID: 86536
+# Current directory: C:/Users/zengruize/Documents/design/work/design_i6a/results/ton_code_only_vivado_cosim_i6a/case_bank/xsim_disabled_logic_C11650BCD7E41797
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_disabled_logic_equivalence_sim/xsim_script.tcl}
+# Log file: C:/Users/zengruize/Documents/design/work/design_i6a/results/ton_code_only_vivado_cosim_i6a/case_bank/xsim_disabled_logic_C11650BCD7E41797/xsim.log
+# Journal file: C:/Users/zengruize/Documents/design/work/design_i6a/results/ton_code_only_vivado_cosim_i6a/case_bank/xsim_disabled_logic_C11650BCD7E41797\xsim.jou
+# Running On: ZRZdashuaibi, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 17024 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_disabled_logic_equivalence_sim/xsim_script.tcl
+# xsim {tb_disabled_logic_equivalence_sim} -autoloadwcfg -runall
+Time resolution is 1 fs
+run -all
+TOTAL_MISMATCH=0
+UNKNOWN_COUNT=0
+FIRST_DIVERGENCE=NONE
+CHECKED_CYCLES=12001
+SET_EVENT_COUNT=430
+TON_RESET_EVENT_COUNT=213
+OCP_EVENT_COUNT=8
+ACCEPTED_SET_BOUNDARY_COUNT=430
+BLOCKED_SET_COUNT=0
+DISABLED_LOGIC_EQUIVALENCE_PASS=1
+$finish called at time : 50035418661 fs : File "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/tb_disabled_logic_equivalence.sv" Line 364
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Jul 29 15:26:43 2026...

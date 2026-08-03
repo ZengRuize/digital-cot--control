@@ -1,0 +1,134 @@
+{
+  "schema_version": "i6a.xsim_unit.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "content_key": "2BA57EA772EDD601",
+  "top_level": "tb_ton_cmd_equivalence",
+  "vivado_bin": "E:\\AMDDesignTools\\Vivado\\2023.1\\bin",
+  "logic_clock_hz": 2.4E+8,
+  "baseline_actual_q_high_ticks": 46,
+  "minimum_q_low_ticks": 21,
+  "ton_codebook": [
+    28,
+    32,
+    36,
+    40,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54
+  ],
+  "compile_status": 0,
+  "elaborate_status": 0,
+  "simulate_status": 0,
+  "source_files": [
+    "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\rtl\\dcot_ton_gen_cmd.v",
+    "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\rtl\\dcot_pwm_latch.v",
+    "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\rtl\\tb_ton_cmd_equivalence.sv"
+  ],
+  "source_sha256": [
+    "BFE402713D7F221BEC3DA611B4A78FA1F0D6CAE0729546A1D005DD008D21C0EA",
+    "3167B47FCC613AE8C89D2D5EF57434C6C0A966A76F17ACDF2E2A8A18EB0B68F5",
+    "D3D5E2C80A06C3EBF2FEFD5EA75DD3EE8051694AC017B11CC161E1CD9D137A8A"
+  ],
+  "command": {
+    "compile_status": 0,
+    "compile_command": "cd /d \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\xsim_unit_2BA57EA772EDD601\" && call \"E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xvlog.bat\" --sv \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\rtl\\dcot_ton_gen_cmd.v\" \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\rtl\\dcot_pwm_latch.v\" \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\rtl\\tb_ton_cmd_equivalence.sv\"",
+    "elaborate_status": 0,
+    "elaborate_command": "cd /d \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\xsim_unit_2BA57EA772EDD601\" && call \"E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xelab.bat\" tb_ton_cmd_equivalence -s tb_ton_cmd_equivalence_sim",
+    "simulate_status": 0,
+    "simulate_command": "cd /d \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\xsim_unit_2BA57EA772EDD601\" && call \"E:\\AMDDesignTools\\Vivado\\2023.1\\bin\\xsim.bat\" tb_ton_cmd_equivalence_sim -runall"
+  },
+  "metrics": {
+    "normal_pulse_count": 268,
+    "ocp_truncated_count": 1,
+    "reset_truncated_count": 1,
+    "normal_pulse_width_mismatch": 0,
+    "midpulse_retiming_count": 0,
+    "latch_boundary_error": 0,
+    "clip_error": 0,
+    "ocp_priority_violation": 0,
+    "minimum_q_low_violation": 0,
+    "set_reset_priority_violation": 0,
+    "unexpected_truncation_count": 0,
+    "unknown_count": 0,
+    "coverage_error": 0,
+    "first_failure_tick": -1,
+    "first_failure_code": 0,
+    "normal_pulses_nq_28": 26,
+    "normal_pulses_nq_32": 22,
+    "normal_pulses_nq_36": 20,
+    "normal_pulses_nq_40": 21,
+    "normal_pulses_nq_44": 20,
+    "normal_pulses_nq_46": 24,
+    "normal_pulses_nq_48": 21,
+    "normal_pulses_nq_50": 20,
+    "normal_pulses_nq_52": 20,
+    "normal_pulses_nq_54": 74
+  },
+  "candidate_coverage": [
+    {
+      "ton_nq": 28,
+      "normal_pulse_count": 26,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 32,
+      "normal_pulse_count": 22,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 36,
+      "normal_pulse_count": 20,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 40,
+      "normal_pulse_count": 21,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 44,
+      "normal_pulse_count": 20,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 46,
+      "normal_pulse_count": 24,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 48,
+      "normal_pulse_count": 21,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 50,
+      "normal_pulse_count": 20,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 52,
+      "normal_pulse_count": 20,
+      "at_least_20": true
+    },
+    {
+      "ton_nq": 54,
+      "normal_pulse_count": 74,
+      "at_least_20": true
+    }
+  ],
+  "normative_outputs": [
+    "hdl_compile.log",
+    "hdl_elaborate.log",
+    "xsim_unit.log",
+    "xsim_unit_metrics.csv",
+    "xsim_unit_pulses.csv",
+    "xsim_unit_summary.json"
+  ],
+  "pulse_trace_rows": 269,
+  "pulse_trace_sha256": "642B9BB0226282BA08D1B567560E13F0EAF7314E33852B46CC7E2CC3DE8A53C0",
+  "pass": true
+}

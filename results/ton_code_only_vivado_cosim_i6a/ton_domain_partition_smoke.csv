@@ -1,0 +1,2 @@
+state_id,domain,baseline_actual_safe,robust_safe_ton_count,robust_safe_ton_codes,fallback_required
+STATE_T100_050_R100_L100_S0_B1,ABSTAIN_REQUIRED,1,0,,1

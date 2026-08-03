@@ -1,0 +1,128 @@
+{
+  "schema_version": "i6a.ton_code_only_vivado_summary.v1",
+  "execution_status": "PASS",
+  "TON_CODE_ONLY_VIVADO_AI_READINESS": "PASS",
+  "branch": "research/ton-code-only-vivado-cosim-i6a",
+  "base_commit": "38d36a2ebe9d468a30531f18180d48c014ea3b8c",
+  "smoke": false,
+  "stages": [
+    {
+      "stage": "A0",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\protected_tree_audit.json"
+    },
+    {
+      "stage": "A1",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\vivado_toolchain_audit.json"
+    },
+    {
+      "stage": "A2",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\initial_full_regression.json"
+    },
+    {
+      "stage": "B",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\xsim_unit_summary.json"
+    },
+    {
+      "stage": "C",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\xsim_logic_equivalence.json"
+    },
+    {
+      "stage": "D",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\closed_loop_build_manifest.json"
+    },
+    {
+      "stage": "E",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\disabled_closed_loop_equivalence.json"
+    },
+    {
+      "stage": "F",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_static_model_summary.json"
+    },
+    {
+      "stage": "G-H",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_transient_matrix_summary.json"
+    },
+    {
+      "stage": "I",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_safety_closure.json"
+    },
+    {
+      "stage": "J",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_policy_baselines.json"
+    },
+    {
+      "stage": "K",
+      "status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_dataset_readiness.json"
+    }
+  ],
+  "static_scientific_status": "MODEL_FAIL",
+  "safety_closure_state": "PASS",
+  "policy_baselines_state": "PASS",
+  "dataset_readiness_state": "PASS",
+  "false_safe_count": 0,
+  "action_induced_failure_count": 0,
+  "controllable_empty_safe_mask_count": 0,
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "train_ood_count": 0,
+  "final_full_regression": {
+    "schema_version": "i6a.full_regression.v1",
+    "stage": "final",
+    "execution_status": "PASS",
+    "first_execution_failure": "NONE",
+    "command": "pwsh -NoProfile -File .\\verification\\run_full_regression.ps1",
+    "project_root": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a",
+    "temp_root": "E:\\Temp\\zengruize",
+    "branch": "research/ton-code-only-vivado-cosim-i6a",
+    "head": "38d36a2ebe9d468a30531f18180d48c014ea3b8c",
+    "started_utc": "2026-08-03T01:24:02.8228153+00:00",
+    "finished_utc": "2026-08-03T01:36:26.9051204+00:00",
+    "exit_code": 0,
+    "FULL_REGRESSION_PASS": 1,
+    "metrics": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+      "FULL_REGRESSION_PASS": 1,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DI_A": 0
+    },
+    "expected": {
+      "NATIVE_RTL_TOTAL_MISMATCH": 0,
+      "NATIVE_RTL_UNKNOWN_COUNT": 0,
+      "JOINT_COSIM_TOTAL_MISMATCH": 0,
+      "JOINT_COSIM_UNKNOWN_COUNT": 0,
+      "AB_Q_MISMATCH": 0,
+      "AB_INTERNAL_MISMATCH": 0,
+      "AB_MAX_DV_MV": 0,
+      "AB_MAX_DI_A": 0,
+      "FINAL_MODEL_AUDIT_PARAMETER_MISMATCH": 0,
+      "FULL_REGRESSION_PASS": 1
+    },
+    "log_path": "results/ton_code_only_vivado_cosim_i6a/logs/final_full_regression_20260803T012402817Z.log",
+    "log_sha256": "351cbe78b69eb998d6b9467762f3e579bf2ab0a545ba91ea077a3751d330a99c",
+    "pass": true,
+    "wrapper_command": "pwsh -NoProfile -File \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\run_full_regression_i6a.ps1\" -Stage final -ProjectRoot \"C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\"",
+    "wrapper_exit_code": 0,
+    "wrapper_output_tail": " have been resolved. \nset compcmd [project compileall -n] \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_state_5cycle.v \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_average_current_4phase.v \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_control_4phase.v \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_pulse_gen.v \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_ton_gen.v \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_pwm_latch.v \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_4phase_top.v \n# vlog -work work -vopt -stats=none C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_4phase_cosim_wrapper.v \n# Close project \nproject close \n# reading modelsim.ini \n# Compile all files and report error \nif [catch {eval $compcmd}] { \n    exit -code 1 \n} \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_state_5cycle \n#  \n# Top level modules: \n# \tdcot_state_5cycle \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_average_current_4phase \n#  \n# Top level modules: \n# \tdcot_average_current_4phase \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_control_4phase \n#  \n# Top level modules: \n# \tdcot_control_4phase \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_pulse_gen \n#  \n# Top level modules: \n# \tdcot_pulse_gen \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_ton_gen \n#  \n# Top level modules: \n# \tdcot_ton_gen \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_pwm_latch \n#  \n# Top level modules: \n# \tdcot_pwm_latch \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_4phase_top \n#  \n# Top level modules: \n# \tdcot_4phase_top \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_4phase_cosim_wrapper \n#  \n# Top level modules: \n# \tdcot_4phase_cosim_wrapper \n#  \n# <EOF> \n[\b����: Unsupported version of HDL simulator '10.6'.  See <a href=\"matlab:helpview('hdlverifier', 'ThirdPartyReqs');\">product requirements</a>. Will attempt to continue\nlaunching HDL simulator.]\b \n[\b> λ�ã�hdlsim\nλ��: hdlsim\nλ��: vsim (�� 110 ��)\nλ��: launch_modelsim_cosim_batch (�� 21 ��)\nλ��: run_closed_loop_ab>runOneModel (�� 98 ��)\nλ��: run_closed_loop_ab (�� 23 ��)]\b \nDCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks\nNATIVE_CLOSED_LOOP_PASS=1\nRTL_CLOSED_LOOP_PASS=1\nAB_MAX_DV_MV=0\nAB_Q_MISMATCH=0\nCLOSED_LOOP_AB_PASS=1\n\nSimulink Agentic Toolkit - Installation Check\n===============================================\n\nPrerequisites\n  ? MATLAB 24.2.0.2740171 (R2024b) Update 1\n  ? Simulink installed and licensed\n\nMATLAB Environment\n  ? All 7 tool entry points on path\n  ? Package resolution correct (+sage, +mbd inside SATK)\n\nMCP Server\n  ? matlab-mcp-core-server.exe found: C:\\Users\\zengruize\\.matlab\\agentic-toolkits\\bin\\matlab-mcp-core-server.exe\n\nMCP Connectivity\n  ? shareMATLABSession available (MATLAB-side MCP components installed)\n  ? MATLAB connector running (port 31517)\n\n===============================================\nResult: PASS\n\nFINAL_MODEL_AUDIT_FORBIDDEN_NATIVE=0\nFINAL_MODEL_AUDIT_FORBIDDEN_RTL=0\nFINAL_MODEL_AUDIT_PARAMETER_MISMATCH=0\nFINAL_MODEL_AUDIT_PASS=1\nSHA256_MANIFEST=C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\equivalence\\SHA256SUMS.txt\nSHA256_FILE_COUNT=70\nFULL_REGRESSION_PASS=1\nI6A_FINAL_FULL_REGRESSION_PASS=1\n"
+  },
+  "runtime_s": 905.2295015,
+  "generated_utc": "2026-08-03T01:36:27.531Z",
+  "pass": true
+}

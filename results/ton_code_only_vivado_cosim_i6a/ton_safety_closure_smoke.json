@@ -1,0 +1,82 @@
+{
+  "schema_version": "i6a.ton_safety_closure.v2",
+  "validation_script_sha256": "66C997594ED55EB5CD17FC45E32BF34EF815D44FA68E7D6637D315B823497861",
+  "config_sha256": "4A664640D6F42FEC2C0A167F832D0B9152CB0C922C82A4A68CB56F3596C38795",
+  "input_matrix_sha256": "13F4BF42559D2382A8F6479B361B0B0BE466090CA36F39151EAA404B80059FF6",
+  "input_matrix_summary_sha256": "A07A069E20C2D950B471060854BDE1A93F1CDCC75C08B469DAA14E08935F49CA",
+  "execution_status": "PASS",
+  "safety_closure_state": "PASS",
+  "calibration_transition_groups": [
+    "T020_080",
+    "T100_050"
+  ],
+  "residual_ucb_grouping": "direction_x_ton_nq_cmd",
+  "calibration_directions": [
+    "DOWN"
+  ],
+  "evaluation_outcomes_used_for_ucb_selection": false,
+  "ucb_can_only_remove_candidates": true,
+  "pair_count": 3,
+  "state_count": 1,
+  "controllable_state_count": 0,
+  "abstain_required_state_count": 1,
+  "false_safe_count": 0,
+  "action_induced_posthoc_failure_count": 0,
+  "unsafe_recall": 1,
+  "safety_precision": 1,
+  "controllable_empty_safe_mask_count": 0,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "interface_bypass_count": 0,
+  "residual_ucb": [
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 28,
+      "calibration_count": 1,
+      "residual_min_A": -6.2327919936153009,
+      "residual_max_A": -6.2327919936153009,
+      "residual_ucb_A": 0,
+      "quantile_order": 1
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 46,
+      "calibration_count": 1,
+      "residual_min_A": -8.9709934776144067,
+      "residual_max_A": -8.9709934776144067,
+      "residual_ucb_A": 0,
+      "quantile_order": 1
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 54,
+      "calibration_count": 1,
+      "residual_min_A": -9.04647959621612,
+      "residual_max_A": -9.04647959621612,
+      "residual_ucb_A": 0,
+      "quantile_order": 1
+    }
+  ],
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "artifacts": {
+    "mask_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_robust_safe_mask_smoke.csv",
+      "sha256": "6D6DC3E65301551CB4A733540A4DB4C356076694B4DBFF41C207DEBEE6C039DF",
+      "bytes": 2960
+    },
+    "domain_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_domain_partition_smoke.csv",
+      "sha256": "DBEBD6BA38977307BFC2FBC450BC97EC9537F3245BAB0F79C9001C62F3476FC0",
+      "bytes": 156
+    },
+    "ucb_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_safety_residual_ucb_smoke.csv",
+      "sha256": "46DBF518F52EBB33166AE3E876E90FAF17F676F6203B9469C784A06EE8DC5779",
+      "bytes": 251
+    }
+  },
+  "generated_utc": "2026-08-01T14:06:00.695Z",
+  "pass": true
+}

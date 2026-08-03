@@ -1,0 +1,22 @@
+{
+  "schema_version": "i6a.combined_clock_timebase.v1",
+  "logic_clock_hz": 2.4E+8,
+  "logic_period_s": 4.1666666666666668E-9,
+  "ctrl_period_fs_requested": 4.1666666666666665E+6,
+  "ctrl_period_fs_programmed": 4.166666E+6,
+  "ctrl_period_error_fs": -0.66666666651144624,
+  "adc_clock_hz": 1.0E+8,
+  "adc_period_fs_requested": 1.0E+7,
+  "adc_period_fs_programmed": 1.0E+7,
+  "adc_period_error_fs": 0,
+  "auto_time_scale": false,
+  "time_scale": [
+    1,
+    "s"
+  ],
+  "timing_scale_factor": "1",
+  "power_sample_s": 2E-9,
+  "maximum_solver_step_s": 2E-9,
+  "forbidden_timing_scale_factor_absent": true,
+  "pass": true
+}

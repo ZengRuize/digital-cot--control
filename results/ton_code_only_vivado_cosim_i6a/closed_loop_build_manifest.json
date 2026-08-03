@@ -1,0 +1,65 @@
+{
+  "schema_version": "i6a.closed_loop_build.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "source_model": "E:\\Desktop\\cot\\four_phase_dcot_adc_full_pi_ton_ctrl_vivado_cosim.slx",
+  "source_model_sha256": "4F15615E1BFED956A7329E396C4806353FCAE38CD6712285F08C709B02174EC2",
+  "combined_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\vivado_combined_cosim_block.slx",
+  "combined_model_sha256": "473A68A20D8D654C5A9A05641696437985E0696D28347CF281A0792600B3D711",
+  "init_adc_sha256": "737ADE3ADF87DD519BC6FB5F6EDE0B03902CF4B5CD9D4339AD8DD9714AB34601",
+  "init_plant_sha256": "81E42D654F9C37044ED27D83295E0329FE14843E968FF0975CAA6CB391183454",
+  "combined_content_key": "5CB6DE33021C8BC2",
+  "xsim_path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\combined_wizard_work\\wizard_5CB6DE33021C8BC2\\hdlverifier_wizard_project\\wizprj.sim\\sim_1\\behav\\xsim",
+  "build_key": "AC3AB4C71C22624F",
+  "staging_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\closed_loop_build_AC3AB4C71C22624F\\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx",
+  "target_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx",
+  "target_model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "structural_audit": {
+    "schema_version": "i6a.closed_loop_structure.v1",
+    "model_reference_count": 1,
+    "model_reference_name": "vivado_combined_cosim_block",
+    "root_hdl_cosim_count": 0,
+    "input_names": [
+      "ton_override_enable",
+      "ton_nq_cmd"
+    ],
+    "input_types": [
+      "boolean",
+      "uint8"
+    ],
+    "input_interpolate": [
+      "off",
+      "off"
+    ],
+    "model_reference_input_count": 8,
+    "model_reference_output_count": 38,
+    "model_reference_input_connected": true,
+    "model_reference_output_connected": true,
+    "logged_reference_output_count": 38,
+    "plant_logged_signal_names": [
+      "vout",
+      "il1",
+      "il2",
+      "il3",
+      "il4",
+      "load_cmd"
+    ],
+    "plant_logged_signal_enabled": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "logic_sample_s": 4.1666666666666668E-9,
+    "maximum_solver_step_s": 2E-9,
+    "combined_model_sha256": "473A68A20D8D654C5A9A05641696437985E0696D28347CF281A0792600B3D711",
+    "combined_content_key": "5CB6DE33021C8BC2",
+    "forbidden_block_count": 0,
+    "forbidden_blocks": [],
+    "forbidden_timescale_absent": true,
+    "pass": true
+  },
+  "pass": true
+}

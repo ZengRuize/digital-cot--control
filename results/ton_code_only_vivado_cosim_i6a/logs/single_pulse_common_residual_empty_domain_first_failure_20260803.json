@@ -1,0 +1,36 @@
+{
+  "schema_version": "i6a.single_pulse_common_residual_failure.v1",
+  "generated_utc": "2026-08-03T01:18:53.250Z",
+  "execution_status": "PASS",
+  "scientific_status": "MODEL_FAIL",
+  "first_scientific_failure": "TON_DATASET_CONTROLLABLE_STATE_COUNT",
+  "source_safety_summary_sha256": "C2E13B0B7F0A68EF15E7462BE5AF7B546665B58ECA2CC1D79E2B6119F5153453",
+  "source_safe_mask_sha256": "88AEEF3DFB6EBA813E494CD8B1CDACA09A6AFE133EA4573C80ABF2CF8A52D1FB",
+  "source_domain_partition_sha256": "11AC55D48AA8EB2F06BA55C63917E88A0C2312D207B272D933F68D0FB09BC01F",
+  "source_residual_ucb_sha256": "4FCDEB764724EC70982C47D6AE662EF5102061BF12978A7B13A13F91B08809FA",
+  "controllable_state_count": 63,
+  "required_controllable_state_count": 120,
+  "false_safe_count": 0,
+  "domain_by_transition": {
+    "T010_020_controllable": 9,
+    "T020_080_controllable": 0,
+    "T021_030_controllable": 0,
+    "T050_100_baseline_unsafe": 42,
+    "T080_020_controllable": 42,
+    "T100_050_controllable": 12
+  },
+  "diagnosis": "A Ton-code-only UCB absorbed the full common closed-loop transient residual relative to the required single-pulse formula. Applying that common residual again to every candidate made the offline safe mask unnecessarily empty.",
+  "corrective_model": "required single-pulse formula plus the same-state measured NQ46 baseline residual, followed by direction-by-code calibration-only one-sided UCB",
+  "offline_diagnostic_prediction": {
+    "controllable_state_count": 126,
+    "false_safe_count": 0,
+    "states_with_at_least_two_safe_codes": 126
+  },
+  "baseline_reference_is_online_feature": false,
+  "evaluation_outcomes_used_for_ucb_selection": false,
+  "projected_peak_limit_A": 34.5,
+  "threshold_relaxed": false,
+  "model_or_rtl_changed": false,
+  "q_high_ticks": 46,
+  "minimum_q_low_ticks": 21
+}

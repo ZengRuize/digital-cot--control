@@ -1,0 +1,98 @@
+      Verilog Instance: {/dcot_4p_adc_fixed_ref}
+
+        In: {ctrl_clk}                     Verilog
+
+        In: {adc_clk_p}                    Verilog
+
+        In: {rst}                          Verilog
+
+        In: {V_FB_raw[13:0]}               Verilog
+
+        In: {iL1_raw[13:0]}                Verilog
+
+        In: {iL2_raw[13:0]}                Verilog
+
+        In: {iL3_raw[13:0]}                Verilog
+
+        In: {iL4_raw[13:0]}                Verilog
+
+        In: {ton_override_enable}          Verilog
+
+        In: {ton_nq_cmd[7:0]}              Verilog
+
+       Out: {Q1}                           Verilog
+
+       Out: {Q2}                           Verilog
+
+       Out: {Q3}                           Verilog
+
+       Out: {Q4}                           Verilog
+
+       Out: {iave_mon[13:0]}               Verilog
+
+       Out: {state_mon[2:0]}               Verilog
+
+       Out: {accumulator_mon[22:0]}        Verilog
+
+       Out: {vtr_bus_mon[3:0]}             Verilog
+
+       Out: {set_bus_mon[3:0]}             Verilog
+
+       Out: {ton_reset_bus_mon[3:0]}       Verilog
+
+       Out: {ocp_bus_mon[3:0]}             Verilog
+
+       Out: {pwm_reset_bus_mon[3:0]}       Verilog
+
+       Out: {ton_cmd_clipped_mon[7:0]}     Verilog
+
+       Out: {ton_latched1_mon[7:0]}        Verilog
+
+       Out: {ton_latched2_mon[7:0]}        Verilog
+
+       Out: {ton_latched3_mon[7:0]}        Verilog
+
+       Out: {ton_latched4_mon[7:0]}        Verilog
+
+       Out: {ton_counter1_mon[15:0]}       Verilog
+
+       Out: {ton_counter2_mon[15:0]}       Verilog
+
+       Out: {ton_counter3_mon[15:0]}       Verilog
+
+       Out: {ton_counter4_mon[15:0]}       Verilog
+
+       Out: {off_counter1_mon[15:0]}       Verilog
+
+       Out: {off_counter2_mon[15:0]}       Verilog
+
+       Out: {off_counter3_mon[15:0]}       Verilog
+
+       Out: {off_counter4_mon[15:0]}       Verilog
+
+       Out: {pi_integral_mon[23:0]}        Verilog
+
+       Out: {pi_error_mon[10:0]}           Verilog
+
+       Out: {pi_iramp_mon[16:0]}           Verilog
+
+       Out: {adc_clk2299_bus_mon[2:0]}     Verilog
+
+       Out: {adc_sample_valid_bus_mon[2:0]} Verilog
+
+       Out: {adc_update_mon}               Verilog
+
+       Out: {adc_ready_mon}                Verilog
+
+       Out: {adc_vfb_mon[13:0]}            Verilog
+
+       Out: {adc_il1_mon[13:0]}            Verilog
+
+       Out: {adc_il2_mon[13:0]}            Verilog
+
+       Out: {adc_il3_mon[13:0]}            Verilog
+
+       Out: {adc_il4_mon[13:0]}            Verilog
+
+       Out: {adc_aux_mon[13:0]}            Verilog
+

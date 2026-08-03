@@ -1,0 +1,19 @@
+{
+  "schema_version": "i6a.case_migration_summary.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "source_run_key": "c672d5427a100b43603d6b045e13060ed5fe6f8a6db54555fe625438ce1cf19f",
+  "destination_run_key": "7dd0d575f95158ed61158fe28fe6d8e9f8e64edea7b7c14d4652cd932b1bcbdc",
+  "source_case_count": 1960,
+  "matched_source_count": 1960,
+  "migrated_case_count": 1960,
+  "non_equivalent_count": 0,
+  "invalid_source_count": 0,
+  "pass": true,
+  "source_case_directory": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\transient_c672d5427a100b43\\cases",
+  "destination_case_directory": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\transient_7dd0d575f95158ed\\cases",
+  "mapping_equivalence_method": "EXACT_CURRENT_LOAD_VARIABLES_AND_MODEL_IDENTITY_V2",
+  "manifest_csv": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_case_migration_manifest.csv",
+  "manifest_csv_sha256": "6C0BB76CD37C29EAB84C49E93F6A804B7D43E38A7A12E3EDFBA61322D8A1ABD2",
+  "generated_utc": "2026-08-01T13:01:34.221Z"
+}

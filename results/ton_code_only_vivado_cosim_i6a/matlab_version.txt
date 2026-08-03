@@ -1,0 +1,4 @@
+MATLAB: 24.2.0.2740171 (R2024b) Update 1 (2024b)
+Simulink: 24.2
+HDL Verifier: 24.2
+OS: Microsoft Windows [版本 10.0.26200.8246]

@@ -1,0 +1,48 @@
+{
+  "schema_version": "i6a.fixed_reference_closed_loop_build.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "dynamic_plant_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx",
+  "dynamic_plant_model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "fixed_reference_block": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\vivado_fixed_reference_cosim_block.slx",
+  "fixed_reference_block_sha256": "BFE195BB8EA3111E324282612B24DC62A5A99BACE8BC66E528278ECF85FEB7FC",
+  "fixed_reference_content_key": "CFB40A71CF10A413",
+  "init_adc_sha256": "737ADE3ADF87DD519BC6FB5F6EDE0B03902CF4B5CD9D4339AD8DD9714AB34601",
+  "init_plant_sha256": "81E42D654F9C37044ED27D83295E0329FE14843E968FF0975CAA6CB391183454",
+  "xsim_path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\fixed_ref_wiz\\w_CFB40A71CF10A413\\hdlverifier_wizard_project\\wizprj.sim\\sim_1\\behav\\xsim",
+  "build_key": "14F4994881AE8BF1",
+  "staging_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\fixed_reference_closed_loop_build_14F4994881AE8BF1\\four_phase_dcot_fixed_ref_vivado_cosim_i6a.slx",
+  "target_model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\four_phase_dcot_fixed_ref_vivado_cosim_i6a.slx",
+  "target_model_sha256": "13558977C1C2B9CE1B9AD4BD24A0C10416EB05948A3D126255117FD8748B0276",
+  "structural_audit": {
+    "schema_version": "i6a.fixed_reference_closed_loop_structure.v1",
+    "model_reference_count": 1,
+    "model_reference_name": "vivado_fixed_reference_cosim_block",
+    "input_names": [
+      "ton_override_enable",
+      "ton_nq_cmd"
+    ],
+    "input_types": [
+      "boolean",
+      "uint8"
+    ],
+    "input_interpolate": [
+      "off",
+      "off"
+    ],
+    "model_reference_input_count": 8,
+    "model_reference_output_count": 38,
+    "model_reference_input_connected": true,
+    "model_reference_output_connected": true,
+    "logged_reference_output_count": 38,
+    "logic_sample_s": 4.1666666666666668E-9,
+    "maximum_solver_step_s": 2E-9,
+    "fixed_reference_block_sha256": "BFE195BB8EA3111E324282612B24DC62A5A99BACE8BC66E528278ECF85FEB7FC",
+    "fixed_reference_content_key": "CFB40A71CF10A413",
+    "forbidden_block_count": 0,
+    "forbidden_blocks": [],
+    "forbidden_timescale_absent": true,
+    "pass": true
+  },
+  "pass": true
+}

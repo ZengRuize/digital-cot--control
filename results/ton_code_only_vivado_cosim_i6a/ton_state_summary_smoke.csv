@@ -1,0 +1,2 @@
+state_id,group_id,transition_group,split,direction_code,operating_mode_code,causal_load_estimate_A,Vout_error_counts,iave_counts,phase_current_max_A,phase_current_min_A,current_imbalance_A,Q_pattern,Q_age_min_ticks,Q_age_max_ticks,Q_age_mean_ticks,trigger_feature_quality_pass,domain,safe_ton_count,best_label_available,best_ton_label,best_objective_score
+STATE_T010_020_R050_L010_S0_B1,L010_S0_B1__T010_020,T010_020,TRAIN,1,1,2.62254154439991,-106,202,2.6116866386022,9.94621925501622e-05,2.61158717640965,0,302,6112,4459.5,1,CONTROLLABLE_DOMAIN,3,1,54,1.29231439210691

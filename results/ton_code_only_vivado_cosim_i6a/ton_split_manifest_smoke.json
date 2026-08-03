@@ -1,0 +1,23 @@
+{
+  "schema_version": "i6a.ton_split_manifest.v1",
+  "group_definition": "snapshot_case_id + transition_id",
+  "train_transition_groups": [
+    "T010_020"
+  ],
+  "test_transition_groups": [],
+  "ood_transition_groups": [],
+  "state_split_counts": {
+    "TRAIN": 1,
+    "TEST_HELD_OUT": 0,
+    "OOD": 0
+  },
+  "pair_split_counts": {
+    "TRAIN": 3,
+    "TEST_HELD_OUT": 0,
+    "OOD": 0
+  },
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "train_ood_count": 0,
+  "generated_utc": "2026-07-29T19:14:07.341Z"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": "i6a.resumable_matrix_runner.v1",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "RESUMABLE_MATRIX_RUNNER_FAIL",
+  "legacy_run_key": "",
+  "destination_run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+  "maximum_attempts": 24,
+  "maximum_no_progress_attempts": 3,
+  "attempts": [
+    {
+      "attempt": 1,
+      "destination_run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+      "completed_before": 0,
+      "completed_after": 748,
+      "matlab_exit_code": 3,
+      "access_violation": false,
+      "stdout_log": "results/ton_code_only_vivado_cosim_i6a/logs/formal_resume_20260801T133114467Z_attempt_01_stdout.log",
+      "stderr_log": "results/ton_code_only_vivado_cosim_i6a/logs/formal_resume_20260801T133114467Z_attempt_01_stderr.log"
+    },
+    {
+      "attempt": 2,
+      "destination_run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+      "completed_before": 748,
+      "completed_after": 1491,
+      "matlab_exit_code": 3,
+      "access_violation": false,
+      "stdout_log": "results/ton_code_only_vivado_cosim_i6a/logs/formal_resume_20260801T133114467Z_attempt_02_stdout.log",
+      "stderr_log": "results/ton_code_only_vivado_cosim_i6a/logs/formal_resume_20260801T133114467Z_attempt_02_stderr.log"
+    },
+    {
+      "attempt": 3,
+      "destination_run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+      "completed_before": 1491,
+      "completed_after": 1960,
+      "matlab_exit_code": 0,
+      "access_violation": false,
+      "stdout_log": "results/ton_code_only_vivado_cosim_i6a/logs/formal_resume_20260801T133114467Z_attempt_03_stdout.log",
+      "stderr_log": "results/ton_code_only_vivado_cosim_i6a/logs/formal_resume_20260801T133114467Z_attempt_03_stderr.log"
+    }
+  ],
+  "detail": "Ordered post-matrix validation exited with code 1.",
+  "exit_code": 1,
+  "started_utc": "2026-08-01T13:31:14.4724946+00:00",
+  "finished_utc": "2026-08-02T08:22:44.6199312+00:00",
+  "pass": false
+}

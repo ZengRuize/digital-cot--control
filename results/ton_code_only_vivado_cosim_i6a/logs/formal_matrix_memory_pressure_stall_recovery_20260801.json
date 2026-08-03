@@ -1,0 +1,22 @@
+{
+  "schema_version": "i6a.failure_evidence.v1",
+  "execution_status": "RECOVERY_REQUIRED",
+  "first_execution_failure": "XSI_SIMULATION_STALL_WITH_PAGEFILE_EXHAUSTION",
+  "run_key": "c672d5427a100b43603d6b045e13060ed5fe6f8a6db54555fe625438ce1cf19f",
+  "completed_pair_count": 1776,
+  "last_completed_pair_id": "STATE_T100_050_R100_L100_S1_B4_NQ46",
+  "progress_last_updated_utc": "2026-08-01T09:29:52Z",
+  "stalled_matlab_pid": 42992,
+  "runner_pid": 6148,
+  "sample_1_utc": "2026-08-01T09:38:16.577Z",
+  "sample_1_working_set_GB": 4.43,
+  "sample_2_utc": "2026-08-01T09:38:27.261Z",
+  "sample_2_working_set_GB": 5.33,
+  "sample_cpu_delta_s": 6.27,
+  "stderr_length_bytes": 0,
+  "host_failure": "PowerShell startup failed with 0x800705AF: page file too small to complete the operation.",
+  "recovery_action": "Terminate only the stalled MATLAB child and allow the existing resumable runner to restart from validated content-hash cases.",
+  "case_deletion_allowed": false,
+  "run_key_change_allowed": false,
+  "protected_tree_change_allowed": false
+}

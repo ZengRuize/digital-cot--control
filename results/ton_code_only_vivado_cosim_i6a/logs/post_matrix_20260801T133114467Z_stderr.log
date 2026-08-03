@@ -1,0 +1,11 @@
+{错误使用 () (第 132 行)
+位置 1 处的索引无效。数组索引必须为正整数或逻辑值。
+
+出错 validate_ton_policy_baselines_i6a (第 44 行)
+    safeRows = stateRows(stateRows.safe_mask, :);
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run_ton_code_only_vivado_i6a (第 87 行)
+policy = validate_ton_policy_baselines_i6a( ...
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

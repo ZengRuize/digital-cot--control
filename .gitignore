@@ -10,3 +10,22 @@ compile_project.mpf
 compile_project.cr.mti
 tp*.log
 verification/cosim_generated/
+
+# i6A normative summaries/logs are tracked; simulator work products and
+# per-case banks are reproducible local artifacts and remain untracked.
+results/ton_code_only_vivado_cosim_i6a/case_bank/
+results/ton_code_only_vivado_cosim_i6a/vivado_work/
+results/ton_code_only_vivado_cosim_i6a/logs/*
+verification/ton_code_only_vivado_cosim_i6a/generated/wizard_work/
+verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/
+verification/ton_code_only_vivado_cosim_i6a/generated/fixed_ref_wiz/
+verification/ton_code_only_vivado_cosim_i6a/generated/fixed_reference_wizard_work/
+verification/ton_code_only_vivado_cosim_i6a/generated/*.autosave
+verification/ton_code_only_vivado_cosim_i6a/generated/xelab.log
+verification/ton_code_only_vivado_cosim_i6a/generated/xelab.pb
+verification/ton_code_only_vivado_cosim_i6a/generated/xvlog.log
+verification/ton_code_only_vivado_cosim_i6a/generated/xvlog.pb
+/xelab.log
+/xelab.pb
+/xvlog.log
+/xvlog.pb

@@ -1,0 +1,13 @@
+metric,value
+target_cycles,12000
+checked_cycles,12001
+input_seed,1779564545
+total_mismatch,0
+unknown_count,0
+first_divergence_cycle,-1
+first_divergence_signal,NONE
+set_event_count,430
+ton_reset_event_count,213
+ocp_event_count,8
+accepted_set_boundary_count,430
+blocked_set_count,0

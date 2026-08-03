@@ -1,0 +1,113 @@
+{
+  "schema_version": "i6a.ton_transient_matrix.v1",
+  "lifecycle_state": "FINAL",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+  "smoke": false,
+  "model": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx",
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "vivado_content_key": "5CB6DE33021C8BC2",
+  "replay_audit": {
+    "schema_version": "i6a.snapshot_replay_audit.v1",
+    "run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+    "selected_mode": "FULL_FROM_ZERO",
+    "operating_point_supported": false,
+    "exact_replay_pass": false,
+    "first_failure": "OPERATING_POINT_REPLAY_EXCEPTION",
+    "q_mismatch_count": null,
+    "internal_mismatch_count": null,
+    "vout_max_abs_delta_mV": null,
+    "phase_current_max_abs_delta_A": null,
+    "generated_utc": "2026-08-03T01:22:39.366Z",
+    "error_identifier": "Simulink:blocks:SFcnDisallowsSimState",
+    "error_report": "错误使用 validate_ton_transient_matrix_i6a>buildOneSnapshot (第 501 行)\n无法访问仿真状态，因为 C Level-2 S-Function (shdlcosimxsi)模块 'vivado_combined_cosim_block/dcot_4phase_adc_ton_cmd_cosim_wrapper/S-Function' 不允许访问其仿真状态\n\n出错 validate_ton_transient_matrix_i6a>determineReplayMode (第 435 行)\n    probe = buildOneSnapshot(state, modelName, modelPath, ...\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 validate_ton_transient_matrix_i6a (第 177 行)\n    [replay, probeSnapshot] = determineReplayMode( ...\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 run_ton_code_only_vivado_i6a (第 75 行)\nmatrix = validate_ton_transient_matrix_i6a( ...\n^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"
+  },
+  "transient_initial_settle_s": 0.0003,
+  "minimum_snapshot_absolute_time_s": 0.0003,
+  "maximum_snapshot_absolute_time_s": 0.00035802083333333297,
+  "state_count": 196,
+  "candidate_ton_count": 10,
+  "pair_count": 1960,
+  "formal_expected_pair_count": 1960,
+  "expected_pair_count_effective": 1960,
+  "minimum_required_state_count": 168,
+  "minimum_required_pair_count": 1680,
+  "implementation_failure_count": 0,
+  "posthoc_safety_failure_count": 609,
+  "interface_bypass_count": 0,
+  "unknown_count": 0,
+  "ocp_pair_count": 570,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "operating_modes_covered": [
+    "BCM",
+    "CCM",
+    "DCM"
+  ],
+  "transition_groups_covered": [
+    "T010_020",
+    "T020_080",
+    "T021_030",
+    "T050_100",
+    "T080_020",
+    "T100_050"
+  ],
+  "slew_A_per_us_covered": [
+    10,
+    50,
+    100
+  ],
+  "elapsed_s_total": 61768.306897699993,
+  "case_bank_normative": false,
+  "artifacts": {
+    "state_catalog_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_state_catalog.csv",
+      "sha256": "02CE9017D5B492AE481F525E32F6D9FD7830002A993E1B4A3DE441BEE3D2C3A1",
+      "bytes": 115823,
+      "datenum": 740197.39162037033
+    },
+    "matrix_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\expanded_ton_state_action_matrix.csv",
+      "sha256": "E0482BBB34277DA92A0233891E6709D71A856EDD075615225D27C900FE786B51",
+      "bytes": 1.150151E+6,
+      "datenum": 740197.39162037033
+    },
+    "matrix_mat": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\expanded_ton_state_action_matrix.mat",
+      "sha256": "34D78F73013B0490C810675068D50E1FF36CA0EF4952DB2926E0711DA7249834",
+      "bytes": 959303,
+      "datenum": 740197.39162037033
+    },
+    "replay_audit_json": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_snapshot_replay_audit.json",
+      "sha256": "60E720C498D53A3BF8BBE3E64546A2F747D298BC19482A6669F3386005CA071A",
+      "bytes": 1349,
+      "datenum": 740197.39129629626
+    },
+    "progress_json": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\case_bank\\transient_a7d8e16f4a97aa53\\progress.json",
+      "sha256": "CBADF802031573A08B5922051D95023FBF1E7B382B5C30B302277E50660833B3",
+      "bytes": 556,
+      "datenum": 740197.39145833335
+    }
+  },
+  "case_migration": {
+    "schema_version": "i6a.case_migration_summary.v1",
+    "execution_status": "NOT_REQUESTED",
+    "first_execution_failure": "NONE",
+    "source_run_key": "",
+    "destination_run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+    "source_case_count": 0,
+    "matched_source_count": 0,
+    "migrated_case_count": 0,
+    "non_equivalent_count": 0,
+    "invalid_source_count": 0,
+    "pass": true
+  },
+  "model_identity_unchanged": true,
+  "execution_pass": true,
+  "pass": true,
+  "finished_utc": "2026-08-03T01:23:56.905Z"
+}

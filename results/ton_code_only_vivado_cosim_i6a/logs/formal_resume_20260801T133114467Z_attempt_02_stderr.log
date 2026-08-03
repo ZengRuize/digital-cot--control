@@ -1,0 +1,4 @@
+could not allocate thread local storage
+
+MATLAB is exiting because of fatal error
+ERROR: MATLAB error Exit Status: 0x00000003, abort()

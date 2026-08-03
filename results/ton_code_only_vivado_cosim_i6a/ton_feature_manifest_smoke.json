@@ -1,0 +1,52 @@
+{
+  "schema_version": "i6a.ton_feature_manifest.v1",
+  "learning_form": "(causal_state_features,candidate_NQ)->objective_score",
+  "online_feature_columns": [
+    "direction_code",
+    "operating_mode_code",
+    "causal_load_estimate_A",
+    "Vout_error_counts",
+    "iave_counts",
+    "phase_current_max_A",
+    "phase_current_min_A",
+    "current_imbalance_A",
+    "Q_pattern",
+    "Q_age_min_ticks",
+    "Q_age_max_ticks",
+    "Q_age_mean_ticks",
+    "candidate_NQ",
+    "trigger_feature_quality_pass"
+  ],
+  "target_columns": [
+    "objective_score",
+    "safe_mask"
+  ],
+  "metadata_columns": [
+    "state_id",
+    "group_id",
+    "transition_group",
+    "split"
+  ],
+  "forbidden_online_columns": [
+    "final_load_A",
+    "future_slew_command",
+    "actual_safe",
+    "posthoc_safety_pass",
+    "best_ton",
+    "future_vout",
+    "future_current",
+    "xsim_case_hash"
+  ],
+  "hidden_internal_columns_excluded": [
+    "fsm_state",
+    "accumulator_counts",
+    "u_counts",
+    "M_code"
+  ],
+  "future_or_posthoc_feature_count": 0,
+  "candidate_is_ton_nq_only": true,
+  "gamma_u_frozen": 1,
+  "block_opportunities_frozen": 0,
+  "hold_is_learned": false,
+  "generated_utc": "2026-07-29T19:14:07.241Z"
+}

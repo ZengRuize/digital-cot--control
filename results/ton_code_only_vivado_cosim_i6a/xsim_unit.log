@@ -1,0 +1,28 @@
+#-----------------------------------------------------------
+# xsim v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Wed Jul 29 15:26:28 2026
+# Process ID: 75760
+# Current directory: C:/Users/zengruize/Documents/design/work/design_i6a/results/ton_code_only_vivado_cosim_i6a/case_bank/xsim_unit_2BA57EA772EDD601
+# Command line: xsim.exe -mode tcl -source {xsim.dir/tb_ton_cmd_equivalence_sim/xsim_script.tcl}
+# Log file: C:/Users/zengruize/Documents/design/work/design_i6a/results/ton_code_only_vivado_cosim_i6a/case_bank/xsim_unit_2BA57EA772EDD601/xsim.log
+# Journal file: C:/Users/zengruize/Documents/design/work/design_i6a/results/ton_code_only_vivado_cosim_i6a/case_bank/xsim_unit_2BA57EA772EDD601\xsim.jou
+# Running On: ZRZdashuaibi, OS: Windows, CPU Frequency: 3194 MHz, CPU Physical cores: 16, Host memory: 17024 MB
+#-----------------------------------------------------------
+source xsim.dir/tb_ton_cmd_equivalence_sim/xsim_script.tcl
+# xsim {tb_ton_cmd_equivalence_sim} -autoloadwcfg -runall
+Time resolution is 1 fs
+run -all
+NORMAL_PULSE_WIDTH_MISMATCH=0
+MIDPULSE_RETIMING_COUNT=0
+LATCH_BOUNDARY_ERROR=0
+CLIP_ERROR=0
+OCP_PRIORITY_VIOLATION=0
+MINIMUM_Q_LOW_VIOLATION=0
+UNKNOWN_COUNT=0
+TON_CMD_UNIT_PASS=1
+$finish called at time : 74864571355 fs : File "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/tb_ton_cmd_equivalence.sv" Line 530
+exit
+INFO: [Common 17-206] Exiting xsim at Wed Jul 29 15:26:30 2026...

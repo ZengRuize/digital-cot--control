@@ -1,0 +1,9 @@
+rtl/dcot_state_5cycle.v
+rtl/dcot_average_current_4phase.v
+verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_control_4phase_pi.v
+rtl/dcot_pulse_gen.v
+rtl/dcot_ton_gen.v
+verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_ton_gen_cmd.v
+rtl/dcot_pwm_latch.v
+verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_4phase_ton_cmd_top.v
+verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_4phase_ton_cmd_cosim_wrapper.v

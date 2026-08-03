@@ -1,0 +1,286 @@
+I6A_COMBINED_WIZARD_CONTENT_KEY=5CB6DE33021C8BC2
+I6A_COMBINED_WIZARD_TOP=dcot_4phase_adc_ton_cmd_cosim_wrapper
+
+----- Input Data Ports -----
+  8x1 table
+
+             Name          
+    _______________________
+
+    {'rst'                }
+    {'V_FB_raw'           }
+    {'iL1_raw'            }
+    {'iL2_raw'            }
+    {'iL3_raw'            }
+    {'iL4_raw'            }
+    {'ton_override_enable'}
+    {'ton_nq_cmd'         }
+
+
+----- Output Data Ports -----
+  39x5 table
+
+                Name                 SampleTime       DataType       Signed    FractionLength
+    _____________________________    __________    ______________    ______    ______________
+
+    {'default_output_definition'}             1    {'Inherit'   }    true            0       
+    {'Q1'                       }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'Q2'                       }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'Q3'                       }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'Q4'                       }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'state_mon'                }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'vtr_bus_mon'              }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'set_bus_mon'              }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_reset_bus_mon'        }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ocp_bus_mon'              }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'pwm_reset_bus_mon'        }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_cmd_clipped_mon'      }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_latched1_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_latched2_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_latched3_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_latched4_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_counter1_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_counter2_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_counter3_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'ton_counter4_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'off_counter1_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'off_counter2_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'off_counter3_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'off_counter4_mon'         }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'adc_clk2299_bus_mon'      }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'adc_sample_valid_bus_mon' }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'adc_update_mon'           }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'adc_ready_mon'            }    4.1667e-09    {'Fixedpoint'}    false           0       
+    {'iave_mon'                 }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'accumulator_mon'          }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'pi_integral_mon'          }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'pi_error_mon'             }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'pi_iramp_mon'             }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'adc_vfb_mon'              }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'adc_il1_mon'              }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'adc_il2_mon'              }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'adc_il3_mon'              }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'adc_il4_mon'              }    4.1667e-09    {'Fixedpoint'}    true            0       
+    {'adc_aux_mon'              }    4.1667e-09    {'Fixedpoint'}    true            0       
+
+
+----- Clock Ports -----
+  3x3 table
+
+                Name                   Edge         Period  
+    ____________________________    __________    __________
+
+    {'default_clock_definition'}    {'Rising'}            10
+    {'ctrl_clk'                }    {'Rising'}    4.1667e+06
+    {'adc_clk_p'               }    {'Rising'}         1e+07
+
+
+----- Reset Ports -----
+  1x3 table
+
+                Name                InitialValue    Duration
+    ____________________________    ____________    ________
+
+    {'default_reset_definition'}         1             8    
+
+
+----- Unused Ports -----
+  0x1 空 table
+
+    Name
+    ____
+
+
+
+-------------------- Step 1------------------
+Select the type of cosimulation you want to do. If the HDL simulator executable you want to use is not on the system path in your environment, you must specify its location.
+-------------------- Step 2------------------
+Add all VHDL, Verilog, and/or script files to be used in cosimulation to the following table. If the file type cannot be automatically detected or the detection result is incorrect, specify the correct file type in the table. If possible, we will determine the compilation order automatically using HDL simulator provided functionality. Then the HDL files can be added in any order.
+-------------------- Step 3------------------
+HDL Verifier has automatically generated the following HDL compilation commands. You can customize these commands with optional parameters as specified in the HDL simulator documentation but they are sufficient as shown to compile your HDL code for cosimulation. The HDL files will be compiled when you click Next.
+Compiling HDL files. Please wait ...
+### Compiling HDL design
+ 
+****** Vivado v2023.1 (64-bit) 
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023 
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023 
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023 
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. 
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved. 
+ 
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current project path is 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project' 
+create_project: Time (s): cpu = 00:00:07 ; elapsed = 00:00:08 . Memory (MB): peak = 1909.223 ; gain = 159.848 
+Command: launch_simulation  
+INFO: [Vivado 12-12493] Simulation top is 'dcot_4phase_adc_ton_cmd_cosim_wrapper' 
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set) 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+INFO: [SIM-utils-51] Simulation object is 'sim_1' 
+INFO: [SIM-utils-72] Using boost library from 'E:/AMDDesignTools/Vivado/2023.1/tps/boost_1_72_0' 
+INFO: [SIM-utils-54] Inspecting design source files for 'dcot_4phase_adc_ton_cmd_cosim_wrapper' in fileset 'sim_1'... 
+INFO: [USF-XSim-97] Finding global include files... 
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'... 
+INFO: [USF-XSim-2] XSim::Compile design 
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+"xvlog --incr --relax -prj dcot_4phase_adc_ton_cmd_cosim_wrapper_vlog.prj"  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/LTC2299_read.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module LTC2299_read  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_3adc_cosim_wrapper.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_3adc_cosim_wrapper  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_4phase_ton_cmd_top.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_4phase_ton_cmd_top  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_adc_cdc_bridge.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_adc_cdc_bridge  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_average_current_4phase.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_average_current_4phase  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_control_4phase_pi.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_control_4phase_pi  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_pulse_gen.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_pulse_gen  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_pwm_latch.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_pwm_latch  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/rtl/dcot_state_5cycle.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_state_5cycle  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_ton_gen_cmd.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_ton_gen_cmd  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/rtl/dcot_4phase_adc_ton_cmd_cosim_wrapper.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module dcot_4phase_adc_ton_cmd_cosim_wrapper  
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib  
+INFO: [VRFC 10-311] analyzing module glbl  
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds 
+INFO: [USF-XSim-3] XSim::Elaborate design 
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mwcosim_query xil_defaultlib.dcot_4phase_adc_ton_cmd_cosim_wrapper xil_defaultlib.glbl -log elaborate.log"  
+Vivado Simulator v2023.1  
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.  
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.  
+Running: E:/AMDDesignTools/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot mwcosim_query xil_defaultlib.dcot_4phase_adc_ton_cmd_cosim_wrapper xil_defaultlib.glbl -log elaborate.log   
+Using 2 slave threads.  
+Starting static elaboration  
+Pass Through NonSizing Optimizer  
+Completed static elaboration  
+Starting simulation data flow analysis  
+Completed simulation data flow analysis  
+Time Resolution for simulation is 1ps  
+Compiling module xil_defaultlib.LTC2299_read  
+Compiling module xil_defaultlib.dcot_adc_cdc_bridge(BUS_WIDTH=84...  
+Compiling module xil_defaultlib.dcot_3adc_cosim_wrapper  
+Compiling module xil_defaultlib.dcot_state_5cycle  
+Compiling module xil_defaultlib.dcot_average_current_4phase  
+Compiling module xil_defaultlib.dcot_control_4phase_pi  
+Compiling module xil_defaultlib.dcot_pulse_gen  
+Compiling module xil_defaultlib.dcot_ton_gen_cmd  
+Compiling module xil_defaultlib.dcot_pwm_latch(MIN_OFF_TICKS=20)  
+Compiling module xil_defaultlib.dcot_4phase_ton_cmd_top  
+Compiling module xil_defaultlib.dcot_4phase_adc_ton_cmd_cosim_wr...  
+Compiling module xil_defaultlib.glbl  
+Built simulation snapshot mwcosim_query  
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds 
+INFO: [USF-XSim-4] XSim::Simulate design 
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+INFO: [USF-XSim-98] *** Running xsim 
+   with args "mwcosim_query -key {Behavioral:sim_1:Functional:dcot_4phase_adc_ton_cmd_cosim_wrapper} -tclbatch {dcot_4phase_adc_ton_cmd_cosim_wrapper.tcl} -log {simulate.log}" 
+INFO: [USF-XSim-8] Loading simulator feature 
+Time resolution is 1 ps 
+source dcot_4phase_adc_ton_cmd_cosim_wrapper.tcl 
+# set curr_wave [current_wave_config] 
+# if { [string length $curr_wave] == 0 } { 
+#   if { [llength [get_objects]] > 0} { 
+#     add_wave / 
+#     set_property needs_save false [current_wave_config] 
+#   } else { 
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console." 
+#   } 
+# } 
+# run 1000ns 
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'mwcosim_query' loaded. 
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns 
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:11 . Memory (MB): peak = 1950.758 ; gain = 41.535 
+INFO: [Common 17-206] Exiting Vivado at Wed Jul 29 20:54:41 2026... 
+...done
+-------------------- Step 4------------------
+Specify the name of the HDL module for cosimulation. The Cosimulation Wizard will launch the HDL simulator, load the specified module, and populate the port list of that HDL module before the next step.
+Elaborating and Loading HDL simulation image. Please wait ...
+ 
+****** Vivado v2023.1 (64-bit) 
+  **** SW Build 3865809 on Sun May  7 15:05:29 MDT 2023 
+  **** IP Build 3864474 on Sun May  7 20:36:21 MDT 2023 
+  **** SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023 
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. 
+    ** Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved. 
+ 
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current project path is 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project' 
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.gen/sources_1'. 
+Scanning sources... 
+Finished scanning sources 
+open_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1931.359 ; gain = 182.285 
+Command: launch_simulation  
+INFO: [Vivado 12-12493] Simulation top is 'dcot_4phase_adc_ton_cmd_cosim_wrapper' 
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set) 
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+INFO: [SIM-utils-51] Simulation object is 'sim_1' 
+INFO: [SIM-utils-72] Using boost library from 'E:/AMDDesignTools/Vivado/2023.1/tps/boost_1_72_0' 
+INFO: [SIM-utils-54] Inspecting design source files for 'dcot_4phase_adc_ton_cmd_cosim_wrapper' in fileset 'sim_1'... 
+INFO: [USF-XSim-97] Finding global include files... 
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'... 
+INFO: [USF-XSim-2] XSim::Compile design 
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+"xvlog --incr --relax -prj dcot_4phase_adc_ton_cmd_cosim_wrapper_vlog.prj"  
+INFO: [USF-XSim-69] 'compile' step finished in '3' seconds 
+INFO: [USF-XSim-3] XSim::Elaborate design 
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+"xelab --incr --debug off --dll --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot design xil_defaultlib.dcot_4phase_adc_ton_cmd_cosim_wrapper xil_defaultlib.glbl -log elaborate.log  --timescale 1fs/1fs --override_timeprecision "  
+Vivado Simulator v2023.1  
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.  
+Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.  
+Running: E:/AMDDesignTools/Vivado/2023.1/bin/unwrapped/win64.o/xelab.exe --incr --debug off --dll --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot design xil_defaultlib.dcot_4phase_adc_ton_cmd_cosim_wrapper xil_defaultlib.glbl -log elaborate.log --timescale 1fs/1fs --override_timeprecision   
+Using 2 slave threads.  
+Starting static elaboration  
+Pass Through NonSizing Optimizer  
+Completed static elaboration  
+Starting simulation data flow analysis  
+Completed simulation data flow analysis  
+Time Resolution for simulation is 1fs  
+Compiling module xil_defaultlib.LTC2299_read  
+Compiling module xil_defaultlib.dcot_adc_cdc_bridge(BUS_WIDTH=84...  
+Compiling module xil_defaultlib.dcot_3adc_cosim_wrapper  
+Compiling module xil_defaultlib.dcot_state_5cycle  
+Compiling module xil_defaultlib.dcot_average_current_4phase  
+Compiling module xil_defaultlib.dcot_control_4phase_pi  
+Compiling module xil_defaultlib.dcot_pulse_gen  
+Compiling module xil_defaultlib.dcot_ton_gen_cmd  
+Compiling module xil_defaultlib.dcot_pwm_latch(MIN_OFF_TICKS=20)  
+Compiling module xil_defaultlib.dcot_4phase_ton_cmd_top  
+Compiling module xil_defaultlib.dcot_4phase_adc_ton_cmd_cosim_wr...  
+Compiling module xil_defaultlib.glbl  
+Built XSI simulation shared library xsim.dir/design/xsimk.dll  
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds 
+INFO: [USF-XSim-4] XSim::Simulate design 
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim' 
+INFO: [USF-XSim-98] *** Running xsim 
+   with args "design -key {Behavioral:sim_1:Functional:dcot_4phase_adc_ton_cmd_cosim_wrapper} -tclbatch {dcot_4phase_adc_ton_cmd_cosim_wrapper.tcl} -log {simulate.log}" 
+INFO: [USF-XSim-6] Shared library for snapshot 'design' generated:C:/Users/zengruize/Documents/design/work/design_i6a/verification/ton_code_only_vivado_cosim_i6a/generated/combined_wizard_work/wizard_5CB6DE33021C8BC2/hdlverifier_wizard_project/wizprj.sim/sim_1/behav/xsim/xsim.dir/design/xsimk.dll 
+launch_simulation: Time (s): cpu = 00:00:00 ; elapsed = 00:00:11 . Memory (MB): peak = 1935.363 ; gain = 4.004 
+INFO: [Common 17-206] Exiting Vivado at Wed Jul 29 20:55:17 2026... 
+The Vivado Simulator does not support automatic parameter file generation. You can use non-default parameters values by including them in your compilation commands.
+...done
+-------------------- Step 5------------------
+Specify all input and output port types. Input signals that are identified as 'Clock' and 'Reset' signals will be forced in the HDL simulator through Tcl commands. You can specify the timing parameters for forced 'Clock' and 'Reset' signals in the next step. If you want to drive your HDL clock and reset signals with Simulink signals, mark them as 'Input'.
+-------------------- Step 6------------------
+Set the sample time and data type for each output port. You can specify the sample time as -1, which means that it will be inherited via back propagation in the Simulink model. Back propagation may fail in certain circumstances; click Help for details.
+-------------------- Step 7------------------
+Set clock and reset parameters here. The time in these tables refers to time in the HDL simulator.
+Please wait while generating waveforms.
+...done
+-------------------- Step 8------------------
+The diagram below shows the current settings for forced 'Clock' and 'Reset' signals. The red line represents the time in the HDL simulation at which MATLAB/Simulink will start (i.e. cosimulation will start).
+
+To change the MATLAB/Simulink start time relative to the HDL simulation time, enter the new start time below. To avoid a race condition, make sure the start time does not coincide with the active edge of any clock signal. You can do so by moving the start time or by changing the clock active edge in the previous step (click Back).
+-------------------- Step 9------------------
+When you click Finish, the Cosimulation Wizard performs the following actions:
+ - Creates and opens a new Simulink model containing an HDL Cosimulation block configured to your specifications.
+ - Generates the scripts to compile your HDL code and launch the HDL simulator according to the choices you made with this assistant.
+ - (If you check the box below) Configures the HDL Cosimulation block to assist you in setting the simulation timescale when you cosimulate with the generated block for the first time. If you do not check the box below, the timescale is set to the default of 1 Simulink second = 1 second in the HDL simulator, or you may change it below.
+Generating blocks ... Please wait.
+...done

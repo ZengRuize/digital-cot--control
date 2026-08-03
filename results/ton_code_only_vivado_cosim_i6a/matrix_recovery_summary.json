@@ -1,0 +1,95 @@
+{
+  "schema_version": "i6a.matrix_recovery.v1",
+  "generated_utc": "2026-08-03T01:45:07.0370079Z",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "classification": "FORMAL_MATRIX_AND_POSTPROCESSING_RECOVERED",
+  "base_commit": "38d36a2ebe9d468a30531f18180d48c014ea3b8c",
+  "branch": "research/ton-code-only-vivado-cosim-i6a",
+  "frozen_invariants": {
+    "model_or_rtl_changed": false,
+    "logic_clock_hz": 240000000,
+    "power_sample_s": 2e-9,
+    "actual_q_high_ticks": 46,
+    "actual_minimum_q_low_ticks": 21
+  },
+  "preserved_failures": [
+    {
+      "stage": "formal_matrix_legacy_load_mapping",
+      "evidence": "results/ton_code_only_vivado_cosim_i6a/logs/formal_matrix_load_clamp_first_failure_20260801.json",
+      "sha256": "c6b91cfa1dbf24a85b530e6924d82f0e1e17993121daf0f8258de6c5683361d0",
+      "completed_pair_count": 1120,
+      "first_execution_failure": "LOAD_PROFILE_CLAMP_ORDER_INVALID"
+    },
+    {
+      "stage": "formal_matrix_memory_pressure",
+      "evidence": "results/ton_code_only_vivado_cosim_i6a/logs/formal_matrix_memory_pressure_stall_recovery_20260801.json",
+      "sha256": "17252cd083f73f57a60170ca3a6a43cf703d6c5243290dc4db2ce589fb75cb30",
+      "completed_pair_count": 1776,
+      "first_execution_failure": "XSI_SIMULATION_STALL_WITH_PAGEFILE_EXHAUSTION"
+    },
+    {
+      "stage": "legacy_runner_post_matrix",
+      "evidence": "results/ton_code_only_vivado_cosim_i6a/logs/resumable_matrix_20260801T133114467Z_status.json",
+      "sha256": "75c60b793cd111765a34a310027e971cdd684c44aaee8bfff1c616fc1e807dcd",
+      "matrix_completed_pair_count": 1960,
+      "runner_execution_status": "IMPLEMENTATION_FAIL",
+      "classification_note": "The runner failed after the formal matrix had completed; this is not a matrix failure."
+    },
+    {
+      "stage": "policy_numeric_mask_postprocessing",
+      "evidence": "results/ton_code_only_vivado_cosim_i6a/logs/policy_numeric_safe_mask_index_first_failure_20260802.json",
+      "sha256": "23bf162e00b0a5c221bd8edc02a059838c77600fcbc43b3ea36db4f2876ebf22",
+      "first_execution_failure": "NUMERIC_SAFE_MASK_USED_AS_TABLE_INDEX",
+      "corrective_action": "Use safe_mask ~= 0 for table row selection; no criterion or model change."
+    },
+    {
+      "stage": "safety_closure_v2_scientific_domain",
+      "evidence": "results/ton_code_only_vivado_cosim_i6a/logs/single_pulse_common_residual_empty_domain_first_failure_20260803.json",
+      "sha256": "1efc034c3dcd2d0bb0dcb7895001a300068d97a1bb184fc35ab57ff434f60efc",
+      "first_scientific_failure": "TON_DATASET_CONTROLLABLE_STATE_COUNT",
+      "controllable_state_count_before": 63,
+      "corrective_model": "Preserve the required single-pulse formula, add the same-state NQ46 common closed-loop residual, then apply calibration-only direction-by-code one-sided UCB."
+    }
+  ],
+  "formal_matrix": {
+    "run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+    "lifecycle_state": "FINAL",
+    "execution_status": "PASS",
+    "state_count": 196,
+    "candidate_ton_count": 10,
+    "completed_pair_count": 1960,
+    "expected_pair_count": 1960,
+    "case_bank_path": "E:/DigitalCOTCache/i6a/case_bank/transient_a7d8e16f4a97aa53/cases",
+    "case_mat_file_count": 1960,
+    "case_mat_sha256_match_count": 1960,
+    "missing_expected_case_hash_count": 0,
+    "unexpected_case_hash_count": 0,
+    "summary": "results/ton_code_only_vivado_cosim_i6a/ton_transient_matrix_summary.json",
+    "summary_sha256": "6ba0d3042911db997b4fa2ffd9cd7ee17aa8df0d2f138a691384bae9e06ba074"
+  },
+  "recovered_postprocessing": {
+    "safety_closure_state": "PASS",
+    "safety_closure_schema": "i6a.ton_safety_closure.v3",
+    "controllable_state_count": 126,
+    "false_safe_count": 0,
+    "action_induced_posthoc_failure_count": 0,
+    "safety_closure_sha256": "0489f07e716f19553e0ddc3ec8604200309d43690b6c7b9f0d7f3a18c1c66e50",
+    "policy_baselines_state": "PASS",
+    "policy_baselines_sha256": "157ac96d17d64a7b5ac7bb7e000d4c094dee9fb110572cf812d3ef19bd918d1f",
+    "dataset_readiness_state": "PASS",
+    "dataset_readiness_sha256": "4bc6d21b24b0daa1b4e14b008fa1fa805ad8a977449229aa301855b55cf3cbe3",
+    "ordered_summary_sha256": "edb18a3b3feaeac508161d00f9f9669ce5952751bb4a95898482fb79aee3478b"
+  },
+  "final_gates": {
+    "protected_tree_state": "PASS",
+    "protected_tree_audit_sha256": "30eecd9aa1f4fc448429dfc62a11a12c27f06e731916903bf6706c606abb6530",
+    "ordered_execution_status": "PASS",
+    "ordered_readiness_status": "PASS",
+    "ordered_pass": true,
+    "FULL_REGRESSION_PASS": 1,
+    "final_full_regression_sha256": "9c7656df3bee0fce01d73eb4983b5557548559c5f21291dc9da3e59fa01a0b34",
+    "final_full_regression_log_sha256": "351cbe78b69eb998d6b9467762f3e579bf2ab0a545ba91ea077a3751d330a99c"
+  },
+  "pass": true
+}

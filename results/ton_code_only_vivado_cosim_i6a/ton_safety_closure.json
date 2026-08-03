@@ -1,0 +1,242 @@
+{
+  "schema_version": "i6a.ton_safety_closure.v3",
+  "validation_script_sha256": "EBB8423680EBEECB1F14D96B6396656D8C86611B8CB4E27D94ABEBABE47FB7BC",
+  "config_sha256": "4A664640D6F42FEC2C0A167F832D0B9152CB0C922C82A4A68CB56F3596C38795",
+  "input_matrix_sha256": "E0482BBB34277DA92A0233891E6709D71A856EDD075615225D27C900FE786B51",
+  "input_matrix_summary_sha256": "6BA0D3042911DB997B4FA2FFD9CD7EE17AA8DF0D2F138A691384BAE9E06BA074",
+  "execution_status": "PASS",
+  "safety_closure_state": "PASS",
+  "calibration_transition_groups": [
+    "T020_080",
+    "T100_050"
+  ],
+  "projection_model": "single_pulse_formula_plus_same_state_nq46_baseline_residual",
+  "single_pulse_formula_preserved": true,
+  "baseline_reference_nq_ticks": 46,
+  "baseline_reference_state_count": 196,
+  "baseline_reference_used_for_offline_projection": true,
+  "baseline_reference_is_online_feature": false,
+  "residual_ucb_grouping": "direction_x_ton_nq_cmd",
+  "calibration_directions": [
+    "UP",
+    "DOWN"
+  ],
+  "evaluation_outcomes_used_for_ucb_selection": false,
+  "ucb_can_only_remove_candidates": true,
+  "pair_count": 1960,
+  "state_count": 196,
+  "controllable_state_count": 126,
+  "abstain_required_state_count": 70,
+  "false_safe_count": 0,
+  "action_induced_posthoc_failure_count": 0,
+  "unsafe_recall": 1,
+  "safety_precision": 1,
+  "controllable_empty_safe_mask_count": 0,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "interface_bypass_count": 0,
+  "residual_ucb": [
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 28,
+      "calibration_count": 42,
+      "residual_min_A": 4.2987607952342053,
+      "residual_max_A": 6.3991540501115658,
+      "residual_ucb_A": 6.3535584524243944,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 32,
+      "calibration_count": 42,
+      "residual_min_A": 3.0668086983557821,
+      "residual_max_A": 5.0927068119903858,
+      "residual_ucb_A": 5.0427423018840258,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 36,
+      "calibration_count": 42,
+      "residual_min_A": 1.9464733623611608,
+      "residual_max_A": 3.8736356575589994,
+      "residual_ucb_A": 3.7981263680699655,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 40,
+      "calibration_count": 42,
+      "residual_min_A": 0.89005036458453191,
+      "residual_max_A": 2.4575222703140582,
+      "residual_ucb_A": 2.4518885860192228,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 44,
+      "calibration_count": 42,
+      "residual_min_A": 0.017625448007599687,
+      "residual_max_A": 0.96461274824557108,
+      "residual_ucb_A": 0.89615018791197087,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 46,
+      "calibration_count": 42,
+      "residual_min_A": 0,
+      "residual_max_A": 0,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 48,
+      "calibration_count": 42,
+      "residual_min_A": -0.8836029387368427,
+      "residual_max_A": 0.053448539016933694,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 50,
+      "calibration_count": 42,
+      "residual_min_A": -1.5274374755430955,
+      "residual_max_A": -0.081807109412039836,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 52,
+      "calibration_count": 42,
+      "residual_min_A": -2.0098256631312665,
+      "residual_max_A": -0.1823462923101502,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "direction": "UP",
+      "ton_nq_cmd": 54,
+      "calibration_count": 42,
+      "residual_min_A": -2.7764382200777078,
+      "residual_max_A": -0.29676348358676563,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 28,
+      "calibration_count": 42,
+      "residual_min_A": 2.6325719919733963,
+      "residual_max_A": 4.0115469020098544,
+      "residual_ucb_A": 4.0115469020098544,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 32,
+      "calibration_count": 42,
+      "residual_min_A": 1.7421719931562869,
+      "residual_max_A": 3.1200920348965511,
+      "residual_ucb_A": 3.1200920348965511,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 36,
+      "calibration_count": 42,
+      "residual_min_A": 0.8517719943391775,
+      "residual_max_A": 2.2286371677832548,
+      "residual_ucb_A": 2.2286371677832548,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 40,
+      "calibration_count": 42,
+      "residual_min_A": 0.054464622210069535,
+      "residual_max_A": 1.3371823006699515,
+      "residual_ucb_A": 1.3371823006699515,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 44,
+      "calibration_count": 42,
+      "residual_min_A": -0.088406089298509016,
+      "residual_max_A": 0.44572743355664812,
+      "residual_ucb_A": 0.44572743355664812,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 46,
+      "calibration_count": 42,
+      "residual_min_A": 0,
+      "residual_max_A": 0,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 48,
+      "calibration_count": 42,
+      "residual_min_A": -0.26879105232745104,
+      "residual_max_A": 0.16899003757648856,
+      "residual_ucb_A": 0.0882980390191932,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 50,
+      "calibration_count": 42,
+      "residual_min_A": -0.1908012924109137,
+      "residual_max_A": 0.58810189372506727,
+      "residual_ucb_A": 0.58078407680747191,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 52,
+      "calibration_count": 42,
+      "residual_min_A": -0.20114119644366113,
+      "residual_max_A": 0.96266359031013948,
+      "residual_ucb_A": 0.93732885477578165,
+      "quantile_order": 41
+    },
+    {
+      "direction": "DOWN",
+      "ton_nq_cmd": 54,
+      "calibration_count": 42,
+      "residual_min_A": -0.22091013769370704,
+      "residual_max_A": 1.3729802245880798,
+      "residual_ucb_A": 1.3291908647407453,
+      "quantile_order": 41
+    }
+  ],
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "artifacts": {
+    "mask_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_robust_safe_mask.csv",
+      "sha256": "71D0EE1CED29976B8E58DB57B3340B742D1CFC42B813B869BF18730300DDBDB4",
+      "bytes": 1.45627E+6
+    },
+    "domain_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_domain_partition.csv",
+      "sha256": "F66BB775C4F478031CBA44AF755247B335879A83EDEDA29F988A242E766C3702",
+      "bytes": 15433
+    },
+    "ucb_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\results\\ton_code_only_vivado_cosim_i6a\\ton_safety_residual_ucb.csv",
+      "sha256": "4A4D8B2903F50DF99A7A418A3DBB022A1435C03CB60D3C0FDF2D94A8BE888588",
+      "bytes": 1286
+    }
+  },
+  "generated_utc": "2026-08-03T01:23:58.748Z",
+  "pass": true
+}

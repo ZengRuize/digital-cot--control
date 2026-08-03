@@ -1,0 +1,5 @@
+Vivado version: 2023.1
+Vivado: E:\AMDDesignTools\Vivado\2023.1\bin\vivado.bat
+xvlog: E:\AMDDesignTools\Vivado\2023.1\bin\xvlog.bat
+xelab: E:\AMDDesignTools\Vivado\2023.1\bin\xelab.bat
+xsim: E:\AMDDesignTools\Vivado\2023.1\bin\xsim.bat

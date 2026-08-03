@@ -1,0 +1,44 @@
+{
+  "schema_version": "i6a.closed_loop_audit.v1",
+  "model_path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx",
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "source_model_path": "E:\\Desktop\\cot\\four_phase_dcot_adc_full_pi_ton_ctrl_vivado_cosim.slx",
+  "source_model_sha256": "4F15615E1BFED956A7329E396C4806353FCAE38CD6712285F08C709B02174EC2",
+  "combined_model_path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a\\verification\\ton_code_only_vivado_cosim_i6a\\generated\\vivado_combined_cosim_block.slx",
+  "combined_model_sha256": "473A68A20D8D654C5A9A05641696437985E0696D28347CF281A0792600B3D711",
+  "combined_manifest_sha256": "F63A308AC01F6A4CE5FABA92F0DE76E84324244ED7861206817D107866187111",
+  "combined_content_key": "5CB6DE33021C8BC2",
+  "model_reference_count": 1,
+  "model_reference_name": "vivado_combined_cosim_block",
+  "model_reference_input_count": 8,
+  "model_reference_output_count": 38,
+  "all_reference_inputs_connected": true,
+  "all_reference_outputs_connected": true,
+  "logged_reference_output_count": 38,
+  "input_names": [
+    "ton_override_enable",
+    "ton_nq_cmd"
+  ],
+  "input_types": [
+    "boolean",
+    "uint8"
+  ],
+  "input_interpolate": [
+    "off",
+    "off"
+  ],
+  "logic_sample_s": 4.1666666666666668E-9,
+  "powergui_sample_s": 2E-9,
+  "maximum_solver_step_s": 2E-9,
+  "actual_q_high_ticks": 46,
+  "actual_minimum_q_low_ticks": 21,
+  "voltage_adc_counts_per_V": 3932,
+  "output_reference_V": 1,
+  "model_reference_counts": 3932,
+  "wrapper_reference_counts": 3932,
+  "dataset_feature_reference_counts": 3932,
+  "controller_reference_consistent": true,
+  "forbidden_timescale_absent": true,
+  "xsim_content_key_present": true,
+  "pass": true
+}

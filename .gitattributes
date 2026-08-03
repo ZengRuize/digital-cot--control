@@ -49,3 +49,13 @@ results/transient_safety_dataset_i5/**/*.json binary
 results/transient_safety_dataset_i5/*.log binary
 results/transient_safety_dataset_i5/**/*.log binary
 results/transient_safety_dataset_i5/SHA256SUMS.txt binary
+
+# Preserve generated i6A normative evidence byte-for-byte.
+results/ton_code_only_vivado_cosim_i6a/** -text !eol
+results/ton_code_only_vivado_cosim_i6a/*.csv binary
+results/ton_code_only_vivado_cosim_i6a/**/*.csv binary
+results/ton_code_only_vivado_cosim_i6a/*.json binary
+results/ton_code_only_vivado_cosim_i6a/**/*.json binary
+results/ton_code_only_vivado_cosim_i6a/*.log binary
+results/ton_code_only_vivado_cosim_i6a/**/*.log binary
+results/ton_code_only_vivado_cosim_i6a/SHA256SUMS.txt binary

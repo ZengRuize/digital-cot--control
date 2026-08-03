@@ -1,0 +1,16 @@
+{
+  "schema_version": "i6a.policy_numeric_mask_failure.v1",
+  "generated_utc": "2026-08-03T01:13:04.125Z",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "NUMERIC_SAFE_MASK_USED_AS_TABLE_INDEX",
+  "error_message": "位置 1 处的索引无效。数组索引必须为正整数或逻辑值。",
+  "validation_script_sha256_before_fix": "394FAE1AB69D9C934EF605A5BF9C49705EC10EFFFF8662657C22BEC1725F4683",
+  "source_log": "results/ton_code_only_vivado_cosim_i6a/logs/post_matrix_20260801T133114467Z_stderr.log",
+  "source_line": 44,
+  "diagnosis": "readtable inferred safe_mask as numeric 0/1, but the policy validator used it directly as a table row subscript.",
+  "corrective_action": "Convert the numeric mask explicitly with safe_mask ~= 0 before table indexing.",
+  "scientific_criteria_changed": false,
+  "model_or_rtl_changed": false,
+  "q_high_ticks": 46,
+  "minimum_q_low_ticks": 21
+}

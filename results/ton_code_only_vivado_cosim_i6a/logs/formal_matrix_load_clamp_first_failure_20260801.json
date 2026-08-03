@@ -1,0 +1,16 @@
+{
+  "schema_version": "i6a.failure_evidence.v1",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "LOAD_PROFILE_CLAMP_ORDER_INVALID",
+  "source": "user_console_report_and_ton_transient_matrix_summary.json",
+  "run_key": "1b1fc53b28676f58e4bac5a159f9b032cc998cab8aafea58efd297af5411cee6",
+  "completed_pair_count": 1120,
+  "last_completed_pair_id": "STATE_T050_100_R100_L050_S4_B4_NQ54",
+  "next_transition_direction": "DOWN",
+  "error_identifier": "Simulink:dialog:ParameterCrossValidationFailure",
+  "failing_block": "four_phase_dcot_ton_cmd_vivado_cosim_i6a/Load_Profile_No_Function/Clamp_Plus50A",
+  "error_message": "LowerLimit and UpperLimit violate LowerLimit <= UpperLimit.",
+  "root_cause": "The generic event mapper assigned load_I1=initial and load_I2=final for DOWN events, making load_I2-load_I1 negative while Clamp_Plus50A has LowerLimit=0.",
+  "preserved_summary": "results/ton_code_only_vivado_cosim_i6a/ton_transient_matrix_summary.json",
+  "recorded_utc": "2026-08-01T06:21:41.5488781Z"
+}

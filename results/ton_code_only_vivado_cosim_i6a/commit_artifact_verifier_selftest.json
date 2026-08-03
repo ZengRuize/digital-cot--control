@@ -1,0 +1,18 @@
+{
+  "schema_version": "i6a.commit_artifact_verifier_selftest.v1",
+  "generated_utc": "2026-08-01T14:01:35.633Z",
+  "execution_status": "PASS",
+  "validation_script_sha256": "02A5626371343DA317E79F3C08888AC04F55A9CBF6DAB5342A42D3A618E781AA",
+  "fixture_location": "E:/Temp/zengruize/i6a_commit_verifier_fixture",
+  "valid_fixture_commit": "250672f6aa157251cb60359c85d559c167a69ab4",
+  "valid_commit_artifact_count": 2,
+  "positive_test_state": "PASS",
+  "corrupt_fixture_commit": "947f1fbb4d48748734f55595949ef7240b15fdbc",
+  "negative_test_state": "PASS",
+  "expected_rejection": "Committed blob SHA256 mismatch: artifact.bin",
+  "raw_git_blob_read": true,
+  "working_tree_bytes_used_for_commit_verification": false,
+  "model_or_rtl_changed": false,
+  "q_high_ticks": 46,
+  "minimum_q_low_ticks": 21
+}

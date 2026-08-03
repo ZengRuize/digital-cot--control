@@ -1,0 +1,4 @@
+direction,ton_nq_cmd,calibration_count,residual_min_A,residual_max_A,residual_ucb_A,quantile_order
+DOWN,28,1,-6.2327919936153,-6.2327919936153,0,1
+DOWN,46,1,-8.97099347761441,-8.97099347761441,0,1
+DOWN,54,1,-9.04647959621612,-9.04647959621612,0,1
