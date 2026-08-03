@@ -1,0 +1,184 @@
+{
+  "schema_version": "i6b.ton_causal_identifiability.v2",
+  "alias_schema_version": "i6b.ton_causal_alias_classes.v1",
+  "execution_status": "PASS",
+  "scientific_status": "IDENTIFIABILITY_LIMITED",
+  "source_i6a_commit": "8649fe3ed9004bfe35f090819645f317d9f349ab",
+  "source_i6a_results_dir": "results/ton_code_only_vivado_cosim_i6a",
+  "input_artifacts": [
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_decision_pairs.csv",
+      "sha256": "8A0A733330AD891817240DB3A537351135C7274B6F4F41B6B208E358434D2A6F",
+      "bytes": 364069
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_state_summary.csv",
+      "sha256": "26CB2D3ACF95E50AF1927C5C39279A5F4156B37103ED6361AAA4F4A3279DA892",
+      "bytes": 41008
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_policy_baselines.json",
+      "sha256": "157AC96D17D64A7B5AC7BB7E000D4C094DEE9FB110572CF812D3EF19BD918D1F",
+      "bytes": 3960
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_dataset_readiness.json",
+      "sha256": "4BC6D21B24B0DAA1B4E14B008FA1FA805AD8A977449229AA301855B55CF3CBE3",
+      "bytes": 1323
+    }
+  ],
+  "observation_features": [
+    "direction_code",
+    "operating_mode_code",
+    "causal_load_estimate_A",
+    "Vout_error_counts",
+    "iave_counts",
+    "phase_current_max_A",
+    "phase_current_min_A",
+    "current_imbalance_A",
+    "Q_pattern",
+    "Q_age_min_ticks",
+    "Q_age_max_ticks",
+    "Q_age_mean_ticks",
+    "trigger_feature_quality_pass"
+  ],
+  "quantized_current_features": [
+    "causal_load_estimate_A",
+    "phase_current_max_A",
+    "phase_current_min_A",
+    "current_imbalance_A"
+  ],
+  "forbidden_online_features": [
+    "state_id",
+    "group_id",
+    "transition_group",
+    "split",
+    "final_load_A",
+    "future_slew_command",
+    "slew_A_per_us",
+    "actual_safe",
+    "best_ton_label",
+    "best_objective_score",
+    "objective_score",
+    "future_waveform",
+    "xsim_case_hash"
+  ],
+  "current_adc_counts_per_A": 205,
+  "current_feature_quantization_A": 0.0048780487804878049,
+  "quantization_rule": "round(current_A * current_adc_counts_per_A)",
+  "ton_codebook": [
+    28,
+    32,
+    36,
+    40,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54
+  ],
+  "baseline_nq": 46,
+  "audited_state_count": 126,
+  "observation_class_count": 70,
+  "multi_state_alias_class_count": 28,
+  "oracle_conflict_class_count": 28,
+  "conflicting_state_count": 84,
+  "no_common_safe_alias_class_count": 0,
+  "weighted_irreducible_regret_all_aliases": 0.010005007719759608,
+  "weighted_irreducible_regret_multi_state_aliases": 0.015007511579639411,
+  "weighted_irreducible_regret_conflicting_aliases": 0.015007511579639411,
+  "held_out_direction_fixed_mean_regret": 0.023683658951156195,
+  "t080_020_slew_oracle_summary": [
+    {
+      "slew_A_per_us": 10,
+      "state_count": 14,
+      "oracle_ton_set": "40",
+      "oracle_ton_36_count": 0,
+      "oracle_ton_40_count": 14,
+      "oracle_distribution": "40:14"
+    },
+    {
+      "slew_A_per_us": 50,
+      "state_count": 14,
+      "oracle_ton_set": "36",
+      "oracle_ton_36_count": 14,
+      "oracle_ton_40_count": 0,
+      "oracle_distribution": "36:14"
+    },
+    {
+      "slew_A_per_us": 100,
+      "state_count": 14,
+      "oracle_ton_set": "36",
+      "oracle_ton_36_count": 14,
+      "oracle_ton_40_count": 0,
+      "oracle_distribution": "36:14"
+    }
+  ],
+  "t080_020_focus_classes": [
+    {
+      "alias_class_id": 1,
+      "state_id_set": "STATE_T080_020_R010_L080_S0_B2;STATE_T080_020_R050_L080_S0_B2;STATE_T080_020_R100_L080_S0_B2",
+      "slew_A_per_us_set": "10;50;100",
+      "oracle_ton_set": "36;40",
+      "oracle_conflict": true,
+      "common_safe_ton_count": 10,
+      "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+      "best_common_ton": 36,
+      "mean_irreducible_regret": 0.023720523527236637,
+      "max_irreducible_regret": 0.07116157058170991,
+      "representative_state_id": "STATE_T080_020_R010_L080_S0_B2"
+    },
+    {
+      "alias_class_id": 10,
+      "state_id_set": "STATE_T080_020_R010_L080_S0_B3;STATE_T080_020_R050_L080_S0_B3;STATE_T080_020_R100_L080_S0_B3",
+      "slew_A_per_us_set": "10;50;100",
+      "oracle_ton_set": "36;40",
+      "oracle_conflict": true,
+      "common_safe_ton_count": 10,
+      "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+      "best_common_ton": 40,
+      "mean_irreducible_regret": 0.022919871612926634,
+      "max_irreducible_regret": 0.036448661976969943,
+      "representative_state_id": "STATE_T080_020_R010_L080_S0_B3"
+    },
+    {
+      "alias_class_id": 3,
+      "state_id_set": "STATE_T080_020_R010_L080_S0_B4;STATE_T080_020_R050_L080_S0_B4;STATE_T080_020_R100_L080_S0_B4",
+      "slew_A_per_us_set": "10;50;100",
+      "oracle_ton_set": "36;40",
+      "oracle_conflict": true,
+      "common_safe_ton_count": 10,
+      "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+      "best_common_ton": 40,
+      "mean_irreducible_regret": 0.01944501431303669,
+      "max_irreducible_regret": 0.03500363312179,
+      "representative_state_id": "STATE_T080_020_R010_L080_S0_B4"
+    },
+    {
+      "alias_class_id": 11,
+      "state_id_set": "STATE_T080_020_R010_L080_S0_B1;STATE_T080_020_R050_L080_S0_B1;STATE_T080_020_R100_L080_S0_B1",
+      "slew_A_per_us_set": "10;50;100",
+      "oracle_ton_set": "36;40",
+      "oracle_conflict": true,
+      "common_safe_ton_count": 10,
+      "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+      "best_common_ton": 36,
+      "mean_irreducible_regret": 0.01910811075272334,
+      "max_irreducible_regret": 0.057324332258170019,
+      "representative_state_id": "STATE_T080_020_R010_L080_S0_B1"
+    }
+  ],
+  "action_selection_rule": "minimum mean objective over the intersection of the frozen safe masks",
+  "regret_definition": "selected_objective_score - best_objective_score",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "OBSERVATION_ALIAS_ORACLE_CONFLICT",
+  "recommended_next_gate": "BUILD_POST_TRIGGER_CAUSAL_OBSERVATION_WINDOW",
+  "artifacts": {
+    "alias_classes_csv": "results/ton_value_learning_i6b/ton_causal_alias_classes_i6b.csv",
+    "summary_json": "results/ton_value_learning_i6b/ton_causal_identifiability_summary_i6b.json",
+    "report_markdown": "results/ton_value_learning_i6b/TON_CAUSAL_IDENTIFIABILITY_REPORT_I6B.md"
+  },
+  "generated_utc": "2026-08-03T03:44:12.142Z",
+  "pass": true
+}

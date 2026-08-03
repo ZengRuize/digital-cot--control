@@ -1,0 +1,16 @@
+I6B_RUN_STARTED_UTC=2026-08-03T03:41:24.137Z
+I6B_MATLAB_VERSION=24.2.0.2740171 (R2024b) Update 1
+I6B_PROJECT_ROOT=C:\Users\zengruize\Documents\design\work\design_i6b
+I6B_RUN_STATUS=FAIL
+错误使用 sprintf
+格式无效。
+
+出错 audit_ton_causal_identifiability_i6b>writeScientificReport (第 530 行)
+  lines(end + 1) = sprintf([ ...
+                   ^^^^^^^^^^^^^
+出错 audit_ton_causal_identifiability_i6b (第 161 行)
+writeScientificReport(reportPath, report, config);
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run_ton_causal_identifiability_i6b (第 32 行)
+    capturedOutput = evalc([ ...
+                     ^^^^^^^^^^^

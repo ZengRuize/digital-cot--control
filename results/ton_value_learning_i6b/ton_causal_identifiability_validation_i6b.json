@@ -1,0 +1,227 @@
+{
+  "schema_version": "i6b.ton_causal_identifiability_validation.v1",
+  "validation_status": "PASS",
+  "execution_status": "PASS",
+  "source_i6a_commit": "8649fe3ed9004bfe35f090819645f317d9f349ab",
+  "matlab_version": "24.2.0.2740171 (R2024b) Update 1",
+  "audited_state_count": 126,
+  "observation_class_count": 70,
+  "check_count": 14,
+  "passed_check_count": 14,
+  "checks": [
+    {
+      "id": 1,
+      "name": "execution_status_pass",
+      "pass": true,
+      "detail": "summary.execution_status=PASS"
+    },
+    {
+      "id": 2,
+      "name": "audited_state_count_matches_i6a",
+      "pass": true,
+      "detail": "audited=126, i6A_controllable=126"
+    },
+    {
+      "id": 3,
+      "name": "observation_class_count_positive",
+      "pass": true,
+      "detail": "classes=70"
+    },
+    {
+      "id": 4,
+      "name": "one_class_per_audited_state",
+      "pass": true,
+      "detail": "states=126, class_members=126"
+    },
+    {
+      "id": 5,
+      "name": "candidate_ton_codebook_frozen",
+      "pass": true,
+      "detail": "codebook=28/32/36/40/44/46/48/50/52/54"
+    },
+    {
+      "id": 6,
+      "name": "observation_key_excludes_forbidden",
+      "pass": true,
+      "detail": "forbidden_in_key_source=NONE"
+    },
+    {
+      "id": 7,
+      "name": "current_quantization_matches_config",
+      "pass": true,
+      "detail": "counts_per_A=205"
+    },
+    {
+      "id": 8,
+      "name": "regret_nonnegative_and_recomputed",
+      "pass": true,
+      "detail": "minimum_recomputed_regret=0"
+    },
+    {
+      "id": 9,
+      "name": "oracle_conflict_definition_exact",
+      "pass": true,
+      "detail": "conflict_classes=28"
+    },
+    {
+      "id": 10,
+      "name": "common_safe_intersection_exact",
+      "pass": true,
+      "detail": "empty_common_safe_classes=0"
+    },
+    {
+      "id": 11,
+      "name": "best_common_ton_mean_objective_minimum",
+      "pass": true,
+      "detail": "independent objective-matrix recomputation"
+    },
+    {
+      "id": 12,
+      "name": "generated_output_schema_valid",
+      "pass": true,
+      "detail": "summary_schema=i6b.ton_causal_identifiability.v2"
+    },
+    {
+      "id": 13,
+      "name": "i6a_input_hashes_recorded",
+      "pass": true,
+      "detail": "recorded=4, expected=4"
+    },
+    {
+      "id": 14,
+      "name": "i6a_inputs_and_protected_trees_unchanged",
+      "pass": true,
+      "detail": "input_diff=0, protected_diff=0, tree_pass=1, normative_pass=1"
+    }
+  ],
+  "i6a_input_diff_count": 0,
+  "i6a_input_diff_paths": [],
+  "i6a_protected_diff_count": 0,
+  "i6a_protected_diff_paths": [],
+  "protected_tree_hashes": [
+    {
+      "path": "model",
+      "expected_sha1": "9f4c992f3d78e80221045e34ec8623c67b9f2e9f",
+      "actual_sha1": "9f4c992f3d78e80221045e34ec8623c67b9f2e9f",
+      "pass": true
+    },
+    {
+      "path": "rtl",
+      "expected_sha1": "c1ca052b2626966bc11a9465b04219a4c9b79c05",
+      "actual_sha1": "c1ca052b2626966bc11a9465b04219a4c9b79c05",
+      "pass": true
+    },
+    {
+      "path": "verification/ton_code_only_vivado_cosim_i6a/rtl",
+      "expected_sha1": "0570d6f3a96cda5df6f446d5f7bbe438ab40b058",
+      "actual_sha1": "0570d6f3a96cda5df6f446d5f7bbe438ab40b058",
+      "pass": true
+    }
+  ],
+  "i6a_normative_hashes": [
+    {
+      "file": "NORMATIVE_ARTIFACTS.txt",
+      "expected_sha256": "15BE1842748D864B8AAA353F8892B3987CFBBF048983E1B9F50EC359D6FFA81F",
+      "actual_sha256": "15BE1842748D864B8AAA353F8892B3987CFBBF048983E1B9F50EC359D6FFA81F",
+      "pass": true
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "expected_sha256": "AF2332C07AC148F56D5013DE37B404F07A8521A623E570FE71357FC22C47D4FB",
+      "actual_sha256": "AF2332C07AC148F56D5013DE37B404F07A8521A623E570FE71357FC22C47D4FB",
+      "pass": true
+    }
+  ],
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "OBSERVATION_ALIAS_ORACLE_CONFLICT",
+  "scientific_observations": {
+    "t080_020_slew_oracle_summary": [
+      {
+        "slew_A_per_us": 10,
+        "state_count": 14,
+        "oracle_ton_36_count": 0,
+        "oracle_ton_40_count": 14,
+        "oracle_ton_mode": 40,
+        "oracle_distribution": "40:14"
+      },
+      {
+        "slew_A_per_us": 50,
+        "state_count": 14,
+        "oracle_ton_36_count": 14,
+        "oracle_ton_40_count": 0,
+        "oracle_ton_mode": 36,
+        "oracle_distribution": "36:14"
+      },
+      {
+        "slew_A_per_us": 100,
+        "state_count": 14,
+        "oracle_ton_36_count": 14,
+        "oracle_ton_40_count": 0,
+        "oracle_ton_mode": 36,
+        "oracle_distribution": "36:14"
+      }
+    ],
+    "t080_three_slew_alias_class_count": 14,
+    "t080_three_slew_conflict_class_count": 14,
+    "r010_oracle_mode_is_40": true,
+    "r050_oracle_mode_is_36": true,
+    "r100_oracle_mode_is_36": true,
+    "t080_020_focus_classes": [
+      {
+        "alias_class_id": 1,
+        "state_id_set": "STATE_T080_020_R010_L080_S0_B2;STATE_T080_020_R050_L080_S0_B2;STATE_T080_020_R100_L080_S0_B2",
+        "slew_A_per_us_set": "10;50;100",
+        "oracle_ton_set": "36;40",
+        "oracle_conflict": true,
+        "common_safe_ton_count": 10,
+        "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+        "best_common_ton": 36,
+        "mean_irreducible_regret": 0.023720523527236637,
+        "max_irreducible_regret": 0.07116157058170991,
+        "representative_state_id": "STATE_T080_020_R010_L080_S0_B2"
+      },
+      {
+        "alias_class_id": 10,
+        "state_id_set": "STATE_T080_020_R010_L080_S0_B3;STATE_T080_020_R050_L080_S0_B3;STATE_T080_020_R100_L080_S0_B3",
+        "slew_A_per_us_set": "10;50;100",
+        "oracle_ton_set": "36;40",
+        "oracle_conflict": true,
+        "common_safe_ton_count": 10,
+        "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+        "best_common_ton": 40,
+        "mean_irreducible_regret": 0.022919871612926634,
+        "max_irreducible_regret": 0.036448661976969943,
+        "representative_state_id": "STATE_T080_020_R010_L080_S0_B3"
+      },
+      {
+        "alias_class_id": 3,
+        "state_id_set": "STATE_T080_020_R010_L080_S0_B4;STATE_T080_020_R050_L080_S0_B4;STATE_T080_020_R100_L080_S0_B4",
+        "slew_A_per_us_set": "10;50;100",
+        "oracle_ton_set": "36;40",
+        "oracle_conflict": true,
+        "common_safe_ton_count": 10,
+        "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+        "best_common_ton": 40,
+        "mean_irreducible_regret": 0.01944501431303669,
+        "max_irreducible_regret": 0.03500363312179,
+        "representative_state_id": "STATE_T080_020_R010_L080_S0_B4"
+      },
+      {
+        "alias_class_id": 11,
+        "state_id_set": "STATE_T080_020_R010_L080_S0_B1;STATE_T080_020_R050_L080_S0_B1;STATE_T080_020_R100_L080_S0_B1",
+        "slew_A_per_us_set": "10;50;100",
+        "oracle_ton_set": "36;40",
+        "oracle_conflict": true,
+        "common_safe_ton_count": 10,
+        "common_safe_ton_set": "28;32;36;40;44;46;48;50;52;54",
+        "best_common_ton": 36,
+        "mean_irreducible_regret": 0.01910811075272334,
+        "max_irreducible_regret": 0.057324332258170019,
+        "representative_state_id": "STATE_T080_020_R010_L080_S0_B1"
+      }
+    ],
+    "held_out_b1_mean_regret": 0.023683658951156195
+  },
+  "generated_utc": "2026-08-03T03:44:14.119Z",
+  "pass": true
+}

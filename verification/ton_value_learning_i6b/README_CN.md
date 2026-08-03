@@ -35,7 +35,7 @@ N_Q^*=\arg\min_{N_Q\in\mathcal C_{\rm safe}(\mathbf{x}_k)}
 
 ```matlab
 addpath('verification/ton_value_learning_i6b');
-report = audit_ton_causal_identifiability_i6b();
+[report, validation] = run_ton_causal_identifiability_i6b();
 ```
 
 输入：
@@ -48,6 +48,9 @@ report = audit_ton_causal_identifiability_i6b();
 
 - `results/ton_value_learning_i6b/ton_causal_alias_classes_i6b.csv`
 - `results/ton_value_learning_i6b/ton_causal_identifiability_summary_i6b.json`
+- `results/ton_value_learning_i6b/ton_causal_identifiability_validation_i6b.json`
+- `results/ton_value_learning_i6b/TON_CAUSAL_IDENTIFIABILITY_REPORT_I6B.md`
+- `results/ton_value_learning_i6b/ton_causal_identifiability_i6b.log`
 
 审计按照冻结的 `205 count/A` 电流量化分辨率构造在线观测等价类。对每个等价类：
 
@@ -117,3 +120,28 @@ IDENTIFIABILITY_LIMITED
 - false-safe、空安全掩码和 fallback 次数。
 
 任何 `false-safe > 0` 的模型不得进入 RTL 部署阶段。
+
+## 6. i6B-0 冻结结果
+
+MATLAB R2024b Update 1 的正式执行结果为：
+
+```text
+I6B_IDENTIFIABILITY_EXECUTION_STATUS=PASS
+I6B_IDENTIFIABILITY_SCIENTIFIC_STATUS=IDENTIFIABILITY_LIMITED
+I6B_IDENTIFIABILITY_VALIDATION=PASS
+I6B_IDENTIFIABILITY_VALIDATION_CHECKS=14/14
+I6A_PROTECTED_DIFF_COUNT=0
+```
+
+冻结数据得到 126 个受审状态、70 个观测等价类、28 个多状态冲突类和 84 个冲突状态。全部冲突类都有公共安全动作；没有公共安全动作的类数量为 0。具体数值以自动生成的 summary JSON 和科研报告为准。
+
+T080_020 的实际结果是 R010 的 14 个状态全部以 `NQ=40` 为 oracle，而 R050/R100 各 14 个状态全部以 `NQ=36` 为 oracle。`L080_S0_B1...B4` 的公共安全集合都包含完整 10 码本，但 best common Ton 随相状态为 36 或 40，形成非零不可约 regret。
+
+完整性清单使用以下命令生成并复验：
+
+```powershell
+pwsh -NoProfile -File .\verification\ton_value_learning_i6b\generate_i6b_sha256.ps1 -ProjectRoot (Resolve-Path '.').Path
+pwsh -NoProfile -File .\verification\ton_value_learning_i6b\generate_i6b_sha256.ps1 -ProjectRoot (Resolve-Path '.').Path -Verify
+```
+
+调试期失败日志保存在 `results/ton_value_learning_i6b/logs/`，不会因最终 PASS 被删除；这些日志也进入规范 SHA256 清单。

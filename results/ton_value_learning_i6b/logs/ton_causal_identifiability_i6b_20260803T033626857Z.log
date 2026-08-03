@@ -1,0 +1,16 @@
+I6B_RUN_STARTED_UTC=2026-08-03T03:35:30.185Z
+I6B_MATLAB_VERSION=24.2.0.2740171 (R2024b) Update 1
+I6B_PROJECT_ROOT=C:\Users\zengruize\Documents\design\work\design_i6b
+I6B_RUN_STATUS=FAIL
+错误使用 contains
+第一个参数 必须为文本。
+
+出错 validate_ton_causal_identifiability_i6b>summarizeScientificEvidence (第 471 行)
+    contains(classes.slew_A_per_us_set, '10') & ...
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 validate_ton_causal_identifiability_i6b (第 213 行)
+validation.scientific_observations = summarizeScientificEvidence( ...
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run_ton_causal_identifiability_i6b (第 30 行)
+    capturedOutput = evalc([ ...
+                     ^^^^^^^^^^^

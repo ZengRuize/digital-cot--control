@@ -1,0 +1,13 @@
+I6B_RUN_STARTED_UTC=2026-08-03T03:36:26.873Z
+I6B_MATLAB_VERSION=24.2.0.2740171 (R2024b) Update 1
+I6B_PROJECT_ROOT=C:\Users\zengruize\Documents\design\work\design_i6b
+I6B_RUN_STATUS=FAIL
+错误使用 assert
+i6B validation failed first at i6a_input_hashes_recorded.
+
+出错 validate_ton_causal_identifiability_i6b (第 234 行)
+assert(all(checkPass), 'i6b:ValidationFailed', ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+出错 run_ton_causal_identifiability_i6b (第 30 行)
+    capturedOutput = evalc([ ...
+                     ^^^^^^^^^^^

@@ -1,0 +1,14 @@
+I6B_RUN_STARTED_UTC=2026-08-03T03:33:23.560Z
+I6B_MATLAB_VERSION=24.2.0.2740171 (R2024b) Update 1
+I6B_PROJECT_ROOT=C:\Users\zengruize\Documents\design\work\design_i6b
+I6B_AUDIT_EXECUTION_STATUS=PASS
+I6B_AUDIT_SCIENTIFIC_STATUS=IDENTIFIABILITY_LIMITED
+I6B_AUDITED_STATE_COUNT=126
+I6B_OBSERVATION_CLASS_COUNT=70
+I6B_ORACLE_CONFLICT_CLASS_COUNT=28
+I6B_VALIDATION_STATUS=FAIL
+FIRST_EXECUTION_FAILURE=validate_ton_causal_identifiability_i6b:42
+ERROR_IDENTIFIER=MATLAB:table:UnrecognizedVarName
+ERROR_MESSAGE=无法识别表变量名称 'observation_key'。
+ROOT_CAUSE=readtable auto-detected the repeated pipe characters inside observation_key as delimiters; the generated CSV header itself was correct.
+CORRECTIVE_ACTION=All CSV imports now freeze Delimiter=','; no i6A data or scientific criterion was changed.
