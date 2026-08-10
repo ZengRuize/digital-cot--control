@@ -1,0 +1,76 @@
+{
+  "schema_version": "i6b3.frozen_input_audit.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "branch": "research/ton-advantage-ranking-i6b3",
+  "head": "8c180dc1e1172edbc035c54d349a750a5b80a265",
+  "base_commit": "8c180dc1e1172edbc035c54d349a750a5b80a265",
+  "missing_files": [],
+  "windows_present": [
+    0,
+    16
+  ],
+  "state_counts": {
+    "d0_TRAIN": 112,
+    "d0_TEST_HELD_OUT": 42,
+    "d0_OOD": 42,
+    "d16_TRAIN": 112,
+    "d16_TEST_HELD_OUT": 42,
+    "d16_OOD": 42
+  },
+  "same_state_ten_actions": true,
+  "same_state_same_split": true,
+  "codebook_exact": true,
+  "codebook": [
+    28,
+    32,
+    36,
+    40,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54
+  ],
+  "safe_mask_nonmissing_count": 3920,
+  "group_leakage": 0,
+  "state_split_leakage": 0,
+  "alias_leakage": 0,
+  "future_leakage": 0,
+  "false_safe_count": 0,
+  "fixed46_counterfactual_present": true,
+  "i6b2_metric_reproduction": [
+    {
+      "window_ticks": 0,
+      "m3_recalculated": 0.023683658951156195,
+      "m3_frozen": 0.0236836589511562,
+      "m3_abs_error": 3.469446951953614e-18,
+      "b5_recalculated": 0.023683658951156195,
+      "b5_frozen": 0.0236836589511562,
+      "b5_abs_error": 3.469446951953614e-18
+    },
+    {
+      "window_ticks": 16,
+      "m3_recalculated": 0.01829000560508977,
+      "m3_frozen": 0.0182900056050898,
+      "m3_abs_error": 2.7755575615628914e-17,
+      "b5_recalculated": 0.02581732983841595,
+      "b5_frozen": 0.025817329838416,
+      "b5_abs_error": 4.85722573273506e-17
+    }
+  ],
+  "source_sha256": {
+    "results/ton_post_trigger_i6b1/post_trigger_decision_pairs.csv": "D711EF43666C26F7010EBD842221BF985D506B511117C648A0079527F52A1289",
+    "results/ton_post_trigger_i6b1/post_trigger_state_summary.csv": "5B37F55E44353D2DF994D68C125DB93D3EA0CB4B2092D20F1735743F23A20863",
+    "results/ton_post_trigger_i6b1/post_trigger_feature_manifest.json": "C430BB32CDB5B44FC9BBC3B5E7745A29982A71541E3AE1298E4835FB0DF6317E",
+    "results/ton_post_trigger_i6b1/post_trigger_split_manifest.json": "206EF6543A2D64C96469466BB7604D7418961FC64C76CEB5062001FCFECA64FB",
+    "results/ton_post_trigger_i6b1/post_trigger_dataset_readiness.json": "E3447A3CA7237BF4453A580A52EC5126D162D4E7B544EFAB8DC8E61CBFB8D10B",
+    "results/ton_value_learning_i6b2/ton_value_learning_metrics.csv": "A8F122DDE5099B504E02FBDF97F786DFE209AD7900FF607EFB3EFC95BD726240",
+    "results/ton_value_learning_i6b2/ton_value_learning_predictions.csv": "0A992733F56370A54B52FB4DECE020049A818ED8EF199530C44B7E46EBA97B7C",
+    "results/ton_value_learning_i6b2/ton_value_learning_model_registry.json": "8396515052C47C5CC1F0F86BF4655D0F1EB050F18D25225FC172CD01D6FE63FD",
+    "results/ton_value_learning_i6b2/ton_value_learning_window_comparison.csv": "565557F5454F30761F27CAF88BFC0D42761E9B8CF52EBEBC14778F191B962A4A",
+    "results/ton_value_learning_i6b2/ton_value_learning_report_summary.json": "1244AB6B6E83D1BC59952148DC0F1739E48B33FFF0CF9BD531C4D3D6CB7FE363"
+  },
+  "pass": true
+}

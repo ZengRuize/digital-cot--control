@@ -1,0 +1,37 @@
+{
+  "vout_max_abs_delta_mV": 0,
+  "vout_rmse_delta_mV": 0,
+  "comparison_start_s": 0,
+  "comparison_stop_s": 0.00205,
+  "nonfinite_value_count": 0,
+  "q_mismatch_count": 0,
+  "internal_mismatch_count": 0,
+  "internal_mismatch_by_signal": {
+    "state": 0,
+    "iave_adc": 0,
+    "accumulator": 0,
+    "set_bus": 0
+  },
+  "phase_current_max_abs_delta_A": 0,
+  "phase_current_rmse_delta_A": 0,
+  "plateau_mean_max_delta_mV": 0,
+  "plateau_ripple_max_delta_mV": 0,
+  "event_undershoot_max_delta_mV": 0,
+  "event_overshoot_max_delta_mV": 0,
+  "pass_waveform_match": true,
+  "native_model": "F:\\DigitalCOTTemp\\zengruize\\i6b3_advantage_ranking\\model\\four_phase_dcot_native_bittrue.slx",
+  "rtl_model": "F:\\DigitalCOTTemp\\zengruize\\i6b3_advantage_ranking\\model\\four_phase_dcot_rtl_cosim.slx",
+  "logic_sample_s": 4.1666666666666668E-9,
+  "adc_sample_s": 4E-8,
+  "current_adc_delay_s": 2E-7,
+  "powergui_sample_s": 2E-9,
+  "max_step_s": 2E-9,
+  "load_profile_A": [
+    10,
+    60,
+    100,
+    50,
+    20
+  ],
+  "pass": true
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "i6b3.validation.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "branch": "research/ton-advantage-ranking-i6b3",
+  "base_commit": "8c180dc1e1172edbc035c54d349a750a5b80a265",
+  "missing_files": [],
+  "false_safe_count": 0,
+  "ood_abstain_pass": true,
+  "logo_fold_pass": true,
+  "figure_count": 13,
+  "fixed46_curve_baseline": true,
+  "fixed46_waveform_baseline": true,
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "future_leakage": 0,
+  "protected_diff_count": 0,
+  "protected_diff_files": [],
+  "matlab_version": "24.2.0.2740171 (R2024b) Update 1",
+  "matlab_release": "2024b",
+  "pass": true
+}

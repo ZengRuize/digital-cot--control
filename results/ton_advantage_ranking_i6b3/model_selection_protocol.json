@@ -1,0 +1,33 @@
+{
+  "schema_version": "i6b3.model_selection_protocol.v1",
+  "seed": 20260810,
+  "outer_validation": "Leave-One-Transition-Group-Out on frozen TRAIN",
+  "outer_group_key": "transition_group",
+  "inner_hyperparameter_group_key": "group_id",
+  "selection_uses_test": false,
+  "selection_uses_ood": false,
+  "safety_precondition": "false_safe_count == 0",
+  "primary": "lowest CV_mean_regret",
+  "tie_break_1": "lowest CV_worst_group_regret",
+  "tie_break_2": "higher oracle_agreement",
+  "tie_break_3": "simpler model",
+  "ridge_lambdas": [
+    1e-06,
+    1e-05,
+    0.0001,
+    0.001,
+    0.01,
+    0.1,
+    1.0,
+    10.0,
+    100.0
+  ],
+  "physics_lambdas": [
+    0.0001,
+    0.01,
+    1.0
+  ],
+  "margin_scale_rule": "median nonzero abs(DeltaJ) from current training partition only",
+  "test_role": "one-time external diagnostic after TRAIN-CV selection",
+  "ood_role": "safe abstention diagnostic only"
+}

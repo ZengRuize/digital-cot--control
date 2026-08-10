@@ -1,0 +1,1 @@
+PASS cycles=12000 seed=0x13579bdf random=11488 negative=10783 q_edges=29,29,30,30

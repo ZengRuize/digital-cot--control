@@ -1,0 +1,4 @@
+i6B-3 pre-commit artifact-verifier hardening (preserved)
+Date: 2026-08-10
+Observation: Git line-ending normalization means a working-tree byte hash can differ from the committed blob on a fresh checkout.
+Disposition: generate SHA256SUMS_I6B3 from Git index blobs and verify final artifacts directly against commit blobs. This changes no scientific data.

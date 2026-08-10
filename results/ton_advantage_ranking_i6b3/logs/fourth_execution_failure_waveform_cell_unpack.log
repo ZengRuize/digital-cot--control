@@ -1,0 +1,6 @@
+i6B-3 recovered waveform-figure failure (preserved)
+Date: 2026-08-10
+Stage: representative fixed46 waveform plot
+Failure: max received a cell array instead of numeric phase-current samples.
+Cause: frozen representative_waveforms.mat stores per-phase current and Ton latch traces as 1x4 cell arrays.
+Disposition: unpack the four frozen phase traces explicitly and plot their maximum/combined events. No simulation rerun or evidence mutation.

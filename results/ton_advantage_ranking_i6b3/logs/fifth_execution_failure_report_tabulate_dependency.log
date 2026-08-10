@@ -1,0 +1,5 @@
+i6B-3 recovered report-generation failure (preserved)
+Date: 2026-08-10
+Stage: Markdown report generation
+Failure: pandas DataFrame.to_markdown required the unavailable optional package tabulate.
+Disposition: generate the same Markdown table directly with deterministic string formatting. No package installation and no scientific-data change.

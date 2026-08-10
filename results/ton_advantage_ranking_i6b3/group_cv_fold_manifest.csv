@@ -1,0 +1,9 @@
+window_ticks,fold_index,validation_transition_group,train_state_count,validation_state_count,train_safe_pair_count,validation_safe_pair_count
+0,1,T010_020,98,14,603,140
+0,2,T020_080,70,42,700,43
+0,3,T021_030,98,14,603,140
+0,4,T100_050,70,42,323,420
+16,1,T010_020,98,14,603,140
+16,2,T020_080,70,42,700,43
+16,3,T021_030,98,14,603,140
+16,4,T100_050,70,42,323,420

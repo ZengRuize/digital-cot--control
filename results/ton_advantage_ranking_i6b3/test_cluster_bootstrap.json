@@ -1,0 +1,31 @@
+{
+  "schema_version": "i6b3.cluster_bootstrap.v1",
+  "windows": {
+    "d0": {
+      "window_ticks": 0,
+      "selected_model": "M3C_STATE_CENTERED_VALUE",
+      "cluster_key": "group_id (shared snapshot/base-state family)",
+      "cluster_count": 14,
+      "bootstrap_repetitions": 10000,
+      "seed": 20260810,
+      "observed_mean_DeltaR": -0.0019387188125719046,
+      "bootstrap_mean": -0.0019479935751936512,
+      "ci95_low": -0.0036184919612337707,
+      "ci95_high": -0.0002674817014397144,
+      "probability_mean_DeltaR_lt_0": 0.9886
+    },
+    "d16": {
+      "window_ticks": 16,
+      "selected_model": "M8_PHYSICS_ADVANTAGE_RESIDUAL",
+      "cluster_key": "group_id (shared snapshot/base-state family)",
+      "cluster_count": 14,
+      "bootstrap_repetitions": 10000,
+      "seed": 20260826,
+      "observed_mean_DeltaR": 0.09274451381859643,
+      "bootstrap_mean": 0.09223321899773805,
+      "ci95_low": 0.04382749715920323,
+      "ci95_high": 0.13863236336985058,
+      "probability_mean_DeltaR_lt_0": 0.0001
+    }
+  }
+}

@@ -1,0 +1,5 @@
+i6B-3 pre-commit scientific-output correction (preserved)
+Date: 2026-08-10
+Stage: physics residual mode-conditioned value error
+Observed issue: TRAIN mean_value_error was infinite because unsafe/nonfinite counterfactual objective rows were included.
+Disposition: compute value error only on frozen safe_mask rows with finite prediction and objective. Policy selection, regret, objective, safe_mask, split, and historical evidence are unchanged.

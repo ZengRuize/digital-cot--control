@@ -1,0 +1,6 @@
+i6B-3 recovered validation-report failure (preserved)
+Date: 2026-08-10
+Stage: validate_i6b3 report serialization
+Failure: MATLAB scalar struct constructor received cell arrays with incompatible dimensions.
+Cause: missing_files and protected_diff_files were passed directly into a multi-field struct constructor.
+Disposition: construct one scalar report and assign cell-array fields explicitly. Validation gate values are unchanged.

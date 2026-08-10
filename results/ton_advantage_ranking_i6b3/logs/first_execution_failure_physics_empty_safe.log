@@ -1,0 +1,7 @@
+i6B-3 first lightweight execution failure (preserved)
+Date: 2026-08-10
+Stage: physics_residual_mode_analysis
+Failure: ValueError: attempt to get argmin of an empty sequence
+Location: old_m4_state, frozen M4 policy reconstruction
+Cause: some frozen TRAIN states have an empty safe action set; the diagnostic path attempted argmin before applying ABSTAIN_REQUIRED.
+Disposition: retain evidence; handle empty safe sets as abstain without changing safe_mask, objective, split, model/rtl, or any historical evidence.

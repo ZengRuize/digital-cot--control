@@ -1,0 +1,6 @@
+i6B-3 recovered figure-generation failure (preserved)
+Date: 2026-08-10
+Stage: generate_i6b3_figures / candidate value curves
+Failure: MATLAB logical conversion from string is unsupported.
+Cause: pandas serialized safe_mask as True/False; readtable with TextType=string preserved it as string.
+Disposition: parse True/False explicitly. No scientific data, safe_mask value, split, model, or historical evidence changed.

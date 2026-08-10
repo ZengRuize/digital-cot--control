@@ -1,0 +1,25 @@
+{
+  "schema_version": "i6b3.ranking_dataset.v1",
+  "unsafe_actions_in_formal_loss": 0,
+  "windows": [
+    {
+      "window_ticks": 0,
+      "training_state_count": 84,
+      "safe_action_count": 743,
+      "pair_count": 3195,
+      "min_pairs_per_state": 3,
+      "max_pairs_per_state": 45,
+      "zero_margin_pair_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "training_state_count": 84,
+      "safe_action_count": 743,
+      "pair_count": 3195,
+      "min_pairs_per_state": 3,
+      "max_pairs_per_state": 45,
+      "zero_margin_pair_count": 0
+    }
+  ],
+  "pass": true
+}

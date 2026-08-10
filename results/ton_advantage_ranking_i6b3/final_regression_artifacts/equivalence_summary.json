@@ -1,0 +1,123 @@
+{
+  "model": "F:\\DigitalCOTTemp\\zengruize\\i6b3_advantage_ranking\\model\\four_phase_dcot_logic_native.slx",
+  "rtl_trace": "F:\\DigitalCOTTemp\\zengruize\\i6b3_advantage_ranking\\results\\rtl_equivalence_trace.csv",
+  "cycle_count": 12000,
+  "logic_sample_s": 4.1666666666666668E-9,
+  "registered_alignment": "native sample k+1 == RTL cycle k",
+  "combinational_ocp_alignment": "native sample k == RTL cycle k",
+  "signals": [
+    {
+      "name": "Q1",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "Q2",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "Q3",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "Q4",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "state_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "iave_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "accumulator_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "vtr_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "set_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "ton_reset_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "ocp_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    },
+    {
+      "name": "pwm_reset_bus_mon",
+      "mismatch_count": 0,
+      "unknown_count": 0,
+      "fractional_count": 0,
+      "first_mismatch_cycle": -1,
+      "first_native_value": null,
+      "first_rtl_value": null
+    }
+  ],
+  "total_mismatches": 0,
+  "unknown_count": 0,
+  "fractional_integer_signal_count": 0,
+  "forbidden_function_block_count": 0,
+  "pass": true
+}

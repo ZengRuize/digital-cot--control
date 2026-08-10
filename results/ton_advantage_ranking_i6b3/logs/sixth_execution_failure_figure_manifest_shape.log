@@ -1,0 +1,6 @@
+i6B-3 recovered validation failure (preserved)
+Date: 2026-08-10
+Stage: validate_i6b3 figure manifest gate
+Failure: scalar comparison received a comma-separated list from a 13-element struct array.
+Cause: MATLAB struct constructor expanded cellstr(files) into one struct per figure.
+Disposition: construct one scalar manifest and assign the file list as a field. PNG contents and scientific data are unchanged.

@@ -1,0 +1,6 @@
+i6B-3 recovered figure-generation failure (preserved)
+Date: 2026-08-10
+Stage: candidate value curves
+Failure: incompatible array sizes when adding the fixed46 objective to advantage predictions.
+Cause: state_id is shared by P0 and P16; plotting keyed only by state_id produced two fixed46 rows.
+Disposition: key every candidate curve by (state_id, window_ticks), matching the frozen scientific schema. No data or result was changed.

@@ -1,0 +1,23 @@
+{
+  "schema_version": "i6b3.figure_manifest.v1",
+  "figure_count": 13,
+  "files": [
+    "01_group_cv_regret_by_model.png",
+    "02_group_cv_worst_group_regret.png",
+    "03_absolute_vs_advantage_vs_ranking.png",
+    "04_test_statewise_delta_regret_vs_B5.png",
+    "05_test_cluster_bootstrap_delta_regret.png",
+    "06_win_tie_loss_vs_B5.png",
+    "07_nn_distance_vs_regret.png",
+    "08_candidate_value_curve_train_examples.png",
+    "09_candidate_value_curve_test_examples.png",
+    "10_physics_absolute_vs_advantage_residual.png",
+    "11_window_0_vs_16_group_robustness.png",
+    "12_oracle_top2_agreement_comparison.png",
+    "13_representative_waveform_fixed46_baseline.png"
+  ],
+  "fixed46_baseline_in_candidate_curves": true,
+  "fixed46_baseline_in_representative_waveform": true,
+  "source": "Frozen i6B-1/i6B-2 counterfactual and waveform evidence",
+  "pass": true
+}
