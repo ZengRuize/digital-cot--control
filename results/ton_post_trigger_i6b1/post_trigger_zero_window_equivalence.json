@@ -1,0 +1,29 @@
+{
+  "schema_version": "i6b1.zero_window_equivalence.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "source_i6a_commit": "8649fe3ed9004bfe35f090819645f317d9f349ab",
+  "source_i6a_run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+  "zero_window_ticks": 0,
+  "pair_count": 1960,
+  "mismatch_count": 0,
+  "decision_objective_mismatch_count": 0,
+  "safe_mask_mismatch_count": 0,
+  "first_mismatch": {
+    "position": 0,
+    "pair_id": "NONE",
+    "field": "NONE",
+    "expected": "",
+    "actual": ""
+  },
+  "state_set_match": true,
+  "codebook_match": true,
+  "objective_definition_match": true,
+  "event_time_source_match": true,
+  "command_trajectory_definition_match": true,
+  "command_trajectory_definition": "d=0 uses baseline 46 before t0 and candidate_NQ at and after t0, identical to frozen i6A makeTonDataset semantics.",
+  "case_bank_reused_pair_count": 1960,
+  "new_simulation_count": 0,
+  "generated_utc": "2026-08-05T03:21:59.502Z",
+  "pass": true
+}

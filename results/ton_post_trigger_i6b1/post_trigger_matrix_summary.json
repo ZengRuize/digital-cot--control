@@ -1,0 +1,64 @@
+{
+  "schema_version": "i6b1.delayed_matrix.v1",
+  "execution_status": "PASS",
+  "scientific_status": "PENDING_SAFETY_AND_POLICY_ANALYSIS",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "smoke": false,
+  "run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+  "replay_mode": "FULL_FROM_ZERO",
+  "state_count": 196,
+  "windows_ticks": 16,
+  "candidate_codes": [
+    28,
+    32,
+    36,
+    40,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54
+  ],
+  "pair_count": 1960,
+  "completed_pair_count": 1960,
+  "i6b1_case_reuse_count": 1960,
+  "new_simulation_count": 0,
+  "elapsed_s_total": 84244.0678842,
+  "implementation_failure_count": 0,
+  "posthoc_safety_failure_count": 607,
+  "interface_bypass_count": 0,
+  "unknown_count": 0,
+  "ocp_pair_count": 569,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "non_ocp_q_high_width_mismatch_count": 0,
+  "minimum_q_low_ticks_observed": 127,
+  "minimum_dead_time_s_observed": 1.0000000000049032E-8,
+  "decision_to_latch_ticks_min": 0,
+  "decision_to_latch_ticks_median": 2,
+  "decision_to_latch_ticks_max": 48,
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "model_identity_unchanged": true,
+  "generated_utc": "2026-08-05T03:22:31.254Z",
+  "pass": true,
+  "artifacts": {
+    "matrix_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_state_action_matrix.csv",
+      "sha256": "B97A6C6CBD13F9989F35D331ECFC3C41817BEA5EBA3F5A48AA8D733A18E7FB19",
+      "bytes": 1.610118E+6
+    },
+    "matrix_mat": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_state_action_matrix.mat",
+      "sha256": "389FDB3B7A0A286E2C65931869CE7DB5FC04ABFB3CE9A59E6B93FB9714091088",
+      "bytes": 1.163032E+6
+    },
+    "replay_json": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_snapshot_replay_audit.json",
+      "sha256": "798003D1283126B7543541514B0B4984D687A786437E35E44B30B3B04E02C9EB",
+      "bytes": 864
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schema_version": "i6b1.observation_scan.v1",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "D0_CAUSAL_FEATURE_MISMATCH",
+  "run_key": "87397ed55fa7fd226aba379600b57ed9ba13bdd3648d86ad05c48744e6a55a57",
+  "smoke": false,
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "state_count": 196,
+  "window_count": 4,
+  "feature_row_count": 784,
+  "baseline_trajectory_count": 196,
+  "i6a_nq46_trace_reused": false,
+  "i6a_reuse_count": 0,
+  "i6b1_case_reuse_count": 0,
+  "new_simulation_count": 196,
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "model_identity_unchanged": true,
+  "windows_ticks": [
+    0,
+    4,
+    8,
+    16
+  ],
+  "windows_ns": [
+    0,
+    16.666666666666668,
+    33.333333333333336,
+    66.666666666666671
+  ],
+  "replay_mode": "FULL_FROM_ZERO",
+  "d0_frozen_feature_equivalence_pass": false,
+  "d0_frozen_feature_mismatch_count": 353,
+  "elapsed_s_total": 5833.0410241000009,
+  "artifacts": {
+    "features_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_observation_features.csv",
+      "sha256": "E821F89EB8A3A0D01A007AE583A8FCBA2AA3D8C4A7A2B2604EA69F043FA570B0",
+      "bytes": 349010
+    },
+    "features_mat": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_observation_features.mat",
+      "sha256": "F92667A07B100FFDFA6C727BACF8D050158A054153DBA5442D7AA955914DD762",
+      "bytes": 695302
+    }
+  },
+  "generated_utc": "2026-08-03T09:10:23.578Z",
+  "pass": false
+}

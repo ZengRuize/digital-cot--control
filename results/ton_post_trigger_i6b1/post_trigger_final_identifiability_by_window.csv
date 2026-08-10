@@ -1,0 +1,7 @@
+window_ticks,window_ns,split,audited_state_count,split_total_state_count,excluded_state_count,oracle_metric_available,oracle_metric_status,observation_class_count,multi_state_alias_class_count,oracle_conflict_class_count,conflicting_state_count,no_common_safe_alias_class_count,weighted_irreducible_regret_all_aliases,weighted_irreducible_regret_multi_state_aliases,weighted_irreducible_regret_conflicting_aliases,mean_oracle_objective,false_safe_count,abstain_state_count,safety_closure_state
+0,0,OOD,42,42,0,0,NOT_APPLICABLE_NO_SAFE_ORACLE,14,14,NaN,NaN,14,NaN,NaN,NaN,NaN,0,42,PASS
+0,0,TEST_HELD_OUT,42,42,0,1,PASS,14,14,14,42,0,0.0211516397034917,0.0211516397034917,0.0211516397034917,1.17700062867071,0,0,PASS
+0,0,TRAIN,84,112,28,1,PASS,56,14,14,42,0,0.00443169172789358,0.00886338345578716,0.00886338345578716,1.49757209063942,0,28,PASS
+16,66.6666666666667,OOD,42,42,0,0,NOT_APPLICABLE_NO_SAFE_ORACLE,16,14,NaN,NaN,16,NaN,NaN,NaN,NaN,0,42,PASS
+16,66.6666666666667,TEST_HELD_OUT,42,42,0,1,PASS,19,14,9,25,0,0.0121689196725762,0.0138133682769784,0.020443785049928,1.18931757847871,0,0,PASS
+16,66.6666666666667,TRAIN,84,112,28,1,PASS,60,14,11,32,0,0.00514022720751834,0.0113626075113563,0.0134930964197356,1.50210732868928,0,28,PASS

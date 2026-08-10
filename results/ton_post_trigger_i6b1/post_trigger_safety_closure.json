@@ -1,0 +1,255 @@
+{
+  "schema_version": "i6b1.post_trigger_safety_closure.v1",
+  "execution_status": "PASS",
+  "safety_closure_state": "PASS",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "calibration_transition_groups": [
+    "T020_080",
+    "T100_050"
+  ],
+  "calibration_used_train_only": true,
+  "projection_model": "decision_point_single_pulse_plus_same_state_window_nq46_residual",
+  "input_voltage_V": 12,
+  "inductance_H": 2E-7,
+  "equivalent_resistance_ohm": 0.011,
+  "projected_peak_limit_A": 34.5,
+  "ocp_limit_A": 35,
+  "residual_ucb_grouping": "window_ticks_x_direction_x_candidate_NQ",
+  "evaluation_outcomes_used_for_ucb_selection": false,
+  "pair_count": 1960,
+  "state_window_count": 196,
+  "false_safe_count": 0,
+  "false_safe_train": 0,
+  "false_safe_test": 0,
+  "false_safe_ood": 0,
+  "abstain_required_state_window_count": 70,
+  "unsafe_recall": 1,
+  "safety_precision": 1,
+  "controllable_empty_safe_mask_count": 0,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "interface_bypass_count": 0,
+  "residual_ucb": [
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 28,
+      "calibration_count": 42,
+      "residual_min_A": 4.3004185941893738,
+      "residual_max_A": 6.4005577478794748,
+      "residual_ucb_A": 6.35511792657757,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 32,
+      "calibration_count": 42,
+      "residual_min_A": 3.0680721436634641,
+      "residual_max_A": 5.0938047308875269,
+      "residual_ucb_A": 5.0179522258183127,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 36,
+      "calibration_count": 42,
+      "residual_min_A": 1.9473758232952534,
+      "residual_max_A": 3.8744927442657513,
+      "residual_ucb_A": 3.799000671640453,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 40,
+      "calibration_count": 42,
+      "residual_min_A": 0.89059184114493206,
+      "residual_max_A": 2.4580357515550446,
+      "residual_ucb_A": 2.41691118715282,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 44,
+      "calibration_count": 42,
+      "residual_min_A": 0.017807418034784916,
+      "residual_max_A": 0.96478643841750511,
+      "residual_ucb_A": 0.89630870761880743,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 46,
+      "calibration_count": 42,
+      "residual_min_A": 0,
+      "residual_max_A": 0,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 48,
+      "calibration_count": 42,
+      "residual_min_A": -0.88378256421942325,
+      "residual_max_A": 0.053279706107311142,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 50,
+      "calibration_count": 42,
+      "residual_min_A": -1.5277967265082424,
+      "residual_max_A": -0.082171442085815727,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 52,
+      "calibration_count": 42,
+      "residual_min_A": -2.0102935623872327,
+      "residual_max_A": 0.022885865276883521,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "candidate_NQ": 54,
+      "calibration_count": 42,
+      "residual_min_A": -2.6534656403311629,
+      "residual_max_A": -0.049843866525691283,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 28,
+      "calibration_count": 42,
+      "residual_min_A": 2.9647381510895023,
+      "residual_max_A": 4.010452236796354,
+      "residual_ucb_A": 4.0103576501042255,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 32,
+      "calibration_count": 42,
+      "residual_min_A": 2.0741240638522136,
+      "residual_max_A": 3.1192406286193872,
+      "residual_ucb_A": 3.1191670611921722,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 36,
+      "calibration_count": 42,
+      "residual_min_A": 1.1835099766149249,
+      "residual_max_A": 2.2280290204424134,
+      "residual_ucb_A": 2.2279764722801261,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 40,
+      "calibration_count": 42,
+      "residual_min_A": 0.29289588937763611,
+      "residual_max_A": 1.3368174122654537,
+      "residual_ucb_A": 1.3367858833680728,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 44,
+      "calibration_count": 42,
+      "residual_min_A": -0.062041846963850844,
+      "residual_max_A": 0.44560580408847983,
+      "residual_ucb_A": 0.44559529445602664,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 46,
+      "calibration_count": 42,
+      "residual_min_A": 0,
+      "residual_max_A": 0,
+      "residual_ucb_A": 0,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 48,
+      "calibration_count": 42,
+      "residual_min_A": -0.29801557223587949,
+      "residual_max_A": 0.16878551508417772,
+      "residual_ucb_A": 0.088104026140236158,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 50,
+      "calibration_count": 42,
+      "residual_min_A": -0.317080325370263,
+      "residual_max_A": 0.58037503182286443,
+      "residual_ucb_A": 0.50658185248991217,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 52,
+      "calibration_count": 42,
+      "residual_min_A": -0.33633594463485039,
+      "residual_max_A": 0.93130920260651706,
+      "residual_ucb_A": 0.9177156299818634,
+      "quantile_order": 41
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "candidate_NQ": 54,
+      "calibration_count": 42,
+      "residual_min_A": -0.24932923421573605,
+      "residual_max_A": 1.3283745379404266,
+      "residual_ucb_A": 1.2676900345686377,
+      "quantile_order": 41
+    }
+  ],
+  "artifacts": {
+    "mask_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_safety_dataset.csv",
+      "sha256": "4ACCC30B987EF24AC30778AD21B7D388B5C340979827BFBCECBE3A9CA08CE105",
+      "bytes": 1.958445E+6
+    },
+    "domain_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_domain_partition.csv",
+      "sha256": "6BFC93B3A859A8BEA5C81F81F765D62C9843E66F9BC037432D2B6941498EC425",
+      "bytes": 15837
+    },
+    "ucb_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_safety_residual_ucb.csv",
+      "sha256": "0DC60EA14EB7D21CAFF35271D7F799DAD7075A084CF083B8A43655DAC2832B55",
+      "bytes": 1342
+    }
+  },
+  "generated_utc": "2026-08-05T03:22:33.533Z",
+  "pass": true
+}

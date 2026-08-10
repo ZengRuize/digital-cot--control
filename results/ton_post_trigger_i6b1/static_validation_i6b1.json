@@ -1,0 +1,25 @@
+{
+  "schema_version": "i6b1.static_validation.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "protected_audit_pass": true,
+  "exact_config_pass": true,
+  "feature_manifest_pass": true,
+  "code_analyzer_message_count": 0,
+  "code_analyzer_messages": [],
+  "root_inport_pass": true,
+  "inport_interpolate_off_pass": true,
+  "model_solver_saved_configuration": {
+    "solver_type": "Variable-step",
+    "solver": "VariableStepAuto",
+    "max_step_saved": "max_step_cont",
+    "fixed_step_saved": "auto"
+  },
+  "simulation_override_maximum_step_s": 2E-9,
+  "model_identity_unchanged": true,
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "matlab_version": "24.2.0.2740171 (R2024b) Update 1",
+  "matlab_release": "2024b",
+  "generated_utc": "2026-08-05T03:21:39.454Z",
+  "pass": true
+}

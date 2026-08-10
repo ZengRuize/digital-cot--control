@@ -1,0 +1,123 @@
+{
+  "schema_version": "i6b1.observation_d0_equivalence.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "state_count": 196,
+  "compared_field_count_per_state": 22,
+  "mismatch_count": 0,
+  "first_mismatch": {
+    "position": 0,
+    "state_id": "NONE",
+    "field": "NONE",
+    "expected": null,
+    "actual": null
+  },
+  "mismatch_by_field": [
+    {
+      "field": "direction_code",
+      "mismatch_count": 0
+    },
+    {
+      "field": "operating_mode_code",
+      "mismatch_count": 0
+    },
+    {
+      "field": "causal_load_estimate_counts",
+      "mismatch_count": 0
+    },
+    {
+      "field": "Vout_error_counts_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "iave_counts_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "phase_current_max_counts_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "phase_current_min_counts_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "current_imbalance_counts_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "Q_pattern_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "Q_age_min_ticks_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "Q_age_max_ticks_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "Q_age_mean_ticks_at_decision",
+      "mismatch_count": 0
+    },
+    {
+      "field": "trigger_feature_quality_pass",
+      "mismatch_count": 0
+    },
+    {
+      "field": "delta_Vout_error_counts",
+      "mismatch_count": 0
+    },
+    {
+      "field": "delta_iave_counts",
+      "mismatch_count": 0
+    },
+    {
+      "field": "delta_phase_current_max_counts",
+      "mismatch_count": 0
+    },
+    {
+      "field": "delta_phase_current_min_counts",
+      "mismatch_count": 0
+    },
+    {
+      "field": "delta_current_imbalance_counts",
+      "mismatch_count": 0
+    },
+    {
+      "field": "dVout_error_counts_per_tick",
+      "mismatch_count": 0
+    },
+    {
+      "field": "diave_counts_per_tick",
+      "mismatch_count": 0
+    },
+    {
+      "field": "dphase_current_max_counts_per_tick",
+      "mismatch_count": 0
+    },
+    {
+      "field": "dcurrent_imbalance_counts_per_tick",
+      "mismatch_count": 0
+    }
+  ],
+  "causal_sampling_rule": "d=0 uses the frozen i6A linear event sample; positive windows use previous/ZOH physical-current samples.",
+  "d0_phase_current_reference": {
+    "source_run_key": "a7d8e16f4a97aa532745834991d85d91503e6ef34a45c05f08163af8a27b421c",
+    "case_root": "E:\\DigitalCOTCache\\i6a\\case_bank\\transient_a7d8e16f4a97aa53\\cases",
+    "pair_record_count": 1960,
+    "nq46_record_count": 196,
+    "content_hash_mismatch_count": 0,
+    "file_sha256_mismatch_count": 0,
+    "reference_field": "phase_current_at_event_A",
+    "reference_interpolation": "linear",
+    "pass": true
+  },
+  "feature_source": {
+    "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_observation_features.csv",
+    "sha256": "A63968E5AA2A42C448CEBAF89BABF92445EE9D7B7F32E5A2E4AD4E1B663D0A03"
+  },
+  "generated_utc": "2026-08-03T12:17:46.262Z",
+  "pass": true
+}

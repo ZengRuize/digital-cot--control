@@ -1,0 +1,18 @@
+{
+  "schema_version": "i6b1.observation_d0_equivalence.v1",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "D0_CAUSAL_FEATURE_MISMATCH",
+  "state_count": 196,
+  "compared_field_count_per_state": 22,
+  "mismatch_count": 353,
+  "first_mismatch": {
+    "position": 1,
+    "state_id": "STATE_T010_020_R050_L010_S0_B1",
+    "field": "causal_load_estimate_counts",
+    "expected": 1383,
+    "actual": 1379
+  },
+  "causal_sampling_rule": "Physical current online features must use previous/ZOH samples.",
+  "generated_utc": "2026-08-03T09:10:23.537Z",
+  "pass": false
+}

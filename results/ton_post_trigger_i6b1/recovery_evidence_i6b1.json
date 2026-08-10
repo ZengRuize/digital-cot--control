@@ -1,0 +1,105 @@
+{
+  "schema_version": "i6b1.recovery_evidence.v1",
+  "execution_status": "PASS",
+  "first_recovered_execution_incident": "D0_CAUSAL_FEATURE_REFERENCE_DEFINITION_MISMATCH",
+  "first_recovered_incident_evidence": {
+    "artifact": "post_trigger_observation_d0_equivalence_invalid_linear_interpolation.json",
+    "mismatch_count": 190,
+    "first_mismatch": {
+      "position": 1,
+      "state_id": "STATE_T010_020_R050_L010_S0_B1",
+      "field": "causal_load_estimate_counts",
+      "expected": 1383,
+      "actual": 1379
+    }
+  },
+  "invalid_zoh_without_event_hit_mismatch_count": 353,
+  "linear_d0_frozen_case_reference_mismatch_count": 0,
+  "final_d0_mismatch_count": 0,
+  "final_positive_window_sampling": "PREVIOUS_ZOH",
+  "final_d0_sampling": "LINEAR_EXACT_EVENT_SAMPLE",
+  "matrix_recovery_attempt_count": 5,
+  "matrix_nonzero_exit_count": 4,
+  "matrix_progress_making_recovery_count": 4,
+  "matrix_recoveries": [
+    {
+      "schema_version": "i6b1.matrix_recovery_event.v1",
+      "generated_utc": "2026-08-04T08:08:06.3449449Z",
+      "attempt": 1,
+      "matlab_exit_code": 3,
+      "run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+      "completed_before": 281,
+      "completed_after": 759,
+      "made_progress": true,
+      "no_progress_count": 0,
+      "progress_path": "E:\\DigitalCOTCache\\i6b1\\case_bank\\matrix_d554fc8c2b39ee86\\progress.json"
+    },
+    {
+      "schema_version": "i6b1.matrix_recovery_event.v1",
+      "generated_utc": "2026-08-04T09:51:22.4855453Z",
+      "attempt": 1,
+      "matlab_exit_code": -1073741819,
+      "run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+      "completed_before": 759,
+      "completed_after": 762,
+      "made_progress": true,
+      "no_progress_count": 0,
+      "progress_path": "E:\\DigitalCOTCache\\i6b1\\case_bank\\matrix_d554fc8c2b39ee86\\progress.json"
+    },
+    {
+      "schema_version": "i6b1.matrix_recovery_event.v1",
+      "generated_utc": "2026-08-04T09:57:23.8965793Z",
+      "attempt": 2,
+      "matlab_exit_code": 1,
+      "run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+      "completed_before": 762,
+      "completed_after": 762,
+      "made_progress": false,
+      "no_progress_count": 1,
+      "progress_path": "E:\\DigitalCOTCache\\i6b1\\case_bank\\matrix_d554fc8c2b39ee86\\progress.json"
+    },
+    {
+      "schema_version": "i6b1.matrix_recovery_event.v1",
+      "generated_utc": "2026-08-04T22:04:08.0874398Z",
+      "attempt": 1,
+      "matlab_exit_code": 3,
+      "run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+      "completed_before": 762,
+      "completed_after": 1506,
+      "made_progress": true,
+      "no_progress_count": 0,
+      "progress_path": "E:\\DigitalCOTCache\\i6b1\\case_bank\\matrix_d554fc8c2b39ee86\\progress.json"
+    },
+    {
+      "schema_version": "i6b1.matrix_recovery_event.v1",
+      "generated_utc": "2026-08-05T03:18:54.0596791Z",
+      "attempt": 2,
+      "matlab_exit_code": 0,
+      "run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+      "completed_before": 1506,
+      "completed_after": 1960,
+      "made_progress": true,
+      "no_progress_count": 0,
+      "progress_path": "E:\\DigitalCOTCache\\i6b1\\case_bank\\matrix_d554fc8c2b39ee86\\progress.json"
+    }
+  ],
+  "storage_relocation": {
+    "schema_version": "i6b1.runtime_storage.v1",
+    "generated_utc": "2026-08-04T10:00:45.4340738Z",
+    "runtime_temp_root": "F:\\DigitalCOTTemp\\zengruize\\i6b1_runtime",
+    "sdi_storage_root": "F:\\DigitalCOTTemp\\zengruize\\i6b1_runtime\\sdi",
+    "free_bytes_before": 233318383616,
+    "minimum_free_space_gb": 20,
+    "e_drive_free_bytes": 109629440,
+    "sdi_storage_mode": "disk",
+    "sdi_auto_archive": true,
+    "sdi_archive_run_limit": 1,
+    "sdi_clear_on_matlab_restart": true
+  },
+  "matrix_run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+  "matrix_completed_pair_count": 1960,
+  "recovered_incidents_resolved": true,
+  "deleted_failure_evidence_count": 0,
+  "generated_utc": "2026-08-05T03:22:32.2856030Z",
+  "pass": true
+}

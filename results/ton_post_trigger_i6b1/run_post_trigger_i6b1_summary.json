@@ -1,0 +1,75 @@
+{
+  "schema_version": "i6b1.ordered_run.v1",
+  "execution_status": "PASS",
+  "scientific_status": "DATASET_READY_FOR_VALUE_LEARNING",
+  "acceptance_state": "PASS",
+  "stages": [
+    {
+      "stage": "A0",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\protected_inputs_audit_i6b1.json"
+    },
+    {
+      "stage": "A1",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\static_validation_i6b1.json"
+    },
+    {
+      "stage": "B",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_observation_scan.json"
+    },
+    {
+      "stage": "C",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_identifiability_summary.json"
+    },
+    {
+      "stage": "C-select",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_window_candidate_selection.json"
+    },
+    {
+      "stage": "A4",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_zero_window_equivalence.json"
+    },
+    {
+      "stage": "D",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_matrix_summary.json"
+    },
+    {
+      "stage": "D-recovery",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\recovery_evidence_i6b1.json"
+    },
+    {
+      "stage": "E-safety",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_safety_closure.json"
+    },
+    {
+      "stage": "E-policy",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_policy_baselines.json"
+    },
+    {
+      "stage": "E-pareto",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_window_pareto.json"
+    },
+    {
+      "stage": "E-dataset",
+      "execution_status": "PASS",
+      "artifact": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_dataset_readiness.json"
+    }
+  ],
+  "false_safe_count": 0,
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "future_posthoc_online_feature_count": 0,
+  "runtime_s": 176.2153752,
+  "generated_utc": "2026-08-05T03:22:41.947Z",
+  "pass": true
+}

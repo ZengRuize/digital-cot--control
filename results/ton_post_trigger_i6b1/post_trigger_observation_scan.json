@@ -1,0 +1,50 @@
+{
+  "schema_version": "i6b1.observation_scan.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "run_key": "48e4f995f3607344abe7cd2da4e96d373b2ba23cd1167078a6880b6a6ecbd130",
+  "smoke": false,
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "state_count": 196,
+  "window_count": 4,
+  "feature_row_count": 784,
+  "baseline_trajectory_count": 196,
+  "i6a_nq46_trace_reused": false,
+  "i6a_reuse_count": 0,
+  "i6b1_case_reuse_count": 0,
+  "new_simulation_count": 196,
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "model_identity_unchanged": true,
+  "windows_ticks": [
+    0,
+    4,
+    8,
+    16
+  ],
+  "windows_ns": [
+    0,
+    16.666666666666668,
+    33.333333333333336,
+    66.666666666666671
+  ],
+  "replay_mode": "FULL_FROM_ZERO",
+  "d0_phase_current_sampling": "LINEAR_EXACT_EVENT_SAMPLE",
+  "positive_window_phase_current_sampling": "PREVIOUS_ZOH",
+  "d0_frozen_feature_equivalence_pass": true,
+  "d0_frozen_feature_mismatch_count": 0,
+  "elapsed_s_total": 6191.4502034,
+  "artifacts": {
+    "features_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_observation_features.csv",
+      "sha256": "A63968E5AA2A42C448CEBAF89BABF92445EE9D7B7F32E5A2E4AD4E1B663D0A03",
+      "bytes": 349153
+    },
+    "features_mat": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_observation_features.mat",
+      "sha256": "C77E80973A4D2F691732E884DD54DE41A8661E36B4FFCC9BBEB7AF66940C7B6C",
+      "bytes": 696692
+    }
+  },
+  "generated_utc": "2026-08-03T12:17:46.288Z",
+  "pass": true
+}

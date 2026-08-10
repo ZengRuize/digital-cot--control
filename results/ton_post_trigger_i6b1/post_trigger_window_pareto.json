@@ -1,0 +1,93 @@
+{
+  "schema_version": "i6b1.post_trigger_window_pareto.v1",
+  "execution_status": "PASS",
+  "scientific_status": "POST_TRIGGER_IDENTIFIABILITY_PARTIALLY_IMPROVED",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "selection_used_split": "TRAIN",
+  "test_used_for_selection": false,
+  "ood_used_for_selection": false,
+  "zero_window_equivalence_mismatch_count": 0,
+  "delayed_matrix_run_key": "d554fc8c2b39ee86dd4f537c7f745de80b277dd97a84c1e45305f1361e6e5ffd",
+  "safety_closure_state": "PASS",
+  "pareto_dimensions": [
+    "observation_window_ticks",
+    "TRAIN_mean_oracle_objective",
+    "TRAIN_weighted_irreducible_regret",
+    "TRAIN_oracle_conflict_count"
+  ],
+  "pareto_windows_ticks": [
+    0,
+    16
+  ],
+  "positive_pareto_windows_ticks": 16,
+  "train_metrics": [
+    {
+      "window_ticks": 0,
+      "window_ns": 0,
+      "split": "TRAIN",
+      "audited_state_count": 84,
+      "split_total_state_count": 112,
+      "excluded_state_count": 28,
+      "oracle_metric_available": true,
+      "oracle_metric_status": "PASS",
+      "observation_class_count": 56,
+      "multi_state_alias_class_count": 14,
+      "oracle_conflict_class_count": 14,
+      "conflicting_state_count": 42,
+      "no_common_safe_alias_class_count": 0,
+      "weighted_irreducible_regret_all_aliases": 0.0044316917278935785,
+      "weighted_irreducible_regret_multi_state_aliases": 0.008863383455787157,
+      "weighted_irreducible_regret_conflicting_aliases": 0.008863383455787157,
+      "mean_oracle_objective": 1.4975720906394165,
+      "false_safe_count": 0,
+      "abstain_state_count": 28,
+      "safety_closure_state": "PASS",
+      "observation_delay_penalty_vs_d0": 0,
+      "pareto_member": true
+    },
+    {
+      "window_ticks": 16,
+      "window_ns": 66.6666666666667,
+      "split": "TRAIN",
+      "audited_state_count": 84,
+      "split_total_state_count": 112,
+      "excluded_state_count": 28,
+      "oracle_metric_available": true,
+      "oracle_metric_status": "PASS",
+      "observation_class_count": 60,
+      "multi_state_alias_class_count": 14,
+      "oracle_conflict_class_count": 11,
+      "conflicting_state_count": 32,
+      "no_common_safe_alias_class_count": 0,
+      "weighted_irreducible_regret_all_aliases": 0.0051402272075183383,
+      "weighted_irreducible_regret_multi_state_aliases": 0.011362607511356327,
+      "weighted_irreducible_regret_conflicting_aliases": 0.013493096419735638,
+      "mean_oracle_objective": 1.5021073286892808,
+      "false_safe_count": 0,
+      "abstain_state_count": 28,
+      "safety_closure_state": "PASS",
+      "observation_delay_penalty_vs_d0": 0.0045352380498642209,
+      "pareto_member": true
+    }
+  ],
+  "artifacts": {
+    "metrics_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_final_identifiability_by_window.csv",
+      "sha256": "8360550DA8D249064F33A27B1123E8910427E5589D83C63C82D9A6978E4C79AF",
+      "bytes": 1236
+    },
+    "classes_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_final_alias_classes.csv",
+      "sha256": "61900E663B9513323D074E68EC53866315DA7F500A44B2B6C94E224740C3BA3D",
+      "bytes": 39769
+    },
+    "pareto_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_window_pareto.csv",
+      "sha256": "53DC28B62A8CD4483F97FB63FF78327A3DB1A5C2EE6504DCC93D89588B265258",
+      "bytes": 836
+    }
+  },
+  "generated_utc": "2026-08-05T03:22:37.581Z",
+  "pass": true
+}

@@ -1,0 +1,18 @@
+{
+  "schema_version": "i6b1.final_full_regression.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "source_commit": "e6be5b9e102c27ca272b47d4a886c1c4da7032da",
+  "regression_worktree": "F:\\DigitalCOTTemp\\zengruize\\i6b1_regression_worktree",
+  "worktree_head": "e6be5b9e102c27ca272b47d4a886c1c4da7032da",
+  "command": "pwsh -NoProfile -File F:\\DigitalCOTTemp\\zengruize\\i6b1_regression_worktree\\verification\\run_full_regression.ps1",
+  "exit_code": 0,
+  "FULL_REGRESSION_PASS": 1,
+  "protected_model_rtl_diff_count_before": 0,
+  "protected_model_rtl_diff_count_after": 0,
+  "output_log": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\final_full_regression_i6b1.log",
+  "output_tail": "# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_average_current_4phase \n#  \n# Top level modules: \n# \tdcot_average_current_4phase \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_control_4phase \n#  \n# Top level modules: \n# \tdcot_control_4phase \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_pulse_gen \n#  \n# Top level modules: \n# \tdcot_pulse_gen \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_ton_gen \n#  \n# Top level modules: \n# \tdcot_ton_gen \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_pwm_latch \n#  \n# Top level modules: \n# \tdcot_pwm_latch \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_4phase_top \n#  \n# Top level modules: \n# \tdcot_4phase_top \n# Model Technology ModelSim SE-64 vlog 10.6d Compiler 2018.02 Feb 24 2018 \n# -- Compiling module dcot_4phase_cosim_wrapper \n#  \n# Top level modules: \n# \tdcot_4phase_cosim_wrapper \n#  \n# <EOF> \n[\b����: Unsupported version of HDL simulator '10.6'.  See <a href=\"matlab:helpview('hdlverifier', 'ThirdPartyReqs');\">product requirements</a>. Will attempt to continue\nlaunching HDL simulator.]\b \n[\b> λ�ã�hdlsim\nλ��: hdlsim\nλ��: vsim (�� 110 ��)\nλ��: launch_modelsim_cosim_batch (�� 21 ��)\nλ��: run_closed_loop_ab>runOneModel (�� 98 ��)\nλ��: run_closed_loop_ab (�� 23 ��)]\b \nDCOT: Ts_logic=4.166667 ns, ADC Ts=40.000 ns, TON_COUNT_MAX=44, registered Q-high=46 ticks (191.667 ns), effective min-off=21 ticks\nNATIVE_CLOSED_LOOP_PASS=1\nRTL_CLOSED_LOOP_PASS=1\nAB_MAX_DV_MV=0\nAB_Q_MISMATCH=0\nCLOSED_LOOP_AB_PASS=1\n\nSimulink Agentic Toolkit - Installation Check\n===============================================\n\nPrerequisites\n  ? MATLAB 24.2.0.2740171 (R2024b) Update 1\n  ? Simulink installed and licensed\n\nMATLAB Environment\n  ? All 7 tool entry points on path\n  ? Package resolution correct (+sage, +mbd inside SATK)\n\nMCP Server\n  ? matlab-mcp-core-server.exe found: C:\\Users\\zengruize\\.matlab\\agentic-toolkits\\bin\\matlab-mcp-core-server.exe\n\nMCP Connectivity\n  ? shareMATLABSession available (MATLAB-side MCP components installed)\n  ? MATLAB connector running (port 31516)\n\n===============================================\nResult: PASS\n\nFINAL_MODEL_AUDIT_FORBIDDEN_NATIVE=0\nFINAL_MODEL_AUDIT_FORBIDDEN_RTL=0\nFINAL_MODEL_AUDIT_PARAMETER_MISMATCH=0\nFINAL_MODEL_AUDIT_PASS=1\nSHA256_MANIFEST=F:\\DigitalCOTTemp\\zengruize\\i6b1_regression_worktree\\results\\equivalence\\SHA256SUMS.txt\nSHA256_FILE_COUNT=70\nFULL_REGRESSION_PASS=1",
+  "runtime_s": 667.0599917,
+  "generated_utc": "2026-08-10T01:23:09.2707430Z",
+  "pass": true
+}

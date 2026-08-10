@@ -1,0 +1,13 @@
+{
+  "schema_version": "i6b1.runtime_storage.v1",
+  "generated_utc": "2026-08-04T10:00:45.4340738Z",
+  "runtime_temp_root": "F:\\DigitalCOTTemp\\zengruize\\i6b1_runtime",
+  "sdi_storage_root": "F:\\DigitalCOTTemp\\zengruize\\i6b1_runtime\\sdi",
+  "free_bytes_before": 233318383616,
+  "minimum_free_space_gb": 20,
+  "e_drive_free_bytes": 109629440,
+  "sdi_storage_mode": "disk",
+  "sdi_auto_archive": true,
+  "sdi_archive_run_limit": 1,
+  "sdi_clear_on_matlab_restart": true
+}

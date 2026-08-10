@@ -1,0 +1,25 @@
+{
+  "schema_version": "i6b1.post_trigger_split_manifest.v1",
+  "source_i6a_split_manifest_sha256": "206168F1CDECB5FDE1118528781623B01D63079319C2BDE40261C50E864C8CF2",
+  "same_state_all_windows_same_split": true,
+  "group_leakage": 0,
+  "state_split_leakage": 0,
+  "train_ood_count": 0,
+  "split_counts_state_window": [
+    {
+      "split": "OOD",
+      "GroupCount": 42
+    },
+    {
+      "split": "TEST_HELD_OUT",
+      "GroupCount": 42
+    },
+    {
+      "split": "TRAIN",
+      "GroupCount": 112
+    }
+  ],
+  "test_used_for_training": false,
+  "ood_used_for_training": false,
+  "generated_utc": "2026-08-05T03:22:38.279Z"
+}

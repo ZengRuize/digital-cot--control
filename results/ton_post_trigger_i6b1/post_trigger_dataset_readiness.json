@@ -1,0 +1,84 @@
+{
+  "schema_version": "i6b1.post_trigger_dataset_readiness.v1",
+  "execution_status": "PASS",
+  "dataset_readiness": "READY_FOR_VALUE_LEARNING",
+  "scientific_status": "DATASET_READY_FOR_VALUE_LEARNING",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "deployable_trigger_proven": false,
+  "decision_pair_count": 1960,
+  "state_window_count": 196,
+  "online_feature_count": 27,
+  "future_posthoc_online_feature_count": 0,
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "state_split_leakage": 0,
+  "train_ood_count": 0,
+  "false_safe_count": 0,
+  "nonfinite_online_value_count": 0,
+  "value_training_eligible_pair_count": 1163,
+  "allowed_online_features": [
+    "direction_code",
+    "operating_mode_code",
+    "causal_load_estimate_counts",
+    "Vout_error_counts_at_decision",
+    "iave_counts_at_decision",
+    "phase_current_max_counts_at_decision",
+    "phase_current_min_counts_at_decision",
+    "current_imbalance_counts_at_decision",
+    "Q_pattern_at_decision",
+    "Q_age_min_ticks_at_decision",
+    "Q_age_max_ticks_at_decision",
+    "Q_age_mean_ticks_at_decision",
+    "trigger_feature_quality_pass",
+    "delta_Vout_error_counts",
+    "delta_iave_counts",
+    "delta_phase_current_max_counts",
+    "delta_phase_current_min_counts",
+    "delta_current_imbalance_counts",
+    "dVout_error_counts_per_tick",
+    "diave_counts_per_tick",
+    "dphase_current_max_counts_per_tick",
+    "dcurrent_imbalance_counts_per_tick",
+    "q_rising_edge_count",
+    "q_falling_edge_count",
+    "phase_start_count",
+    "first_q_event_latency_ticks",
+    "last_q_event_latency_ticks"
+  ],
+  "target_columns": [
+    "objective_score",
+    "safe_mask"
+  ],
+  "metadata_features": [
+    "state_id",
+    "group_id",
+    "transition_group",
+    "split",
+    "window_ticks",
+    "window_ns",
+    "event_time_s",
+    "decision_time_s",
+    "trigger_mode"
+  ],
+  "artifacts": {
+    "decision_pairs_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_decision_pairs.csv",
+      "sha256": "D711EF43666C26F7010EBD842221BF985D506B511117C648A0079527F52A1289",
+      "bytes": 969239
+    },
+    "state_summary_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_state_summary.csv",
+      "sha256": "5B37F55E44353D2DF994D68C125DB93D3EA0CB4B2092D20F1735743F23A20863",
+      "bytes": 28372
+    },
+    "split_manifest_json": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_split_manifest.json",
+      "sha256": "206EF6543A2D64C96469466BB7604D7418961FC64C76CEB5062001FCFECA64FB",
+      "bytes": 627
+    }
+  },
+  "generated_utc": "2026-08-05T03:22:38.304Z",
+  "pass": true
+}

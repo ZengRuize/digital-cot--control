@@ -1,0 +1,57 @@
+{
+  "schema_version": "i6b1.delayed_matrix.v1",
+  "execution_status": "PASS",
+  "scientific_status": "PENDING_SAFETY_AND_POLICY_ANALYSIS",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "smoke": true,
+  "run_key": "c471c0b57d92a87f85cd1822911f0a8a47492355ab83453b759b78f1bd87ccf8",
+  "replay_mode": "FULL_FROM_ZERO",
+  "state_count": 1,
+  "windows_ticks": 4,
+  "candidate_codes": [
+    28,
+    46,
+    54
+  ],
+  "pair_count": 3,
+  "completed_pair_count": 3,
+  "i6b1_case_reuse_count": 0,
+  "new_simulation_count": 3,
+  "elapsed_s_total": 124.9039512,
+  "implementation_failure_count": 0,
+  "posthoc_safety_failure_count": 2,
+  "interface_bypass_count": 0,
+  "unknown_count": 0,
+  "ocp_pair_count": 2,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "non_ocp_q_high_width_mismatch_count": 0,
+  "minimum_q_low_ticks_observed": 137,
+  "minimum_dead_time_s_observed": 1.0000000000049032E-8,
+  "decision_to_latch_ticks_min": 0,
+  "decision_to_latch_ticks_median": 2,
+  "decision_to_latch_ticks_max": 2,
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "model_identity_unchanged": true,
+  "generated_utc": "2026-08-03T05:35:14.160Z",
+  "pass": true,
+  "artifacts": {
+    "matrix_csv": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_state_action_matrix_smoke.csv",
+      "sha256": "F80D079F53D942AEE59F86F5C2709F3135775FBFEE2841298CCC1EF818DE7A83",
+      "bytes": 3737
+    },
+    "matrix_mat": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_state_action_matrix_smoke.mat",
+      "sha256": "2ADEF96F2453273031E2E93460411F0618514E637D9C8FCFF39BEE52112D1FDE",
+      "bytes": 217464
+    },
+    "replay_json": {
+      "path": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6b\\results\\ton_post_trigger_i6b1\\post_trigger_snapshot_replay_audit_smoke.json",
+      "sha256": "708C34FB28D956711E7EC350B043093118AAC9AA742E37BB6C3FDA7E6F97A29C",
+      "bytes": 864
+    }
+  }
+}

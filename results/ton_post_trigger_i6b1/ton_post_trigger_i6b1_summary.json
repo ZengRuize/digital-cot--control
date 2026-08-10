@@ -1,0 +1,106 @@
+{
+  "schema_version": "i6b1.final_validation.v1",
+  "execution_status": "PASS",
+  "scientific_status": "DATASET_READY_FOR_VALUE_LEARNING",
+  "acceptance_state": "PASS",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "first_recovered_execution_incident": "D0_CAUSAL_FEATURE_REFERENCE_DEFINITION_MISMATCH",
+  "branch": "research/ton-post-trigger-causal-i6b1",
+  "source_i6a_commit": "8649fe3ed9004bfe35f090819645f317d9f349ab",
+  "source_i6b0_commit": "e6be5b9e102c27ca272b47d4a886c1c4da7032da",
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "deployable_trigger_proven": false,
+  "stages": [
+    {
+      "stage": "protected",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "static",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "observation",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "observation_d0",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "identifiability",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "selection",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "zero",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "matrix",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "recovery",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "safety",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "policies",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "pareto",
+      "execution_status": "PASS",
+      "pass": true
+    },
+    {
+      "stage": "dataset",
+      "execution_status": "PASS",
+      "pass": true
+    }
+  ],
+  "protected_diff_count": 0,
+  "zero_window_pair_count": 1960,
+  "zero_window_mismatch_count": 0,
+  "observation_baseline_trajectory_count": 196,
+  "observation_i6a_reuse_count": 0,
+  "observation_new_simulation_count": 196,
+  "selected_windows_ticks": 16,
+  "selection_leakage_count": 0,
+  "positive_matrix_pair_count": 1960,
+  "positive_matrix_completed_pair_count": 1960,
+  "matrix_window_identity_pass": true,
+  "matrix_codebook_identity_pass": true,
+  "false_safe_count": 0,
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "future_posthoc_online_feature_count": 0,
+  "dataset_readiness": "READY_FOR_VALUE_LEARNING",
+  "pareto_windows_ticks": [
+    0,
+    16
+  ],
+  "execution_pass": true,
+  "scientific_acceptance_pass": true,
+  "pass": true,
+  "generated_utc": "2026-08-10T01:24:13.097Z"
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "i6b1.vivado_runtime_cache.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "non_normative_cache": true,
+  "source_checkout": "C:\\Users\\zengruize\\Documents\\design\\work\\design_i6a",
+  "source_commit": "8649fe3ed9004bfe35f090819645f317d9f349ab",
+  "source_tree_sha1": "5ec1dda4935256dae402c626d172556920e6fbb0",
+  "runtime_model_dir": "E:\\DigitalCOTCache\\i6b1\\case_bank\\runtime_5CB6DE33021C8BC2",
+  "runtime_model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "runtime_combined_model_sha256": "473A68A20D8D654C5A9A05641696437985E0696D28347CF281A0792600B3D711",
+  "source_wizard_directory_sha256": "45E2A9D7DF90DC6567762C257841779A822943708EFF102172737BAAA90FCC8D",
+  "runtime_wizard_directory_sha256": "45E2A9D7DF90DC6567762C257841779A822943708EFF102172737BAAA90FCC8D",
+  "xsim_directory": "E:\\DigitalCOTCache\\i6b1\\case_bank\\runtime_5CB6DE33021C8BC2\\combined_wizard_work\\wizard_5CB6DE33021C8BC2\\hdlverifier_wizard_project\\wizprj.sim\\sim_1\\behav\\xsim",
+  "generated_utc": "2026-08-05T03:22:02.753Z",
+  "pass": true
+}

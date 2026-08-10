@@ -1,0 +1,108 @@
+{
+  "schema_version": "i6b1.protected_inputs_audit.v1",
+  "execution_status": "PASS",
+  "current_branch": "research/ton-post-trigger-causal-i6b1",
+  "source_i6a_commit": "8649fe3ed9004bfe35f090819645f317d9f349ab",
+  "source_i6b0_commit": "e6be5b9e102c27ca272b47d4a886c1c4da7032da",
+  "protected_diff_count": 0,
+  "protected_diff_paths": [],
+  "protected_trees": [
+    {
+      "path": "model",
+      "expected_sha1": "9f4c992f3d78e80221045e34ec8623c67b9f2e9f",
+      "actual_sha1": "9f4c992f3d78e80221045e34ec8623c67b9f2e9f",
+      "pass": true
+    },
+    {
+      "path": "rtl",
+      "expected_sha1": "c1ca052b2626966bc11a9465b04219a4c9b79c05",
+      "actual_sha1": "c1ca052b2626966bc11a9465b04219a4c9b79c05",
+      "pass": true
+    },
+    {
+      "path": "verification/ton_code_only_vivado_cosim_i6a",
+      "expected_sha1": "5ec1dda4935256dae402c626d172556920e6fbb0",
+      "actual_sha1": "5ec1dda4935256dae402c626d172556920e6fbb0",
+      "pass": true
+    },
+    {
+      "path": "results/ton_code_only_vivado_cosim_i6a",
+      "expected_sha1": "8c0297984a4ea75972542ef447320a6868a953a1",
+      "actual_sha1": "8c0297984a4ea75972542ef447320a6868a953a1",
+      "pass": true
+    },
+    {
+      "path": "verification/ton_value_learning_i6b",
+      "expected_sha1": "d832747f64e1616a41d3cdaa26ff95f4d0b70e85",
+      "actual_sha1": "d832747f64e1616a41d3cdaa26ff95f4d0b70e85",
+      "pass": true
+    },
+    {
+      "path": "results/ton_value_learning_i6b",
+      "expected_sha1": "0d048e1b2937da12b1c95f551385d7b7336a9b6b",
+      "actual_sha1": "0d048e1b2937da12b1c95f551385d7b7336a9b6b",
+      "pass": true
+    }
+  ],
+  "model_sha256_match": true,
+  "wizard_manifest_sha256_match": true,
+  "input_artifacts": [
+    {
+      "relative_path": "verification/ton_code_only_vivado_cosim_i6a/generated/four_phase_dcot_ton_cmd_vivado_cosim_i6a.slx",
+      "sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+      "bytes": 393074
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/combined_cosim_wizard_manifest.json",
+      "sha256": "F63A308AC01F6A4CE5FABA92F0DE76E84324244ED7861206817D107866187111",
+      "bytes": 14515
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_state_catalog.csv",
+      "sha256": "02CE9017D5B492AE481F525E32F6D9FD7830002A993E1B4A3DE441BEE3D2C3A1",
+      "bytes": 115823
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/expanded_ton_state_action_matrix.csv",
+      "sha256": "E0482BBB34277DA92A0233891E6709D71A856EDD075615225D27C900FE786B51",
+      "bytes": 1.150151E+6
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_decision_pairs.csv",
+      "sha256": "8A0A733330AD891817240DB3A537351135C7274B6F4F41B6B208E358434D2A6F",
+      "bytes": 364069
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_state_summary.csv",
+      "sha256": "26CB2D3ACF95E50AF1927C5C39279A5F4156B37103ED6361AAA4F4A3279DA892",
+      "bytes": 41008
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_robust_safe_mask.csv",
+      "sha256": "71D0EE1CED29976B8E58DB57B3340B742D1CFC42B813B869BF18730300DDBDB4",
+      "bytes": 1.45627E+6
+    },
+    {
+      "relative_path": "results/ton_code_only_vivado_cosim_i6a/ton_split_manifest.json",
+      "sha256": "206168F1CDECB5FDE1118528781623B01D63079319C2BDE40261C50E864C8CF2",
+      "bytes": 601
+    },
+    {
+      "relative_path": "results/ton_value_learning_i6b/ton_causal_identifiability_summary_i6b.json",
+      "sha256": "1D036FDF4A5180137F887BAA8CAFD2C48B94163E682C662FFF5D80476EB60109",
+      "bytes": 6434
+    }
+  ],
+  "i6a_case_bank_path": "E:\\DigitalCOTCache\\i6a\\case_bank\\transient_a7d8e16f4a97aa53",
+  "i6a_case_bank_present": true,
+  "i6a_case_pair_count": 1960,
+  "i6a_case_contains_raw_trace": false,
+  "i6a_nq46_observation_trace_reusable": false,
+  "i6a_nq46_reuse_count": 0,
+  "observation_scan_new_simulation_required_count": 196,
+  "replay_mode": "FULL_FROM_ZERO",
+  "replay_mode_reason": "Frozen HDL cosim S-function disallows ModelOperatingPoint SimState.",
+  "first_execution_failure": "NONE",
+  "generated_utc": "2026-08-05T03:22:01.537Z",
+  "pass": true
+}
