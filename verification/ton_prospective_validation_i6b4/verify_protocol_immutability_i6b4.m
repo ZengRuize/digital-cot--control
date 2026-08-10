@@ -7,14 +7,17 @@ rel = {'results/ton_prospective_validation_i6b4/prospective_validation_protocol_
 report = struct('protocol_commit_sha', protocolCommit, 'protocol_mutation_count', 0, ...
     'scientific_protocol_unchanged', true, 'files', strings(numel(rel),1));
 for index = 1:numel(rel)
-    [status, committed] = system(sprintf('git show %s:%s', protocolCommit, rel{index}));
+    [status, committed] = system(sprintf('git rev-parse "%s:%s"', protocolCommit, rel{index}));
     assert(status == 0, 'i6b4:ProtocolCommitBlobMissing', '%s', rel{index});
-    current = fileread(fullfile(paths.repo_root, rel{index}));
-    if ~strcmp(committed, current)
+    absolute = fullfile(paths.repo_root, rel{index});
+    [status, current] = system(sprintf('git hash-object --path="%s" "%s"', rel{index}, absolute));
+    assert(status == 0, 'i6b4:ProtocolCurrentBlobHashFail', '%s', rel{index});
+    if ~strcmp(strtrim(committed), strtrim(current))
         report.protocol_mutation_count = report.protocol_mutation_count + 1;
         report.scientific_protocol_unchanged = false;
     end
     report.files(index) = string(rel{index});
 end
-assert(report.protocol_mutation_count == 0, 'i6b4:ProtocolMutation');
+assert(report.protocol_mutation_count == 0, 'i6b4:ProtocolMutation', ...
+    'Protocol files differ from the frozen protocol commit.');
 end

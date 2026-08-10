@@ -1,14 +1,15 @@
 function digest = i6b4_sha256_file(path)
 %I6B4_SHA256_FILE Return uppercase SHA-256 for a file.
 assert(isfile(path), 'i6b4:ShaFileMissing', 'Missing file: %s', path);
-stream = java.io.FileInputStream(java.io.File(path));
-cleanup = onCleanup(@() stream.close()); %#ok<NASGU>
-md = java.security.MessageDigest.getInstance('SHA-256');
-buffer = zeros(1, 1024 * 1024, 'int8');
-while true
-    count = stream.read(buffer, 0, numel(buffer));
-    if count < 0, break; end
-    md.update(buffer(1:count));
+fileId = fopen(path, 'rb');
+assert(fileId >= 0, 'i6b4:HashOpenFailed', ...
+    'Cannot open file for SHA256: %s', path);
+cleanup = onCleanup(@() fclose(fileId)); %#ok<NASGU>
+bytes = fread(fileId, Inf, '*uint8');
+engine = java.security.MessageDigest.getInstance('SHA-256');
+if ~isempty(bytes)
+    engine.update(typecast(uint8(bytes), 'int8'));
 end
-digest = upper(reshape(dec2hex(typecast(md.digest(), 'uint8'), 2).', 1, []));
+raw = typecast(engine.digest(), 'uint8');
+digest = upper(reshape(dec2hex(raw, 2).', 1, []));
 end

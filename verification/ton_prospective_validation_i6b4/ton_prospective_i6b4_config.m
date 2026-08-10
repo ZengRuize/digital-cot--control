@@ -3,7 +3,9 @@ function config = ton_prospective_i6b4_config()
 config = struct();
 config.schema_version = 'i6b4.config.v1';
 config.base_commit = 'a270a52e1ee4a66dc879df5e596b0ab4250b7a2d';
+config.protocol_commit_sha = 'cd586ef2358426c6c26b325f17e8e3d87941d1c2';
 config.expected_branch = 'research/ton-prospective-validation-i6b4';
+config.source_i6a_commit = '8649fe3ed9004bfe35f090819645f317d9f349ab';
 config.random_seed = 20260810;
 config.logic_clock_hz = 240e6;
 config.logic_sample_s = 1 / config.logic_clock_hz;
@@ -32,5 +34,12 @@ config.primary_worst_family_delta_max = 0.05;
 config.vivado_bin = 'E:\AMDDesignTools\Vivado\2023.1\bin';
 config.case_bank_root = 'E:\DigitalCOTCache\i6b4\case_bank';
 config.temp_root = 'F:\DigitalCOTTemp\zengruize\i6b4_runtime';
-config.i6b1_runtime_root = 'E:\DigitalCOTCache\i6b1\case_bank\runtime_5CB6DE33021C8BC2';
+config.runtime_root = 'E:\DigitalCOTCache\i6b4\runtime_5CB6DE33021C8BC2';
+config.i6a_verified_runtime_source_root = ...
+    'C:\Users\zengruize\Documents\design\work\design_i6a';
+config.combined_wizard_content_key = '5CB6DE33021C8BC2';
+config.expected_model_sha256 = ...
+    '0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF';
+config.expected_combined_model_sha256 = ...
+    '473A68A20D8D654C5A9A05641696437985E0696D28347CF281A0792600B3D711';
 end

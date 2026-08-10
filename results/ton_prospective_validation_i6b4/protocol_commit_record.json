@@ -1,0 +1,21 @@
+{
+  "schema_version": "i6b4.protocol_commit_record.v1",
+  "protocol_commit_sha": "cd586ef2358426c6c26b325f17e8e3d87941d1c2",
+  "protocol_mutation_count": 0,
+  "scientific_protocol_unchanged": true,
+  "files": [
+    {
+      "path": "results/ton_prospective_validation_i6b4/prospective_validation_protocol_i6b4.json",
+      "commit_sha256": "1514B68065231743A0CA3280E15F9578957C86715F25064B51D6F5A333817C97",
+      "current_index_sha256": "1514B68065231743A0CA3280E15F9578957C86715F25064B51D6F5A333817C97",
+      "match": true
+    },
+    {
+      "path": "results/ton_prospective_validation_i6b4/PROSPECTIVE_VALIDATION_PROTOCOL_I6B4.md",
+      "commit_sha256": "7D48AC358D80AB4E83F0B3A596FFE81F549F8A8DFE1B217C56FF702DE46439FC",
+      "current_index_sha256": "7D48AC358D80AB4E83F0B3A596FFE81F549F8A8DFE1B217C56FF702DE46439FC",
+      "match": true
+    }
+  ],
+  "pass": true
+}

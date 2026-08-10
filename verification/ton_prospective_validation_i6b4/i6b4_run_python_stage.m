@@ -3,7 +3,7 @@ function output = i6b4_run_python_stage()
 verificationDir = fileparts(mfilename('fullpath'));
 repoRoot = fileparts(fileparts(verificationDir));
 pythonExe = 'C:\Users\zengruize\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\python.exe';
-assert(isfile(pythonExe), 'i6b4:BundledPythonMissing');
+assert(isfile(pythonExe), 'i6b4:BundledPythonMissing', 'Bundled Python runtime is missing.');
 script = fullfile(verificationDir, 'run_i6b4_protocol.py');
 old = pwd; cleanup = onCleanup(@() cd(old)); %#ok<NASGU>
 cd(repoRoot);
