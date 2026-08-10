@@ -1,0 +1,57 @@
+{
+  "schema_version": "i6b2.value_figures.v1",
+  "figure_count": 10,
+  "figures": [
+    {
+      "file": "figures/01_window_model_performance.png",
+      "title": "0/16 tick模型与基线性能",
+      "source": "i6B-2 metrics + frozen baselines"
+    },
+    {
+      "file": "figures/02_all_models_test_regret.png",
+      "title": "全部模型TEST regret",
+      "source": "i6B-2 metrics"
+    },
+    {
+      "file": "figures/03_learned_model_comparison.png",
+      "title": "学习模型对比",
+      "source": "i6B-2 value models"
+    },
+    {
+      "file": "figures/04_predicted_vs_true_objective.png",
+      "title": "预测与真实objective散点图",
+      "source": "i6B-2 predictions"
+    },
+    {
+      "file": "figures/05_benefit_retention.png",
+      "title": "收益保留率",
+      "source": "i6B-2 metrics"
+    },
+    {
+      "file": "figures/06_oracle_top2_agreement.png",
+      "title": "Oracle与Top2一致率",
+      "source": "i6B-2 metrics"
+    },
+    {
+      "file": "figures/07_ood_abstain.png",
+      "title": "OOD abstain分布",
+      "source": "i6B-2 safety-constrained evaluation"
+    },
+    {
+      "file": "figures/08_feature_importance.png",
+      "title": "特征重要性",
+      "source": "i6B-2 fitted coefficients"
+    },
+    {
+      "file": "figures/09_candidate_value_curves.png",
+      "title": "候选Ton价值曲线",
+      "source": "i6B-2 predictions + fixed46/oracle baseline"
+    },
+    {
+      "file": "figures/10_safe_set_action_selection.png",
+      "title": "安全集合内动作选择",
+      "source": "i6B-2 safe selection"
+    }
+  ],
+  "generated_utc": "2026-08-10T02:49:49.034Z"
+}

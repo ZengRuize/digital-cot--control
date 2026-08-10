@@ -1,0 +1,25 @@
+section,metric,group,value,unit,source
+i6A,pair_count,all,"1960",pairs,i6A matrix
+i6A,false_safe_count,all,"0",count,i6A safety
+i6B-0,observation_class_count,all,"70",count,i6B-0 audit
+i6B-0,oracle_conflict_class_count,all,"28",count,i6B-0 audit
+i6B-0,conflicting_state_count,all,"84",count,i6B-0 audit
+i6B-1,matrix_completed,16 tick,"1960/1960",pairs,i6B-1 matrix
+i6B-1,false_safe_count,all,"0",count,i6B-1 safety
+i6B-1,dataset_readiness,all,"READY_FOR_VALUE_LEARNING",state,i6B-1 dataset
+i6B-1,pareto_windows,TRAIN,"0,16",ticks,i6B-1 Pareto
+i6B-2 report,real_waveform_trace_count,all,"9",traces,new real xsim
+i6B-1 window,weighted_irreducible_regret,OOD/0,,regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TEST_HELD_OUT/0,"0.021152",regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TRAIN/0,"0.0088634",regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,OOD/4,,regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TEST_HELD_OUT/4,"0.021152",regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TRAIN/4,"0.0088634",regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,OOD/8,,regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TEST_HELD_OUT/8,"0.021152",regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TRAIN/8,"0.0088634",regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,OOD/16,,regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TEST_HELD_OUT/16,"0.021138",regret,i6B-1 identifiability
+i6B-1 window,weighted_irreducible_regret,TRAIN/16,"0.0072816",regret,i6B-1 identifiability
+i6B-1 Pareto,mean_oracle_objective,TRAIN/0,"1.4976",J,i6B-1 Pareto
+i6B-1 Pareto,mean_oracle_objective,TRAIN/16,"1.5021",J,i6B-1 Pareto

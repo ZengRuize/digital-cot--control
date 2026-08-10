@@ -1,0 +1,31 @@
+{
+  "schema_version": "i6b2.value_dataset_summary.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "source_i6b1_commit": "f9ab0edefcf67d55504096cbefd80594b2d33e6e",
+  "windows_ticks": [
+    0,
+    16
+  ],
+  "pair_count": 3920,
+  "state_window_count": 392,
+  "pair_count_d0": 1960,
+  "pair_count_d16": 1960,
+  "train_safe_pair_count_d0": 743,
+  "train_safe_pair_count_d16": 743,
+  "group_leakage": 0,
+  "state_split_leakage": 0,
+  "alias_leakage": 0,
+  "future_feature_count": 0,
+  "nonfinite_online_feature_count": 0,
+  "false_safe_count": 0,
+  "same_state_all_windows_same_split": true,
+  "test_used_for_training": false,
+  "ood_used_for_training": false,
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "deployable_trigger_proven": false,
+  "dataset_csv_sha256": "2D37E533422AF5261D2DD1C41F388DDB35A03566350394FAD943E9B119E5EF7A",
+  "dataset_mat_sha256": "55FBDAE3306DB713A8B4066383373F78067BCF14FA69B1E3C9DCB9316D38F3F9",
+  "generated_utc": "2026-08-10T02:19:12.655Z",
+  "pass": true
+}

@@ -1,0 +1,33 @@
+{
+  "schema_version": "i6b2.ton_research_results.v1",
+  "execution_status": "PASS",
+  "scientific_status": "VALUE_LEARNING_READY",
+  "first_execution_failure": "ANNOTATION_RECTANGLE_CURVATURE_UNSUPPORTED_RECOVERED",
+  "first_scientific_failure": "DCM_IDEAL_CHARGE_MODEL_OUTSIDE_FROZEN_CRITERIA",
+  "source_commit": "f9ab0edefcf67d55504096cbefd80594b2d33e6e",
+  "i6a_pair_count": 1960,
+  "i6a_false_safe_count": 0,
+  "i6b0_observation_class_count": 70,
+  "i6b0_oracle_conflict_class_count": 28,
+  "i6b0_conflicting_state_count": 84,
+  "i6b0_weighted_irreducible_regret": 0.015007511579639411,
+  "pareto_windows_ticks": [
+    0,
+    16
+  ],
+  "selected_post_trigger_window_ticks": 16,
+  "post_trigger_pair_count": 1960,
+  "post_trigger_completed_pair_count": 1960,
+  "false_safe_count": 0,
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "future_posthoc_online_feature_count": 0,
+  "dataset_readiness": "READY_FOR_VALUE_LEARNING",
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "deployable_trigger_proven": false,
+  "figure_count": 16,
+  "real_waveform_trace_count": 9,
+  "pdf_generated": false,
+  "generated_utc": "2026-08-10T03:19:14.787Z",
+  "pass": true
+}

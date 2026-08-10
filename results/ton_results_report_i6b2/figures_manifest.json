@@ -1,0 +1,89 @@
+{
+  "schema_version": "i6b2.ton_results_figures.v1",
+  "figure_count": 16,
+  "figures": [
+    {
+      "file": "figures/01_ton_control_concept.png",
+      "title": "固定 Ton、动态 Ton、观测、安全闭包与价值模型关系",
+      "source": "newly generated conceptual summary"
+    },
+    {
+      "file": "figures/02_i6a_results_overview.png",
+      "title": "i6A 结果总览",
+      "source": "i6A formal evidence"
+    },
+    {
+      "file": "figures/03_ton_codebook_time_mapping.png",
+      "title": "Ton codebook 与实际时间映射",
+      "source": "i6A/i6B-1 frozen config"
+    },
+    {
+      "file": "figures/04_t080_pretrigger_conflict.png",
+      "title": "T080_020 事件前可辨识性冲突",
+      "source": "i6A matrix + i6B-0 audit"
+    },
+    {
+      "file": "figures/05_i6b0_alias_statistics.png",
+      "title": "i6B-0 观测混叠统计",
+      "source": "i6B-0 formal identifiability audit"
+    },
+    {
+      "file": "figures/06_post_trigger_window_comparison.png",
+      "title": "0/4/8/16 tick 观测窗口比较",
+      "source": "i6B-1 identifiability audit"
+    },
+    {
+      "file": "figures/07_observation_window_pareto.png",
+      "title": "观测窗口 Pareto 前沿",
+      "source": "i6B-1 final Pareto evidence"
+    },
+    {
+      "file": "figures/08a_delayed_matrix_objective_heatmap.png",
+      "title": "16-tick objective 矩阵热力图",
+      "source": "i6B-1 delayed matrix"
+    },
+    {
+      "file": "figures/08b_delayed_matrix_safe_mask.png",
+      "title": "16-tick safe mask 热力图",
+      "source": "i6B-1 safety closure"
+    },
+    {
+      "file": "figures/08c_oracle_ton_distribution.png",
+      "title": "16-tick oracle Ton 分布",
+      "source": "i6B-1 delayed oracle"
+    },
+    {
+      "file": "figures/09a_waveform_fixed46_vs_best.png",
+      "title": "固定46与最佳Ton真实波形对比",
+      "source": "new real Vivado/xsim traces"
+    },
+    {
+      "file": "figures/09b_waveform_0tick_vs_16tick.png",
+      "title": "0 tick 与16 tick真实波形对比",
+      "source": "new real Vivado/xsim traces"
+    },
+    {
+      "file": "figures/09c_waveform_t080_slew_conflict.png",
+      "title": "T080_020 slew冲突真实波形",
+      "source": "new real Vivado/xsim traces + i6A oracle"
+    },
+    {
+      "file": "figures/10_decision_to_latch_distribution.png",
+      "title": "decision-to-latch延迟分布",
+      "source": "i6B-1 delayed matrix"
+    },
+    {
+      "file": "figures/11_safety_closure_effect.png",
+      "title": "安全闭包与abstain分布",
+      "source": "i6B-1 safety closure"
+    },
+    {
+      "file": "figures/12_deterministic_baseline_comparison.png",
+      "title": "16-tick确定性基线比较",
+      "source": "i6B-1 policy baselines"
+    }
+  ],
+  "real_waveform_trace_count": 9,
+  "waveform_source": "new representative real Vivado/xsim cosimulation",
+  "generated_utc": "2026-08-10T03:19:14.676Z"
+}

@@ -1,0 +1,7 @@
+I6B2_STAGE=VALUE_MODEL_REGISTRY
+EXECUTION_STATUS=IMPLEMENTATION_FAIL_RECOVERED
+FAILURE=REGISTRY_STRUCT_FIELD_MISMATCH
+LOCATION=train_ton_value_models_i6b2 line 68
+DETAIL=MATLAB rejected assignment of a populated registry entry into a zero-field empty struct array.
+IMPACT=Training reached registry assembly but no formal model registry, metrics, predictions, or reports were committed from this failed run.
+RECOVERY=Initialize registryModels with struct([]) and rerun the identical TRAIN-only grouped-CV training pipeline.

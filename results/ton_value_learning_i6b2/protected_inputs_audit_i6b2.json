@@ -1,0 +1,23 @@
+{
+  "schema_version": "i6b2.protected_inputs_audit.v1",
+  "execution_status": "PASS",
+  "base_commit": "f9ab0edefcf67d55504096cbefd80594b2d33e6e",
+  "branch": "research/ton-results-report-and-value-learning-i6b2",
+  "protected_paths": [
+    "model",
+    "rtl",
+    "verification/ton_code_only_vivado_cosim_i6a",
+    "results/ton_code_only_vivado_cosim_i6a",
+    "verification/ton_value_learning_i6b",
+    "results/ton_value_learning_i6b",
+    "verification/ton_post_trigger_i6b1",
+    "results/ton_post_trigger_i6b1"
+  ],
+  "protected_diff_count": 0,
+  "protected_worktree_change_count": 0,
+  "diff_files": [],
+  "worktree_files": [],
+  "first_execution_failure": "NONE",
+  "generated_utc": "2026-08-10T02:59:42.237Z",
+  "pass": true
+}

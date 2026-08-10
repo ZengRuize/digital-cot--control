@@ -1,0 +1,21 @@
+{
+  "schema_version": "i6b2.representative_waveforms.v1",
+  "execution_status": "PASS",
+  "real_vivado_cosim": true,
+  "trace_count": 9,
+  "crop_window_relative_us": [
+    -2,
+    32
+  ],
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "runtime_model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "logic_clock_hz": 2.4E+8,
+  "power_sample_s": 2E-9,
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "deployable_trigger_proven": false,
+  "output_mat_sha256": "3A0DBE999AA70F25F877CF262E1B09F585A7DD6B128EB7BF30E29D0BAC8B6526",
+  "output_csv_sha256": "B001D091E86C96C9B3A06CCAAEC2FC747429A785F1C78EFE458C3BEFAD601A42",
+  "first_execution_failure": "NONE",
+  "generated_utc": "2026-08-10T03:18:40.604Z",
+  "pass": true
+}

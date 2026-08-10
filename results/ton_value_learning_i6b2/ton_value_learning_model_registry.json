@@ -1,0 +1,87 @@
+{
+  "schema_version": "i6b2.value_model_registry.v1",
+  "execution_status": "PASS",
+  "training_split": "TRAIN",
+  "test_used_for_training_or_tuning": false,
+  "ood_used_for_training_or_tuning": false,
+  "group_preserving_internal_cv": true,
+  "random_seed": 2.026081E+7,
+  "models": [
+    {
+      "window_ticks": 0,
+      "model": "M3_LINEAR_VALUE",
+      "algorithm": "ridge quadratic state-action interactions",
+      "hyperparameters": 0.0001,
+      "train_group_cv_rmse": 8.4949713957539323,
+      "parameter_count": 84,
+      "training_split": "TRAIN",
+      "safe_mask_enforced_at_inference": true
+    },
+    {
+      "window_ticks": 0,
+      "model": "M4_PHYSICS_PLUS_RESIDUAL",
+      "algorithm": "physics proxy ridge plus causal residual ridge",
+      "hyperparameters": [
+        1,
+        0.001
+      ],
+      "train_group_cv_rmse": 8.2334836646508638,
+      "parameter_count": 72,
+      "training_split": "TRAIN",
+      "safe_mask_enforced_at_inference": true
+    },
+    {
+      "window_ticks": 0,
+      "model": "M5_SMALL_MLP_VALUE",
+      "algorithm": "deterministic tanh random-feature MLP with ridge output",
+      "hyperparameters": [
+        32,
+        1
+      ],
+      "train_group_cv_rmse": 12.97799907662742,
+      "parameter_count": 1022,
+      "training_split": "TRAIN",
+      "safe_mask_enforced_at_inference": true
+    },
+    {
+      "window_ticks": 16,
+      "model": "M3_LINEAR_VALUE",
+      "algorithm": "ridge quadratic state-action interactions",
+      "hyperparameters": 0.1,
+      "train_group_cv_rmse": 8.8160928757404111,
+      "parameter_count": 84,
+      "training_split": "TRAIN",
+      "safe_mask_enforced_at_inference": true
+    },
+    {
+      "window_ticks": 16,
+      "model": "M4_PHYSICS_PLUS_RESIDUAL",
+      "algorithm": "physics proxy ridge plus causal residual ridge",
+      "hyperparameters": [
+        1,
+        10
+      ],
+      "train_group_cv_rmse": 8.5982940294001349,
+      "parameter_count": 72,
+      "training_split": "TRAIN",
+      "safe_mask_enforced_at_inference": true
+    },
+    {
+      "window_ticks": 16,
+      "model": "M5_SMALL_MLP_VALUE",
+      "algorithm": "deterministic tanh random-feature MLP with ridge output",
+      "hyperparameters": [
+        8,
+        1
+      ],
+      "train_group_cv_rmse": 16.736479593372707,
+      "parameter_count": 278,
+      "training_split": "TRAIN",
+      "safe_mask_enforced_at_inference": true
+    }
+  ],
+  "online_decision": "argmin predicted objective over frozen safe_mask only",
+  "deployable_trigger_proven": false,
+  "generated_utc": "2026-08-10T02:35:51.324Z",
+  "pass": true
+}

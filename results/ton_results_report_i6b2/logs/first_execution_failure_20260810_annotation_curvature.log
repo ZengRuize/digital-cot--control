@@ -1,0 +1,8 @@
+I6B2_STAGE=PART_A_FIGURE_GENERATION
+EXECUTION_STATUS=IMPLEMENTATION_FAIL_RECOVERED
+FIRST_EXECUTION_FAILURE=ANNOTATION_RECTANGLE_CURVATURE_UNSUPPORTED
+MATLAB_VERSION=24.2.0.2740171 (R2024b) Update 1
+LOCATION=generate_ton_research_results_i6b2>figureConcept line 138
+DETAIL=matlab.graphics.shape.Rectangle does not recognize the Curvature property.
+IMPACT=Concept figure generation stopped before formal report generation; frozen inputs, waveform MAT, model, RTL, and historical evidence were unchanged.
+RECOVERY=Remove the unsupported cosmetic Curvature property and rerun the same data-driven report generator.

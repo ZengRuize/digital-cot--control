@@ -1,0 +1,50 @@
+{
+  "schema_version": "i6b2.value_training_summary.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "LEARNED_VALUE_MODEL_NOT_TRAIN_DOMINANT_OVER_BEST_RULE",
+  "scientific_status": "PARTIAL_HELDOUT_GAIN_NO_TRAIN_DOMINANCE",
+  "window_count": 2,
+  "model_count_per_window": 10,
+  "prediction_pair_count": 3920,
+  "metric_row_count": 60,
+  "false_safe_count": 0,
+  "test_used_for_training_or_tuning": false,
+  "ood_used_for_training_or_tuning": false,
+  "trigger_mode": "ORACLE_ALIGNED_DIAGNOSTIC",
+  "deployable_trigger_proven": false,
+  "window_comparison": [
+    {
+      "window_ticks": 0,
+      "selected_learned_model": "M3_LINEAR_VALUE",
+      "train_mean_regret": 0.16628307814858023,
+      "test_mean_regret": 0.023683658951156195,
+      "test_mean_objective": 1.2006842876218626,
+      "test_gain_vs_fixed46": 0.15315535717354573,
+      "test_oracle_agreement": 0.33333333333333331,
+      "best_rule_model": "M2_B5_NEAREST_NEIGHBOR_TON",
+      "best_rule_test_mean_regret": 0.023683658951156195,
+      "learned_minus_rule_test_regret": 0,
+      "selection_used_split": "TRAIN",
+      "test_used_for_selection": false,
+      "ood_used_for_selection": false
+    },
+    {
+      "window_ticks": 16,
+      "selected_learned_model": "M3_LINEAR_VALUE",
+      "train_mean_regret": 0.18544836280451202,
+      "test_mean_regret": 0.018290005605089771,
+      "test_mean_objective": 1.2076075840837965,
+      "test_gain_vs_fixed46": 0.1482723445615455,
+      "test_oracle_agreement": 0.61904761904761907,
+      "best_rule_model": "M2_B5_NEAREST_NEIGHBOR_TON",
+      "best_rule_test_mean_regret": 0.025817329838415951,
+      "learned_minus_rule_test_regret": -0.00752732423332618,
+      "selection_used_split": "TRAIN",
+      "test_used_for_selection": false,
+      "ood_used_for_selection": false
+    }
+  ],
+  "generated_utc": "2026-08-10T02:35:51.423Z",
+  "pass": true
+}

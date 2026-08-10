@@ -1,0 +1,9 @@
+{
+  "schema_version": "i6b2.final_full_regression.v1",
+  "started_utc": "2026-08-10T03:00:14.6572089Z",
+  "completed_utc": "2026-08-10T03:07:18.4902598Z",
+  "full_regression_pass": false,
+  "expected_marker": "FULL_REGRESSION_PASS=1",
+  "failure": "Final regression did not emit FULL_REGRESSION_PASS=1.",
+  "protected_baseline_commit": "f9ab0edefcf67d55504096cbefd80594b2d33e6e"
+}

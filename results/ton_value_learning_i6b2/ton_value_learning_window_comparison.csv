@@ -1,0 +1,3 @@
+window_ticks,selected_learned_model,train_mean_regret,test_mean_regret,test_mean_objective,test_gain_vs_fixed46,test_oracle_agreement,best_rule_model,best_rule_test_mean_regret,learned_minus_rule_test_regret,selection_used_split,test_used_for_selection,ood_used_for_selection
+0,M3_LINEAR_VALUE,0.16628307814858,0.0236836589511562,1.20068428762186,0.153155357173546,0.333333333333333,M2_B5_NEAREST_NEIGHBOR_TON,0.0236836589511562,0,TRAIN,0,0
+16,M3_LINEAR_VALUE,0.185448362804512,0.0182900056050898,1.2076075840838,0.148272344561546,0.619047619047619,M2_B5_NEAREST_NEIGHBOR_TON,0.025817329838416,-0.00752732423332618,TRAIN,0,0
