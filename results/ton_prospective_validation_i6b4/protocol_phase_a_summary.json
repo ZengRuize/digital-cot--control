@@ -1,0 +1,12 @@
+{
+  "schema_version": "i6b4.phase_a_summary.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "historical_family_count": 14,
+  "candidate_family_count": 3750,
+  "selected_family_count": 6,
+  "prospective_state_count": 84,
+  "protocol_scientific_payload_sha256": "5F408BB2691CA3E2884973729B0ABE2E57E48184743A4F7333BD5AAF3FA92CF4",
+  "formal_simulation_started": false,
+  "pass": true
+}

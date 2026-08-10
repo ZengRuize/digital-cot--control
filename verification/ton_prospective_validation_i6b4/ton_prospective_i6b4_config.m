@@ -1,0 +1,36 @@
+function config = ton_prospective_i6b4_config()
+%TON_PROSPECTIVE_I6B4_CONFIG Frozen prospective validation constants.
+config = struct();
+config.schema_version = 'i6b4.config.v1';
+config.base_commit = 'a270a52e1ee4a66dc879df5e596b0ab4250b7a2d';
+config.expected_branch = 'research/ton-prospective-validation-i6b4';
+config.random_seed = 20260810;
+config.logic_clock_hz = 240e6;
+config.logic_sample_s = 1 / config.logic_clock_hz;
+config.power_sample_s = 2e-9;
+config.maximum_solver_step_s = 2e-9;
+config.windows_ticks = [0 16];
+config.baseline_nq = 46;
+config.ton_codebook = [28 32 36 40 44 46 48 50 52 54];
+config.minimum_q_low_ticks = 21;
+config.ocp_limit_A = 35;
+config.projected_peak_limit_A = 34.5;
+config.dead_time_s = 10e-9;
+config.dead_time_numerical_tolerance_s = 2e-9;
+config.event_start_relative_s = 2e-6;
+config.stop_time_relative_s = 32e-6;
+config.transient_initial_settle_s = 0.3e-3;
+config.expected_family_count = 6;
+config.expected_states_per_family = 14;
+config.expected_state_count = 84;
+config.expected_pair_count = 1680;
+config.smoke_codes = [28 46 54];
+config.smoke_windows = [0 16];
+config.bootstrap_repetitions = 10000;
+config.primary_min_family_wins = 4;
+config.primary_worst_family_delta_max = 0.05;
+config.vivado_bin = 'E:\AMDDesignTools\Vivado\2023.1\bin';
+config.case_bank_root = 'E:\DigitalCOTCache\i6b4\case_bank';
+config.temp_root = 'F:\DigitalCOTTemp\zengruize\i6b4_runtime';
+config.i6b1_runtime_root = 'E:\DigitalCOTCache\i6b1\case_bank\runtime_5CB6DE33021C8BC2';
+end

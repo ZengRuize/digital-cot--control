@@ -1,0 +1,127 @@
+{
+  "schema_version": "i6b4.frozen_model_manifest.v1",
+  "source_commit": "a270a52e1ee4a66dc879df5e596b0ab4250b7a2d",
+  "prospective_rows_used_for_training": 0,
+  "feature_names": [
+    "direction_code",
+    "operating_mode_code",
+    "causal_load_estimate_counts",
+    "Vout_error_counts_at_decision",
+    "iave_counts_at_decision",
+    "phase_current_max_counts_at_decision",
+    "phase_current_min_counts_at_decision",
+    "current_imbalance_counts_at_decision",
+    "Q_pattern_at_decision",
+    "Q_age_min_ticks_at_decision",
+    "Q_age_max_ticks_at_decision",
+    "Q_age_mean_ticks_at_decision",
+    "trigger_feature_quality_pass",
+    "delta_Vout_error_counts",
+    "delta_iave_counts",
+    "delta_phase_current_max_counts",
+    "delta_phase_current_min_counts",
+    "delta_current_imbalance_counts",
+    "dVout_error_counts_per_tick",
+    "diave_counts_per_tick",
+    "dphase_current_max_counts_per_tick",
+    "dcurrent_imbalance_counts_per_tick",
+    "q_rising_edge_count",
+    "q_falling_edge_count",
+    "phase_start_count",
+    "first_q_event_latency_ticks",
+    "last_q_event_latency_ticks"
+  ],
+  "model_parameter_archive": "results/ton_prospective_validation_i6b4/frozen_model_parameters_i6b4.npz",
+  "model_parameter_archive_sha256": "D51FBFB0C2EF32C8EEB7029CCFB17C85D861B1A8AC7F193AC20703E63DAC115D",
+  "b5_reference_path": "results/ton_prospective_validation_i6b4/frozen_b5_reference_i6b4.csv",
+  "i6b3_prediction_reproduction": {
+    "M3C_max_abs_prediction_error": 2.4868995751603507e-14,
+    "M8_max_abs_prediction_error": 2.842170943040401e-14,
+    "M6_max_abs_prediction_error": 7.105427357601002e-15
+  },
+  "models": [
+    {
+      "model_name": "M3C_STATE_CENTERED_VALUE",
+      "window_ticks": 0,
+      "source_stage": "i6B-3",
+      "training_state_count": 84,
+      "training_safe_state_count": 84,
+      "training_group_count": 4,
+      "hyperparameters": {
+        "lambda": 0.01,
+        "formulation": "state-centered value"
+      },
+      "parameter_count": 84,
+      "condition_number": 551743.5440721196,
+      "parameter_sha256": "18C48394BE7465D86DBDBF1D762C0306DBEA756777AAF623D0F3101FCF1F8434",
+      "training_data_sha256": "895F5C694770DCB760927EB9F3A2FB3103D23A658932D4661BEC6FEF06DEB661",
+      "feature_manifest_sha256": "C430BB32CDB5B44FC9BBC3B5E7745A29982A71541E3AE1298E4835FB0DF6317E",
+      "feature_list_sha256": "BFAE9771F566994922908BF519CE9F6D1A83EBDE11456968F0086E2A953165CA",
+      "hyperparameter_sha256": "92A2AC9D4195390F2289684422DBA748462E93ECA053EB3D361E869D6551A195",
+      "random_seed": 20260810
+    },
+    {
+      "model_name": "M8_PHYSICS_ADVANTAGE_RESIDUAL",
+      "window_ticks": 16,
+      "source_stage": "i6B-3",
+      "training_state_count": 84,
+      "training_safe_state_count": 84,
+      "training_group_count": 4,
+      "hyperparameters": {
+        "lambda_physics": 1.0,
+        "lambda_residual": 0.01,
+        "formulation": "fixed46 physics advantage plus residual"
+      },
+      "parameter_count": 71,
+      "condition_number": 94986.62428162417,
+      "parameter_sha256": "652C2E3BA55B74EA33616D2B3CEE639118CF5C10AE46AA29AABF378D4A72344F",
+      "training_data_sha256": "895F5C694770DCB760927EB9F3A2FB3103D23A658932D4661BEC6FEF06DEB661",
+      "feature_manifest_sha256": "C430BB32CDB5B44FC9BBC3B5E7745A29982A71541E3AE1298E4835FB0DF6317E",
+      "feature_list_sha256": "BFAE9771F566994922908BF519CE9F6D1A83EBDE11456968F0086E2A953165CA",
+      "hyperparameter_sha256": "3A98164EDCD2BA3991A503D4051530F6BED8D6962827746361665C5288C9DD42",
+      "random_seed": 20260810
+    },
+    {
+      "model_name": "M6_PAIRWISE_RANKING",
+      "window_ticks": 0,
+      "source_stage": "i6B-3",
+      "training_state_count": 84,
+      "training_safe_state_count": 84,
+      "training_group_count": 4,
+      "hyperparameters": {
+        "lambda": 1e-05,
+        "formulation": "pairwise objective difference"
+      },
+      "parameter_count": 56,
+      "condition_number": 1065850857.8788339,
+      "pair_count": 3195,
+      "parameter_sha256": "91373A23E5D391305851B65EB914732A3CAB53688CB110A91168F921A9F7F803",
+      "training_data_sha256": "895F5C694770DCB760927EB9F3A2FB3103D23A658932D4661BEC6FEF06DEB661",
+      "feature_manifest_sha256": "C430BB32CDB5B44FC9BBC3B5E7745A29982A71541E3AE1298E4835FB0DF6317E",
+      "feature_list_sha256": "BFAE9771F566994922908BF519CE9F6D1A83EBDE11456968F0086E2A953165CA",
+      "hyperparameter_sha256": "2F88D223DDEA83268DD2229A6A382548DA02ED461BFB360D8AE98C29D7CC95EC",
+      "random_seed": 20260810
+    },
+    {
+      "model_name": "B5_NEAREST_NEIGHBOR_TON",
+      "window_ticks": 0,
+      "source_stage": "i6B-3",
+      "training_state_count": 84,
+      "training_safe_state_count": 84,
+      "training_group_count": 4,
+      "hyperparameters": {
+        "distance": "per-direction standardized Euclidean",
+        "k": 1
+      },
+      "parameter_count": 0,
+      "reference_count": 84,
+      "parameter_sha256": "356EC7D3B527D5F06F2D22F086A6C111983D45F4A89EC9D312521AA20687482D",
+      "training_data_sha256": "895F5C694770DCB760927EB9F3A2FB3103D23A658932D4661BEC6FEF06DEB661",
+      "feature_manifest_sha256": "C430BB32CDB5B44FC9BBC3B5E7745A29982A71541E3AE1298E4835FB0DF6317E",
+      "feature_list_sha256": "BFAE9771F566994922908BF519CE9F6D1A83EBDE11456968F0086E2A953165CA",
+      "hyperparameter_sha256": "972619B7AE5801B9C6F80EE0252F07750594B1B73A17CD3EF58C8CE9450E6DD1",
+      "random_seed": 20260810
+    }
+  ],
+  "pass": true
+}

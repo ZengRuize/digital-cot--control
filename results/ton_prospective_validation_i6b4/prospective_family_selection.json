@@ -1,0 +1,81 @@
+{
+  "schema_version": "i6b4.family_selection.v1",
+  "random_seed": 20260810,
+  "selection_rule": "deterministic stratified nearest-anchor over physical candidate grid",
+  "selection_deterministic": true,
+  "selection_used_model_predictions": false,
+  "selection_used_existing_test_performance": false,
+  "selection_used_test_performance": false,
+  "selection_used_ood_performance": false,
+  "historical_family_count": 14,
+  "candidate_family_count": 3750,
+  "selected_family_count": 6,
+  "families": [
+    {
+      "family_id": "PF01",
+      "transition_group": "P_PF01_U015_040_R020",
+      "direction": "UP",
+      "initial_load_A": 15.0,
+      "final_load_A": 40.0,
+      "amplitude_A": 25.0,
+      "slew_A_per_us": 20.0,
+      "selection_stratum": "UP_I10-25_A20-30_R15-35",
+      "selection_distance": 0.0
+    },
+    {
+      "family_id": "PF02",
+      "transition_group": "P_PF02_U035_075_R070",
+      "direction": "UP",
+      "initial_load_A": 35.0,
+      "final_load_A": 75.0,
+      "amplitude_A": 40.0,
+      "slew_A_per_us": 70.0,
+      "selection_stratum": "UP_I25-45_A35-45_R60-80",
+      "selection_distance": 0.0
+    },
+    {
+      "family_id": "PF03",
+      "transition_group": "P_PF03_U040_095_R035",
+      "direction": "UP",
+      "initial_load_A": 40.0,
+      "final_load_A": 95.0,
+      "amplitude_A": 55.0,
+      "slew_A_per_us": 35.0,
+      "selection_stratum": "UP_I35-55_A50-60_R25-45",
+      "selection_distance": 0.0
+    },
+    {
+      "family_id": "PF04",
+      "transition_group": "P_PF04_D040_015_R085",
+      "direction": "DOWN",
+      "initial_load_A": 40.0,
+      "final_load_A": 15.0,
+      "amplitude_A": 25.0,
+      "slew_A_per_us": 85.0,
+      "selection_stratum": "DOWN_I35-55_A20-30_R80-95",
+      "selection_distance": 0.0
+    },
+    {
+      "family_id": "PF05",
+      "transition_group": "P_PF05_D075_035_R020",
+      "direction": "DOWN",
+      "initial_load_A": 75.0,
+      "final_load_A": 35.0,
+      "amplitude_A": 40.0,
+      "slew_A_per_us": 20.0,
+      "selection_stratum": "DOWN_I65-85_A35-45_R15-35",
+      "selection_distance": 0.0
+    },
+    {
+      "family_id": "PF06",
+      "transition_group": "P_PF06_D095_040_R070",
+      "direction": "DOWN",
+      "initial_load_A": 95.0,
+      "final_load_A": 40.0,
+      "amplitude_A": 55.0,
+      "slew_A_per_us": 70.0,
+      "selection_stratum": "DOWN_I85-100_A50-60_R60-80",
+      "selection_distance": 0.0
+    }
+  ]
+}

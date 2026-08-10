@@ -1,0 +1,160 @@
+{
+  "schema_version": "i6b4.prospective_protocol.v1",
+  "phase": "PHASE_A_PROTOCOL_FREEZE",
+  "protocol_mutation_count": 0,
+  "scientific_payload_sha256": "5F408BB2691CA3E2884973729B0ABE2E57E48184743A4F7333BD5AAF3FA92CF4",
+  "scientific_payload": {
+    "stage": "i6B-4 Pre-registered Prospective Transition-Family Validation",
+    "base_commit": "a270a52e1ee4a66dc879df5e596b0ab4250b7a2d",
+    "random_seed": 20260810,
+    "historical_family_count": 14,
+    "candidate_family_count": 3750,
+    "selected_family_count": 6,
+    "selected_families": [
+      {
+        "family_id": "PF01",
+        "transition_group": "P_PF01_U015_040_R020",
+        "direction": "UP",
+        "initial_load_A": 15.0,
+        "final_load_A": 40.0,
+        "amplitude_A": 25.0,
+        "slew_A_per_us": 20.0
+      },
+      {
+        "family_id": "PF02",
+        "transition_group": "P_PF02_U035_075_R070",
+        "direction": "UP",
+        "initial_load_A": 35.0,
+        "final_load_A": 75.0,
+        "amplitude_A": 40.0,
+        "slew_A_per_us": 70.0
+      },
+      {
+        "family_id": "PF03",
+        "transition_group": "P_PF03_U040_095_R035",
+        "direction": "UP",
+        "initial_load_A": 40.0,
+        "final_load_A": 95.0,
+        "amplitude_A": 55.0,
+        "slew_A_per_us": 35.0
+      },
+      {
+        "family_id": "PF04",
+        "transition_group": "P_PF04_D040_015_R085",
+        "direction": "DOWN",
+        "initial_load_A": 40.0,
+        "final_load_A": 15.0,
+        "amplitude_A": 25.0,
+        "slew_A_per_us": 85.0
+      },
+      {
+        "family_id": "PF05",
+        "transition_group": "P_PF05_D075_035_R020",
+        "direction": "DOWN",
+        "initial_load_A": 75.0,
+        "final_load_A": 35.0,
+        "amplitude_A": 40.0,
+        "slew_A_per_us": 20.0
+      },
+      {
+        "family_id": "PF06",
+        "transition_group": "P_PF06_D095_040_R070",
+        "direction": "DOWN",
+        "initial_load_A": 95.0,
+        "final_load_A": 40.0,
+        "amplitude_A": 55.0,
+        "slew_A_per_us": 70.0
+      }
+    ],
+    "prospective_state_count": 84,
+    "states_per_family": 14,
+    "windows_ticks": [
+      0,
+      16
+    ],
+    "window_16_ns": 66.66666666666667,
+    "ton_codebook": [
+      28,
+      32,
+      36,
+      40,
+      44,
+      46,
+      48,
+      50,
+      52,
+      54
+    ],
+    "baseline_nq": 46,
+    "primary_model": "P0 M3C_STATE_CENTERED_VALUE",
+    "primary_baseline": "P0 B5_NEAREST_NEIGHBOR_TON",
+    "primary_independent_unit": "transition family",
+    "primary_endpoint": "mean_family(DeltaR_g), DeltaR_g=R_M3C,g-R_B5,g",
+    "primary_null": "mean_family(DeltaR_g) >= 0",
+    "primary_alternative": "mean_family(DeltaR_g) < 0",
+    "success_criteria": {
+      "false_safe_count_equals": 0,
+      "minimum_family_wins": 4,
+      "family_count": 6,
+      "overall_m3c_mean_regret_lt_b5": true,
+      "worst_family_delta_r_max": 0.05,
+      "group_leakage_equals": 0,
+      "alias_leakage_equals": 0,
+      "future_leakage_equals": 0,
+      "prospective_training_leakage_equals": 0,
+      "protocol_mutation_count_equals": 0
+    },
+    "statistics": {
+      "family_win_tie_loss": true,
+      "exact_sign_binomial_diagnostic": true,
+      "family_bootstrap_repetitions": 10000,
+      "state_cluster_bootstrap_secondary": true,
+      "bootstrap_seed": 20260810
+    },
+    "secondary_hypotheses": [
+      "P16 M8 vs P16 B5",
+      "P0 M6 vs P0 B5",
+      "P0 M3C vs Fixed46",
+      "P0 B5 NN distance vs B5 regret",
+      "P0 versus P16 information-latency tradeoff"
+    ],
+    "safety": {
+      "ocp_limit_A": 35.0,
+      "projected_peak_limit_A": 34.5,
+      "minimum_q_low_ticks": 21,
+      "dead_time_s": 1e-08,
+      "shoot_through_required": 0,
+      "interface_bypass_required": 0,
+      "unknown_count_required": 0
+    },
+    "simulation": {
+      "logic_clock_hz": 240000000.0,
+      "logic_tick_s": 4.166666666666667e-09,
+      "power_sample_s": 2e-09,
+      "maximum_solver_step_s": 2e-09,
+      "smoke_pair_count": 6,
+      "formal_p0_pair_count": 840,
+      "formal_p16_pair_count": 840,
+      "formal_total_pair_count": 1680,
+      "engine": "Simulink + HDL Verifier + Vivado Simulator/xsim + dynamic-Ton RTL",
+      "surrogate_labels_allowed": false
+    },
+    "frozen_model_archive_sha256": "D51FBFB0C2EF32C8EEB7029CCFB17C85D861B1A8AC7F193AC20703E63DAC115D",
+    "selection_used_model_predictions": false,
+    "selection_used_existing_test_performance": false,
+    "selection_used_test_performance": false,
+    "selection_used_ood_performance": false,
+    "prospective_data_used_for_training": false
+  },
+  "allowed_scientific_status": [
+    "PROSPECTIVE_GROUP_ROBUST_GAIN",
+    "PROSPECTIVE_GAIN_NOT_GROUP_ROBUST",
+    "NO_PROSPECTIVE_GAIN_OVER_B5",
+    "PROSPECTIVE_SAFETY_MODEL_FAIL",
+    "STATISTICALLY_INCONCLUSIVE",
+    "IMPLEMENTATION_FAIL",
+    "INCONCLUSIVE"
+  ],
+  "protocol_commit_required_before_simulation": true,
+  "pass": true
+}
