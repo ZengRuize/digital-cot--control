@@ -1,0 +1,18 @@
+{
+  "schema_version": "i6b4.snapshot_replay_audit.v1",
+  "selected_mode": "FULL_FROM_ZERO",
+  "operating_point_supported": false,
+  "exact_replay_pass": false,
+  "first_replay_failure": "OPERATING_POINT_REPLAY_EXCEPTION",
+  "error_identifier": "Simulink:blocks:SFcnDisallowsSimState",
+  "inherited_structural_failure": true,
+  "inheritance_basis": "Identical model SHA and identical HDL cosim S-Function from frozen i6A; ModelOperatingPoint SimState is structurally unsupported.",
+  "force_snapshots_requested": false,
+  "source_i6a_commit": "8649fe3ed9004bfe35f090819645f317d9f349ab",
+  "source_audit_sha256": "60E720C498D53A3BF8BBE3E64546A2F747D298BC19482A6669F3386005CA071A",
+  "q_mismatch_count": null,
+  "internal_mismatch_count": null,
+  "vout_max_abs_delta_mV": null,
+  "phase_current_max_abs_delta_A": null,
+  "generated_utc": "2026-08-10T05:49:31.545Z"
+}

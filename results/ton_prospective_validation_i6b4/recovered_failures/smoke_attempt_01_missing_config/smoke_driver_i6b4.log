@@ -1,0 +1,44 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+I6B1_MATRIX_RUN_KEY=523bba07bf8dbc8bc92ff1e92af0e5a7f486c347e70108be7f06a022ce32cbe5
+I6B1_MATRIX_EXPECTED_PAIRS=6
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+{�޷�ʶ����ֶ����� "settling_band_V"��
+
+���� i6b4_generated_matrix_runner>analyzePair (�� 392 ��)
+    eventTime, rampEnd, stopTime, config.settling_band_V);
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+���� i6b4_generated_matrix_runner (�� 120 ��)
+            record = analyzePair(out.logsout, state, ...
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� run_prospective_matrix_i6b4 (�� 15 ��)
+report = feval(name, Smoke=options.Smoke, ForcePairs=options.ForcePairs, ...
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� run_prospective_smoke_i6b4 (�� 3 ��)
+report = run_prospective_matrix_i6b4(Smoke=true);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

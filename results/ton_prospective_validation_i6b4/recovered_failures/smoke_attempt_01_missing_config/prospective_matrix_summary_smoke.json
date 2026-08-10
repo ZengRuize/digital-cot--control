@@ -1,0 +1,11 @@
+{
+  "schema_version": "i6b4.delayed_matrix.v1",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "PROSPECTIVE_MATRIX_EXCEPTION",
+  "error_identifier": "MATLAB:nonExistentField",
+  "error_report": "无法识别的字段名称 \"settling_band_V\"。\n\n出错 i6b4_generated_matrix_runner>analyzePair (第 392 行)\n    eventTime, rampEnd, stopTime, config.settling_band_V);\n                                  ^^^^^^^^^^^^^^^^^^^^^^\n出错 i6b4_generated_matrix_runner (第 120 行)\n            record = analyzePair(out.logsout, state, ...\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 run_prospective_matrix_i6b4 (第 15 行)\nreport = feval(name, Smoke=options.Smoke, ForcePairs=options.ForcePairs, ...\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n出错 run_prospective_smoke_i6b4 (第 3 行)\nreport = run_prospective_matrix_i6b4(Smoke=true);\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "run_key": "523bba07bf8dbc8bc92ff1e92af0e5a7f486c347e70108be7f06a022ce32cbe5",
+  "smoke": true,
+  "pass": false,
+  "generated_utc": "2026-08-10T05:51:07.560Z"
+}

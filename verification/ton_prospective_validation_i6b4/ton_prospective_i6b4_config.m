@@ -14,14 +14,24 @@ config.maximum_solver_step_s = 2e-9;
 config.windows_ticks = [0 16];
 config.baseline_nq = 46;
 config.ton_codebook = [28 32 36 40 44 46 48 50 52 54];
+config.ton_min = min(config.ton_codebook);
+config.ton_max = max(config.ton_codebook);
 config.minimum_q_low_ticks = 21;
 config.ocp_limit_A = 35;
 config.projected_peak_limit_A = 34.5;
 config.dead_time_s = 10e-9;
 config.dead_time_numerical_tolerance_s = 2e-9;
+config.settling_band_V = 5e-3;
 config.event_start_relative_s = 2e-6;
 config.stop_time_relative_s = 32e-6;
 config.transient_initial_settle_s = 0.3e-3;
+config.objective_weights = struct( ...
+    'peak_residual', 1.0, 'IAE', 0.8, 'settling', 0.4, ...
+    'peak_current', 0.3, 'overlap', 0.2, ...
+    'action_effort', 0.1);
+config.minimum_peak_residual_normalizer_mV = 0.1;
+config.minimum_IAE_normalizer_Vs = 1e-12;
+config.minimum_settling_normalizer_s = 100e-9;
 config.expected_family_count = 6;
 config.expected_states_per_family = 14;
 config.expected_state_count = 84;

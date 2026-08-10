@@ -1,0 +1,12 @@
+{
+  "schema_version": "i6b4.matrix_progress.v1",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "PROSPECTIVE_MATRIX_NOT_COMPLETE",
+  "run_key": "523bba07bf8dbc8bc92ff1e92af0e5a7f486c347e70108be7f06a022ce32cbe5",
+  "expected_pair_count_effective": 6,
+  "completed_pair_count": 0,
+  "replay_mode": "FULL_FROM_ZERO",
+  "legacy_run_key": "",
+  "pass": false,
+  "updated_utc": "2026-08-10T05:49:31.706Z"
+}

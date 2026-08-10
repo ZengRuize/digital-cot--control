@@ -1,0 +1,42 @@
+{
+  "schema_version": "i6b4.smoke_recovery_audit.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "attempt_count": 3,
+  "recovered_failure_count": 2,
+  "attempts": [
+    {
+      "attempt": 1,
+      "run_key": "523bba07bf8dbc8bc92ff1e92af0e5a7f486c347e70108be7f06a022ce32cbe5",
+      "completed_pair_count": 0,
+      "result": "IMPLEMENTATION_FAIL",
+      "failure": "MISSING_SETTLING_BAND_CONFIG",
+      "evidence_directory": "results/ton_prospective_validation_i6b4/recovered_failures/smoke_attempt_01_missing_config"
+    },
+    {
+      "attempt": 2,
+      "run_key": "f1697e8745e46313a7ed23b7fe76a47ca9e087fc2994095ece25926b9e4aeece",
+      "completed_pair_count": 6,
+      "result": "IMPLEMENTATION_FAIL",
+      "failure": "POST_EDGE_Q_SAMPLE_FALSE_BOUNDARY_FAILURE",
+      "evidence_directory": "results/ton_prospective_validation_i6b4/recovered_failures/smoke_attempt_02_postedge_boundary_sampling"
+    },
+    {
+      "attempt": 3,
+      "run_key": "e6b93a47f6e3971302edcecfcb0e5a95d3bc8f0e5890048f14b153d18ef6a796",
+      "completed_pair_count": 6,
+      "result": "PASS",
+      "failure": "NONE",
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    }
+  ],
+  "fixes": [
+    "Restore the frozen i6B-1 objective, normalization, settling-band, and Ton-bound configuration fields required by the generated runner.",
+    "Evaluate latch legality from the last pre-edge Q sample, matching the Verilog nonblocking always-block semantics when Ton latch and Q rise share one clock edge."
+  ],
+  "scientific_protocol_unchanged": true,
+  "protocol_mutation_count": 0,
+  "model_rtl_modified": false,
+  "pass": true
+}

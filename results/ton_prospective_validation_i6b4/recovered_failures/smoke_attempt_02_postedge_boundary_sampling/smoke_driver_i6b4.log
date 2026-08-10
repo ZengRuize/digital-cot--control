@@ -1,0 +1,50 @@
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+I6B1_MATRIX_RUN_KEY=f1697e8745e46313a7ed23b7fe76a47ca9e087fc2994095ece25926b9e4aeece
+I6B1_MATRIX_EXPECTED_PAIRS=6
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+I6B1_PAIR_COMPLETED=1/6 STATE_P_PF01_U015_040_R020_L015_S0_B1_W000_NQ28
+I6B1_PAIR_COMPLETED=2/6 STATE_P_PF01_U015_040_R020_L015_S0_B1_W000_NQ46
+I6B1_PAIR_COMPLETED=3/6 STATE_P_PF01_U015_040_R020_L015_S0_B1_W000_NQ54
+I6B1_PAIR_COMPLETED=4/6 STATE_P_PF01_U015_040_R020_L015_S0_B1_W016_NQ28
+I6B1_PAIR_COMPLETED=5/6 STATE_P_PF01_U015_040_R020_L015_S0_B1_W016_NQ46
+I6B1_PAIR_COMPLETED=6/6 STATE_P_PF01_U015_040_R020_L015_S0_B1_W016_NQ54
+I6B1_MATRIX_EXECUTION=IMPLEMENTATION_FAIL
+I6B1_MATRIX_COMPLETED_PAIRS=6
+{����ʹ�� assert
+Prospective delayed Ton matrix failed its implementation gate.
+
+���� i6b4_generated_matrix_runner (�� 187 ��)
+assert(report.pass, 'i6b4:MatrixExecutionFail', ...
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� run_prospective_matrix_i6b4 (�� 15 ��)
+report = feval(name, Smoke=options.Smoke, ForcePairs=options.ForcePairs, ...
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� run_prospective_smoke_i6b4 (�� 3 ��)
+report = run_prospective_matrix_i6b4(Smoke=true);
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001

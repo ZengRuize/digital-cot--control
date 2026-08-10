@@ -1,0 +1,64 @@
+{
+  "schema_version": "i6b4.delayed_matrix.v1",
+  "execution_status": "PASS",
+  "scientific_status": "PENDING_SAFETY_AND_POLICY_ANALYSIS",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "smoke": true,
+  "run_key": "e6b93a47f6e3971302edcecfcb0e5a95d3bc8f0e5890048f14b153d18ef6a796",
+  "replay_mode": "FULL_FROM_ZERO",
+  "state_count": 1,
+  "windows_ticks": [
+    0,
+    16
+  ],
+  "candidate_codes": [
+    28,
+    46,
+    54
+  ],
+  "pair_count": 6,
+  "completed_pair_count": 6,
+  "i6b4_case_reuse_count": 0,
+  "new_simulation_count": 6,
+  "elapsed_s_total": 225.05532209999998,
+  "implementation_failure_count": 0,
+  "posthoc_safety_failure_count": 0,
+  "interface_bypass_count": 0,
+  "unknown_count": 0,
+  "ocp_pair_count": 0,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "non_ocp_q_high_width_mismatch_count": 0,
+  "minimum_q_low_ticks_observed": 192,
+  "minimum_dead_time_s_observed": 1.0000000000049032E-8,
+  "decision_to_latch_ticks_min": 0,
+  "decision_to_latch_ticks_median": 2,
+  "decision_to_latch_ticks_max": 33,
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "model_identity_unchanged": true,
+  "generated_utc": "2026-08-10T06:14:24.026Z",
+  "pass": true,
+  "artifacts": {
+    "matrix_csv": {
+      "path": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\prospective_state_action_matrix_smoke.csv",
+      "sha256": "5E1D1D1DB792D2702F17C0899D4A8DAF25A893C46A2764C9E9510AD0A9C610D4",
+      "bytes": 6118
+    },
+    "matrix_mat": {
+      "path": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\prospective_state_action_matrix_smoke.mat",
+      "sha256": "A3C5CD1FF11FDDB76EAC17034AF929478A9AC215455101D413A6A7EE4ACCB5CA",
+      "bytes": 211008
+    },
+    "replay_json": {
+      "path": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\prospective_snapshot_replay_audit_smoke.json",
+      "sha256": "C244696632B6A6F7411FEAFF737C687E5C273B429B61CD791DE375588C11ECD8",
+      "bytes": 864
+    }
+  },
+  "protocol_commit_sha": "cd586ef2358426c6c26b325f17e8e3d87941d1c2",
+  "protocol_mutation_count": 0,
+  "generated_runner_sha256": "16CC0618BEA2D9151665C2D1FCB2E5178F4289773B59C7F9A2ED761B1DA88E64",
+  "scientific_protocol_unchanged": true
+}
