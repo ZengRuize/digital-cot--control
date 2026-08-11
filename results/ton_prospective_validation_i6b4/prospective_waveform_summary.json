@@ -1,0 +1,27 @@
+{
+  "schema_version": "i6b4.waveform_summary.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "generated_runner_sha256": "B44B19C50B9638C9477E29E7E0523B684CB35917F15BF6F2C3D15E214CA843B0",
+  "real_simulink_hdl_xsim": true,
+  "waveform_group_count": 8,
+  "p0_waveform_group_count": 6,
+  "p16_waveform_group_count": 2,
+  "policy_manifest_row_count": 32,
+  "unique_real_pair_count": 21,
+  "fixed46_included": true,
+  "b5_included": true,
+  "m3c_included": true,
+  "m8_included": true,
+  "oracle_included": true,
+  "abstain_manifest_row_count": 4,
+  "abstain_fallback_is_diagnostic": true,
+  "abstain_policy_action_forced": false,
+  "model_identity_unchanged": true,
+  "elapsed_s_total": 778.44587719999993,
+  "artifacts": {
+    "manifest_sha256": "F3CEFAB31B1D99274BB6EB57229036A48844DCF191D7B50594F68AB8D66A4209",
+    "waveforms_mat_sha256": "8358146E42E1C6281A316EC23E65B9109BF41CB27DF0C7380C61D3164C6AE6B8"
+  },
+  "pass": true
+}

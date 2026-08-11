@@ -1,0 +1,15 @@
+{
+  "schema_version": "i6b4.formal_matrix_driver.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "driver_pid": 151720,
+  "branch": "research/ton-prospective-validation-i6b4",
+  "head": "19e9488e6ff26a29e734fffc891c4180758856a1",
+  "expected_pair_count": 1680,
+  "completed_pair_count": 1680,
+  "matlab_exit_code": 0,
+  "driver_log": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\formal_matrix_driver_i6b4.log",
+  "summary_path": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\prospective_matrix_summary.json",
+  "pass": true,
+  "updated_utc": "2026-08-10T21:58:34.4548762Z"
+}

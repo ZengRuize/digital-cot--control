@@ -1,0 +1,9 @@
+groupsummary could not apply "sum" to safe_mask.
+
+Cause:
+  safe_mask and false_safe were imported as text True/False values.
+
+Traceback:
+  generate_i6b4_figures line 162
+
+No final regression was executed after this failure.

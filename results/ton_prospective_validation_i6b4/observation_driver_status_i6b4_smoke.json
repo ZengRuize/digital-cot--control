@@ -1,0 +1,11 @@
+{
+  "schema_version": "i6b4.observation_driver.v1",
+  "execution_status": "PASS",
+  "first_execution_failure": "NONE",
+  "driver_pid": 81640,
+  "smoke": true,
+  "matlab_exit_code": 0,
+  "completed_trajectory_count": 1,
+  "pass": true,
+  "updated_utc": "2026-08-10T22:29:34.2222167Z"
+}

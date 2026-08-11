@@ -1,0 +1,29 @@
+{
+  "schema_version": "i6b4.final_regression.v1",
+  "started_utc": "2026-08-11T01:15:37.8889182Z",
+  "completed_utc": "2026-08-11T01:24:07.9924293Z",
+  "FULL_REGRESSION_PASS": 1,
+  "pass": true,
+  "checks": {
+    "q_high_ticks": 46,
+    "q_low_ticks": 21,
+    "rtl_status_pass": true,
+    "native_rtl_pass": true,
+    "native_rtl_total_mismatches": 0,
+    "native_rtl_unknown_count": 0,
+    "joint_cosim_pass": true,
+    "joint_cosim_total_mismatches": 0,
+    "joint_cosim_unknown_count": 0,
+    "closed_loop_pass": true,
+    "closed_loop_q_mismatch": 0,
+    "closed_loop_internal_mismatch": 0,
+    "closed_loop_vout_max_delta_mV": 0.0,
+    "closed_loop_phase_current_max_delta_A": 0.0,
+    "final_model_audit_pass": true,
+    "final_model_parameter_mismatch": 0,
+    "equivalence_sha256_record_count": 70,
+    "stale_modelsim_sessions_cleaned": 0
+  },
+  "source_command": "pwsh -NoProfile -File verification/run_full_regression.ps1",
+  "run_count_this_stage": 1
+}

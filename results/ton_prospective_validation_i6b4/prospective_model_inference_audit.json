@@ -1,0 +1,37 @@
+{
+  "schema_version": "i6b4.model_inference_audit.v1",
+  "inference_only": true,
+  "fit_called": false,
+  "retrain_called": false,
+  "scaler_updated": false,
+  "b5_reference_updated": false,
+  "prospective_rows_used_for_training": 0,
+  "group_leakage": 0,
+  "alias_leakage": 0,
+  "future_leakage": 0,
+  "prospective_training_leakage": 0,
+  "protocol_mutation_count": 0,
+  "selection_used_model_predictions": false,
+  "selection_used_test_performance": false,
+  "selection_used_ood_performance": false,
+  "p16_b5_reference_policy": "SAME_FROZEN_P0_TRAIN_BANK_NO_REFIT",
+  "pass": true,
+  "deterministic_repeat": {
+    "M3C_max_abs_error": 0.0,
+    "M6_max_abs_error": 0.0,
+    "M8_max_abs_error": 0.0,
+    "B5_desired_NQ_mismatch_count": 0,
+    "B5_distance_max_abs_error": 0.0,
+    "pass": true
+  },
+  "historical_frozen_reproduction": {
+    "M3C_STATE_CENTERED_VALUE_max_abs_prediction_error": 2.4868995751603507e-14,
+    "M8_PHYSICS_ADVANTAGE_RESIDUAL_max_abs_prediction_error": 2.842170943040401e-14,
+    "M6_PAIRWISE_RANKING_max_abs_prediction_error": 7.105427357601002e-15,
+    "B5_P0_selected_NQ_mismatch_count": 0,
+    "B5_P0_state_count": 196,
+    "pass": true
+  },
+  "frozen_model_archive_sha256": "D51FBFB0C2EF32C8EEB7029CCFB17C85D861B1A8AC7F193AC20703E63DAC115D",
+  "frozen_b5_reference_sha256": "2426BAF8A90C8A640B78AA82800542EE9C9318219DD17D71A17C33DA5B8913AB"
+}

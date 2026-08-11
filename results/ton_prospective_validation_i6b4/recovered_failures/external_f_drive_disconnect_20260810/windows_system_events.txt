@@ -1,0 +1,17 @@
+Windows System log evidence, local time (Asia/Hong_Kong)
+
+2026-08-10 17:24:11  Event ID 11  Provider: disk  Level: Error
+驱动程序在 \Device\Harddisk2\DR3 上检测到控制器错误。
+
+2026-08-10 17:24:13  Event ID 11  Provider: disk  Level: Error
+驱动程序在 \Device\Harddisk2\DR3 上检测到控制器错误。
+
+2026-08-10 17:24:13  Event ID 11  Provider: disk  Level: Error
+驱动程序在 \Device\Harddisk2\DR3 上检测到控制器错误。
+
+2026-08-10 17:24:19  Event ID 51  Provider: disk  Level: Warning
+传呼期间在设备 \Device\Harddisk2\DR3 上检测到一个错误。
+
+Query used:
+Get-WinEvent -FilterHashtable @{LogName='System';StartTime='2026-08-10T17:23:30';EndTime='2026-08-10T17:25:00'}
+

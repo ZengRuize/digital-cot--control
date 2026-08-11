@@ -1,0 +1,94 @@
+{
+  "schema_version": "i6b4.secondary_statistics.v1",
+  "P16_M8_vs_B5": {
+    "window_ticks": 16,
+    "learned_policy": "M8_PHYSICS_ADVANTAGE_RESIDUAL",
+    "baseline_policy": "B5_NEAREST_NEIGHBOR_TON",
+    "state_count": 84,
+    "valid_state_count": 70,
+    "learned_mean_regret": 0.35850990941864413,
+    "baseline_mean_regret": 0.1835136257864877,
+    "mean_DeltaR": 0.17499628363215647,
+    "win_count": 12,
+    "tie_count": 10,
+    "loss_count": 48
+  },
+  "P0_M6_vs_B5": {
+    "window_ticks": 0,
+    "learned_policy": "M6_PAIRWISE_RANKING",
+    "baseline_policy": "B5_NEAREST_NEIGHBOR_TON",
+    "state_count": 84,
+    "valid_state_count": 70,
+    "learned_mean_regret": 0.12095166386687255,
+    "baseline_mean_regret": 0.19431068365259171,
+    "mean_DeltaR": -0.07335901978571917,
+    "win_count": 19,
+    "tie_count": 16,
+    "loss_count": 35
+  },
+  "P0_M3C_vs_Fixed46": {
+    "window_ticks": 0,
+    "learned_policy": "M3C_STATE_CENTERED_VALUE",
+    "baseline_policy": "FIXED46",
+    "state_count": 84,
+    "valid_state_count": 70,
+    "learned_mean_regret": 0.18494888747237687,
+    "baseline_mean_regret": 0.6317082058656219,
+    "mean_DeltaR": -0.44675931839324523,
+    "win_count": 57,
+    "tie_count": 13,
+    "loss_count": 0
+  },
+  "P0_M3C_vs_P16_M8": {
+    "state_count": 84,
+    "valid_state_count": 70,
+    "P0_mean_regret": 0.18494888747237687,
+    "P16_mean_regret": 0.35850990941864413,
+    "mean_DeltaR_P0_minus_P16": -0.1735610219462673,
+    "P0_latency_ns": 0.0,
+    "P16_latency_ns": 66.66666666666667
+  },
+  "nn_distance": {
+    "schema_version": "i6b4.nn_distance.v1",
+    "rows": [
+      {
+        "window_ticks": 0,
+        "distance_vs_B5_regret": {
+          "count": 70,
+          "pearson": -0.47893194922644555,
+          "spearman": -0.6439937907866354
+        },
+        "distance_vs_learned_regret": {
+          "count": 70,
+          "pearson": 0.1648382426191591,
+          "spearman": 0.42385791577491155
+        },
+        "distance_vs_DeltaR": {
+          "count": 70,
+          "pearson": 0.5360044297755053,
+          "spearman": 0.6836841274510019
+        }
+      },
+      {
+        "window_ticks": 16,
+        "distance_vs_B5_regret": {
+          "count": 70,
+          "pearson": -0.1712370843606882,
+          "spearman": -0.05018410557157136
+        },
+        "distance_vs_learned_regret": {
+          "count": 70,
+          "pearson": 0.04815511132507838,
+          "spearman": 0.10324666562042625
+        },
+        "distance_vs_DeltaR": {
+          "count": 70,
+          "pearson": 0.12916633677117903,
+          "spearman": 0.15271819363618525
+        }
+      }
+    ],
+    "historical_reference_correlation_d0_logo": 0.963,
+    "historical_value_assumed_to_repeat": false
+  }
+}

@@ -1,0 +1,150 @@
+I6B4_WAVEFORM_DRIVER_START_UTC=2026-08-10T23:39:03.4498797Z
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+{����ʹ�� feval
+����: �ļ�: F:\DigitalCOTTemp\zengruize\i6b4_runtime\generated_waveform_runner\i6b4_generated_waveform_runner.m ��: 509 ��: 58
+�ַ�����δ������ֹ��
+
+���� run_i6b4_waveforms (�� 24 ��)
+matrixReport = feval(name, ForcePairs=options.ForcePairs, ...
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001
+I6B4_WAVEFORM_DRIVER_START_UTC=2026-08-10T23:43:33.5385443Z
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+I6B1_MATRIX_RUN_KEY=1de6767d5a263f778d11df692ae968559979643eb142b61451e54ebc15a71589
+I6B1_MATRIX_EXPECTED_PAIRS=21
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+I6B1_PAIR_COMPLETED=1/21 STATE_P_PF01_U015_040_R020_L015_S0_B2_W000_NQ46
+I6B1_PAIR_COMPLETED=2/21 STATE_P_PF01_U015_040_R020_L015_S0_B2_W000_NQ54
+I6B1_PAIR_COMPLETED=3/21 STATE_P_PF02_U035_075_R070_L035_S0_B1_W000_NQ46
+I6B1_PAIR_COMPLETED=4/21 STATE_P_PF02_U035_075_R070_L035_S0_B1_W000_NQ48
+I6B1_PAIR_COMPLETED=5/21 STATE_P_PF02_U035_075_R070_L035_S0_B1_W000_NQ54
+I6B1_PAIR_COMPLETED=6/21 STATE_P_PF02_U035_075_R070_L035_S4_B4_W016_NQ46
+I6B1_PAIR_COMPLETED=7/21 STATE_P_PF02_U035_075_R070_L035_S4_B4_W016_NQ48
+I6B1_PAIR_COMPLETED=8/21 STATE_P_PF02_U035_075_R070_L035_S4_B4_W016_NQ54
+I6B1_PAIR_COMPLETED=9/21 STATE_P_PF03_U040_095_R035_L040_S1_B3_W000_NQ46
+I6B1_PAIR_COMPLETED=10/21 STATE_P_PF04_D040_015_R085_L040_S2_B1_W000_NQ32
+I6B1_PAIR_COMPLETED=11/21 STATE_P_PF04_D040_015_R085_L040_S2_B1_W000_NQ40
+I6B1_PAIR_COMPLETED=12/21 STATE_P_PF04_D040_015_R085_L040_S2_B1_W000_NQ46
+I6B1_PAIR_COMPLETED=13/21 STATE_P_PF05_D075_035_R020_L075_S0_B3_W016_NQ36
+I6B1_PAIR_COMPLETED=14/21 STATE_P_PF05_D075_035_R020_L075_S0_B3_W016_NQ40
+I6B1_PAIR_COMPLETED=15/21 STATE_P_PF05_D075_035_R020_L075_S0_B3_W016_NQ46
+I6B1_PAIR_COMPLETED=16/21 STATE_P_PF05_D075_035_R020_L075_S1_B2_W000_NQ36
+I6B1_PAIR_COMPLETED=17/21 STATE_P_PF05_D075_035_R020_L075_S1_B2_W000_NQ40
+I6B1_PAIR_COMPLETED=18/21 STATE_P_PF05_D075_035_R020_L075_S1_B2_W000_NQ46
+I6B1_PAIR_COMPLETED=19/21 STATE_P_PF06_D095_040_R070_L095_S0_B2_W000_NQ36
+I6B1_PAIR_COMPLETED=20/21 STATE_P_PF06_D095_040_R070_L095_S0_B2_W000_NQ40
+I6B1_PAIR_COMPLETED=21/21 STATE_P_PF06_D095_040_R070_L095_S0_B2_W000_NQ46
+{�޷�ʶ����ֶ����� "safety_calibration_transition_groups"��
+
+���� i6b4_generated_waveform_runner>splitForState (�� 589 ��)
+        string(config.safety_calibration_transition_groups))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� i6b4_generated_waveform_runner>aggregatePlan (�� 536 ��)
+    row.split = splitForState(state, config);
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� i6b4_generated_waveform_runner (�� 152 ��)
+    matrix = aggregatePlan(plan, states, config);
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+���� run_i6b4_waveforms (�� 24 ��)
+matrixReport = feval(name, ForcePairs=options.ForcePairs, ...
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+} 
+ERROR: MATLAB error Exit Status: 0x00000001
+I6B4_WAVEFORM_DRIVER_START_UTC=2026-08-11T00:01:11.7538580Z
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+I6B1_MATRIX_RUN_KEY=36b5dde92d1b0ee6e7350b79efcd1e6d38063bee20644e2380477ecaff8fc793
+I6B1_MATRIX_EXPECTED_PAIRS=21
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+I6B1_PAIR_COMPLETED=1/21 STATE_P_PF01_U015_040_R020_L015_S0_B2_W000_NQ46
+I6B1_PAIR_COMPLETED=2/21 STATE_P_PF01_U015_040_R020_L015_S0_B2_W000_NQ54
+I6B1_PAIR_COMPLETED=3/21 STATE_P_PF02_U035_075_R070_L035_S0_B1_W000_NQ46
+I6B1_PAIR_COMPLETED=4/21 STATE_P_PF02_U035_075_R070_L035_S0_B1_W000_NQ48
+I6B1_PAIR_COMPLETED=5/21 STATE_P_PF02_U035_075_R070_L035_S0_B1_W000_NQ54
+I6B1_PAIR_COMPLETED=6/21 STATE_P_PF02_U035_075_R070_L035_S4_B4_W016_NQ46
+I6B1_PAIR_COMPLETED=7/21 STATE_P_PF02_U035_075_R070_L035_S4_B4_W016_NQ48
+I6B1_PAIR_COMPLETED=8/21 STATE_P_PF02_U035_075_R070_L035_S4_B4_W016_NQ54
+I6B1_PAIR_COMPLETED=9/21 STATE_P_PF03_U040_095_R035_L040_S1_B3_W000_NQ46
+I6B1_PAIR_COMPLETED=10/21 STATE_P_PF04_D040_015_R085_L040_S2_B1_W000_NQ32
+I6B1_PAIR_COMPLETED=11/21 STATE_P_PF04_D040_015_R085_L040_S2_B1_W000_NQ40
+I6B1_PAIR_COMPLETED=12/21 STATE_P_PF04_D040_015_R085_L040_S2_B1_W000_NQ46
+I6B1_PAIR_COMPLETED=13/21 STATE_P_PF05_D075_035_R020_L075_S0_B3_W016_NQ36
+I6B1_PAIR_COMPLETED=14/21 STATE_P_PF05_D075_035_R020_L075_S0_B3_W016_NQ40
+I6B1_PAIR_COMPLETED=15/21 STATE_P_PF05_D075_035_R020_L075_S0_B3_W016_NQ46
+I6B1_PAIR_COMPLETED=16/21 STATE_P_PF05_D075_035_R020_L075_S1_B2_W000_NQ36
+I6B1_PAIR_COMPLETED=17/21 STATE_P_PF05_D075_035_R020_L075_S1_B2_W000_NQ40
+I6B1_PAIR_COMPLETED=18/21 STATE_P_PF05_D075_035_R020_L075_S1_B2_W000_NQ46
+I6B1_PAIR_COMPLETED=19/21 STATE_P_PF06_D095_040_R070_L095_S0_B2_W000_NQ36
+I6B1_PAIR_COMPLETED=20/21 STATE_P_PF06_D095_040_R070_L095_S0_B2_W000_NQ40
+I6B1_PAIR_COMPLETED=21/21 STATE_P_PF06_D095_040_R070_L095_S0_B2_W000_NQ46
+I6B1_MATRIX_EXECUTION=PASS
+I6B1_MATRIX_COMPLETED_PAIRS=21

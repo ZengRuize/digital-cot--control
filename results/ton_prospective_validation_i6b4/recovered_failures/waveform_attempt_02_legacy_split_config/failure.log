@@ -1,0 +1,9 @@
+Unrecognized field name "safety_calibration_transition_groups".
+
+Traceback:
+  i6b4_generated_waveform_runner>splitForState line 589
+  i6b4_generated_waveform_runner>aggregatePlan line 536
+  i6b4_generated_waveform_runner line 152
+  run_i6b4_waveforms line 24
+
+Completed pair count before aggregation failure: 21/21.

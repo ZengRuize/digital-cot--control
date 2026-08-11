@@ -1,0 +1,15 @@
+{
+  "schema_version": "i6b4.observation_validation.v1",
+  "summary_pass": true,
+  "feature_row_count": 168,
+  "state_count": 84,
+  "windows_ticks": [
+    0,
+    16
+  ],
+  "feature_count": 27,
+  "missing_features": [],
+  "all_online_features_finite": true,
+  "duplicate_state_window_count": 0,
+  "pass": true
+}

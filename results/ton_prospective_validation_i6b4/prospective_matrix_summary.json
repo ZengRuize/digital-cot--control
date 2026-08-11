@@ -1,0 +1,71 @@
+{
+  "schema_version": "i6b4.delayed_matrix.v1",
+  "execution_status": "PASS",
+  "scientific_status": "PENDING_SAFETY_AND_POLICY_ANALYSIS",
+  "first_execution_failure": "NONE",
+  "first_scientific_failure": "NONE",
+  "smoke": false,
+  "run_key": "428b7e4af49b518b6c251e8bdeeffc06722c119c0283aa81f6a80421b3f23897",
+  "replay_mode": "FULL_FROM_ZERO",
+  "state_count": 84,
+  "windows_ticks": [
+    0,
+    16
+  ],
+  "candidate_codes": [
+    28,
+    32,
+    36,
+    40,
+    44,
+    46,
+    48,
+    50,
+    52,
+    54
+  ],
+  "pair_count": 1680,
+  "completed_pair_count": 1680,
+  "i6b4_case_reuse_count": 1023,
+  "new_simulation_count": 657,
+  "elapsed_s_total": 49984.07439609999,
+  "implementation_failure_count": 0,
+  "posthoc_safety_failure_count": 280,
+  "interface_bypass_count": 0,
+  "unknown_count": 0,
+  "ocp_pair_count": 280,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "non_ocp_q_high_width_mismatch_count": 0,
+  "minimum_q_low_ticks_observed": 137,
+  "minimum_dead_time_s_observed": 1.0000000000049032E-8,
+  "decision_to_latch_ticks_min": 0,
+  "decision_to_latch_ticks_median": 2,
+  "decision_to_latch_ticks_max": 48,
+  "model_sha256": "0273D1FC9A4E8BFB8D560C6A6BBC873D5F2819BC026FCEB3667A153C55636DFF",
+  "model_identity_unchanged": true,
+  "generated_utc": "2026-08-10T21:58:13.340Z",
+  "pass": true,
+  "artifacts": {
+    "matrix_csv": {
+      "path": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\prospective_state_action_matrix.csv",
+      "sha256": "B884BDC79F1A03B1FEB43B75F9391C370B6D71F6F94537AFE0ACF17FC41FFCC0",
+      "bytes": 1.385886E+6
+    },
+    "matrix_mat": {
+      "path": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\prospective_state_action_matrix.mat",
+      "sha256": "3336FCF6B63E4F0C7BBAE38014DA600255A9131E81CD91A27DE9DD49568BD36F",
+      "bytes": 942293
+    },
+    "replay_json": {
+      "path": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation\\results\\ton_prospective_validation_i6b4\\prospective_snapshot_replay_audit.json",
+      "sha256": "23388547AF0076E8148C8DD901CD0F08BBA4E505B63C9CD868A39200C46EA983",
+      "bytes": 864
+    }
+  },
+  "protocol_commit_sha": "cd586ef2358426c6c26b325f17e8e3d87941d1c2",
+  "protocol_mutation_count": 0,
+  "generated_runner_sha256": "16CC0618BEA2D9151665C2D1FCB2E5178F4289773B59C7F9A2ED761B1DA88E64",
+  "scientific_protocol_unchanged": true
+}

@@ -1,0 +1,6 @@
+gscatter requires Statistics and Machine Learning Toolbox.
+
+Traceback:
+  generate_i6b4_figures line 98
+
+No report or final regression was executed after this failure.

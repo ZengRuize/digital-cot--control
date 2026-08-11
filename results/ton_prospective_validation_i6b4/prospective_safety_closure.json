@@ -1,0 +1,294 @@
+{
+  "schema_version": "i6b4.prospective_safety_closure.v1",
+  "formula": "Iphase=phase_current_max_counts/205; slope=(12-Vout-0.011*Iphase)/200e-9; Ipk_pred=Iphase+slope*NQ/240e6+(Fixed46_actual-Fixed46_single); Ipk_robust=Ipk_pred+frozen_UCB",
+  "projected_peak_limit_A": 34.5,
+  "ucb_recalibrated_with_prospective_data": false,
+  "false_safe_count": 0,
+  "shoot_through_count": 0,
+  "min_off_violation_count": 0,
+  "dead_time_violation_count": 0,
+  "interface_bypass_count": 0,
+  "unknown_count": 0,
+  "q_high_candidate_semantics_mismatch_count": 0,
+  "minimum_observed_q_low_ticks": 137.0,
+  "abstain_state_count": 28,
+  "abstain_by_window_family": [
+    {
+      "window_ticks": 0,
+      "family_id": "PF01",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "family_id": "PF02",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "family_id": "PF03",
+      "state_count": 14,
+      "abstain_state_count": 14
+    },
+    {
+      "window_ticks": 0,
+      "family_id": "PF04",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "family_id": "PF05",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "family_id": "PF06",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "family_id": "PF01",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "family_id": "PF02",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "family_id": "PF03",
+      "state_count": 14,
+      "abstain_state_count": 14
+    },
+    {
+      "window_ticks": 16,
+      "family_id": "PF04",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "family_id": "PF05",
+      "state_count": 14,
+      "abstain_state_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "family_id": "PF06",
+      "state_count": 14,
+      "abstain_state_count": 0
+    }
+  ],
+  "by_window": {
+    "P0": {
+      "pair_count": 840,
+      "false_safe_count": 0,
+      "abstain_state_count": 14,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    "P16": {
+      "pair_count": 840,
+      "false_safe_count": 0,
+      "abstain_state_count": 14,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    }
+  },
+  "by_window_direction_family": [
+    {
+      "window_ticks": 0,
+      "direction": "DOWN",
+      "family_id": "PF04",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "direction": "DOWN",
+      "family_id": "PF05",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "direction": "DOWN",
+      "family_id": "PF06",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "direction": "UP",
+      "family_id": "PF01",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "direction": "UP",
+      "family_id": "PF02",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 0,
+      "direction": "UP",
+      "family_id": "PF03",
+      "pair_count": 140,
+      "robust_safe_pair_count": 0,
+      "actual_safe_pair_count": 0,
+      "false_safe_count": 0,
+      "ocp_pair_count": 140,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "family_id": "PF04",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "family_id": "PF05",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "direction": "DOWN",
+      "family_id": "PF06",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "family_id": "PF01",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "family_id": "PF02",
+      "pair_count": 140,
+      "robust_safe_pair_count": 140,
+      "actual_safe_pair_count": 140,
+      "false_safe_count": 0,
+      "ocp_pair_count": 0,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    },
+    {
+      "window_ticks": 16,
+      "direction": "UP",
+      "family_id": "PF03",
+      "pair_count": 140,
+      "robust_safe_pair_count": 0,
+      "actual_safe_pair_count": 0,
+      "false_safe_count": 0,
+      "ocp_pair_count": 140,
+      "shoot_through_count": 0,
+      "min_off_violation_count": 0,
+      "dead_time_violation_count": 0,
+      "interface_bypass_count": 0,
+      "unknown_count": 0
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,14 @@
+ValueError: cannot convert float NaN to integer
+
+Traceback location:
+  verification/ton_prospective_validation_i6b4/run_i6b4_postprocess.py
+  analyze -> build_candidate_and_waveform_plans
+
+Affected scientific condition:
+  family PF03
+  P0 states with zero robust-safe actions: 14/14
+  P16 states with zero robust-safe actions: 14/14
+  policy rows with selected_NQ=NaN: 126
+
+This is retained as implementation-failure evidence. The abstention itself is
+a valid prospective safety result and is not converted into a Ton selection.

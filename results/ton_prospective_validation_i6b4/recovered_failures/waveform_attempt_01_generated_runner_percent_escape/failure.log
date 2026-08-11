@@ -1,0 +1,12 @@
+MATLAB generated-runner parse failure:
+
+  file:
+    F:\DigitalCOTTemp\zengruize\i6b4_runtime\generated_waveform_runner\
+    i6b4_generated_waveform_runner.m
+  line: 509
+  error: character vector is not terminated properly
+
+Corrupted generated line began:
+  [sourceTime, current] = cleanScalar(logs.get(sprintf('i6a_il
+
+No real waveform pair had started.

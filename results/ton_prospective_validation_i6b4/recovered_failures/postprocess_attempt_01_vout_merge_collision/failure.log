@@ -1,0 +1,14 @@
+AttributeError: 'DataFrame' object has no attribute 'Vout_at_decision'.
+Did you mean: 'Vout_at_decision_x'?
+
+Traceback location:
+  verification/ton_prospective_validation_i6b4/run_i6b4_postprocess.py
+  analyze -> safety_closure
+  projected_current_slope_A_per_s calculation
+
+MATLAB wrapper failure:
+  i6b4_run_postprocess_stage line 19
+  evaluate_prospective_models_i6b4 line 3
+
+This failure occurred before prospective policy statistics or a scientific
+status were generated.

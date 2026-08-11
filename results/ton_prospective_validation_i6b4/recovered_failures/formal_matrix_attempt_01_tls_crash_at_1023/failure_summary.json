@@ -1,0 +1,38 @@
+{
+  "schema_version": "i6b4.recovered_failure.v1",
+  "failure_class": "HDL_VERIFIER_XSIM_TLS_ALLOCATION_FATAL",
+  "execution_status": "IMPLEMENTATION_FAIL_RECOVERABLE",
+  "first_execution_failure": "SHDLCOSIMXSI_COULD_NOT_ALLOCATE_THREAD_LOCAL_STORAGE",
+  "failed_utc": "2026-08-10T15:36:12.703Z",
+  "run_key": "428b7e4af49b518b6c251e8bdeeffc06722c119c0283aa81f6a80421b3f23897",
+  "completed_pair_count_at_checkpoint": 1023,
+  "expected_pair_count": 1680,
+  "last_completed_pair_id": "STATE_P_PF04_D040_015_R085_L040_S2_B2_W000_NQ36",
+  "matlab_exit_code": 3,
+  "case_bank_preserved": true,
+  "resume_policy": "REUSE_CONTENT_ADDRESSED_CASES_WITH_IDENTICAL_RUN_KEY",
+  "scientific_protocol_changed": false,
+  "matrix_configuration_changed": false,
+  "files": [
+    {
+      "path": "formal_matrix_driver_i6b4.log",
+      "sha256": "A721215F9EA9CEA5746F2A11A078F4849D4E7E6ED10E6D7DE1B761D0DC74C247",
+      "bytes": 60734
+    },
+    {
+      "path": "formal_matrix_driver_status_i6b4.json",
+      "sha256": "8D76A116E6021B1B0F88A410577B002451B175A31F5AB660866F6C4654FAEE00",
+      "bytes": 772
+    },
+    {
+      "path": "progress.json",
+      "sha256": "1ACCE4E7697D53C58E5BDCACEC36E8134D628364D7925A12F39D367AB003DCC5",
+      "bytes": 503
+    },
+    {
+      "path": "xsim_prospective_matrix.log",
+      "sha256": "8D2E8CF292F119D74483044B1ED9C8CA44F548D17FD9F9752DAB3F39ECB53589",
+      "bytes": 59096
+    }
+  ]
+}

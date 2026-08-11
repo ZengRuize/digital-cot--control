@@ -1,0 +1,26 @@
+{
+  "schema_version": "i6b4.matrix_validation.v1",
+  "matrix_summary_execution_status": "PASS",
+  "matrix_summary_pass": true,
+  "row_count": 1680,
+  "state_count": 84,
+  "family_count": 6,
+  "windows_ticks": [
+    0,
+    16
+  ],
+  "p0_pair_count": 840,
+  "p16_pair_count": 840,
+  "completed_pair_count": 1680,
+  "smoke_pair_count": 6,
+  "matrix_elapsed_s_total": 49984.07439609999,
+  "case_reuse_count": 1023,
+  "new_simulation_count": 657,
+  "resume_count": 1,
+  "duplicate_pair_count": 0,
+  "ten_actions_per_state_window": true,
+  "codebook_exact": true,
+  "unknown_count": 0,
+  "interface_bypass_count": 0,
+  "pass": true
+}

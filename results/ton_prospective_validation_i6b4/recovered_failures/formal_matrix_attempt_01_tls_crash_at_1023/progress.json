@@ -1,0 +1,13 @@
+{
+  "schema_version": "i6b4.matrix_progress.v1",
+  "execution_status": "IMPLEMENTATION_FAIL",
+  "first_execution_failure": "PROSPECTIVE_MATRIX_NOT_COMPLETE",
+  "run_key": "428b7e4af49b518b6c251e8bdeeffc06722c119c0283aa81f6a80421b3f23897",
+  "expected_pair_count_effective": 1680,
+  "completed_pair_count": 1023,
+  "replay_mode": "FULL_FROM_ZERO",
+  "legacy_run_key": "",
+  "pass": false,
+  "updated_utc": "2026-08-10T15:36:12.703Z",
+  "last_pair_id": "STATE_P_PF04_D040_015_R085_L040_S2_B2_W000_NQ36"
+}

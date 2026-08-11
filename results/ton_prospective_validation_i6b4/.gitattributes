@@ -1,0 +1,3 @@
+# Vendor and recovered evidence logs are preserved byte-for-byte.
+*.log -whitespace
+recovered_failures/** -whitespace

@@ -1,0 +1,18 @@
+{
+  "schema_version": "i6b4.external_storage_recovery.v1",
+  "incident_local_start": "2026-08-10T17:24:11+08:00",
+  "incident_local_end": "2026-08-10T17:24:19+08:00",
+  "device": "\\Device\\Harddisk2\\DR3",
+  "windows_event_ids": [11, 11, 11, 51],
+  "classification": "EXTERNAL_USB_STORAGE_CONTROLLER_AND_PAGING_ERROR",
+  "repository_loss": false,
+  "content_addressed_case_bank_loss": false,
+  "case_bank_location": "E:\\DigitalCOTCache\\i6b4\\case_bank",
+  "repository_recovery_source": "local Git object database",
+  "recovered_repository_location": "F:\\DigitalCOTTemp\\zengruize\\i6b4_prospective_validation",
+  "current_f_mapping": "F:\\ => E:\\DigitalCOTFRecovery",
+  "recovered_head": "19e9488e6ff26a29e734fffc891c4180758856a1",
+  "scientific_protocol_changed": false,
+  "formal_matrix_run_key_changed": false,
+  "pass": true
+}

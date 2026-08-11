@@ -30,7 +30,8 @@ if (-not (Test-Path -LiteralPath $tempRoot)) {
 
 $active = Get-CimInstance Win32_Process | Where-Object {
     $_.Name -match '^MATLAB\.exe$' -and
-    $_.CommandLine -like '*run_prospective_matrix_i6b4*'
+    $_.CommandLine -like '*run_prospective_matrix_i6b4*' -and
+    $null -ne (Get-Process -Id $_.ProcessId -ErrorAction SilentlyContinue)
 }
 if ($active) {
     $processes = $active | Select-Object ProcessId, CreationDate, CommandLine

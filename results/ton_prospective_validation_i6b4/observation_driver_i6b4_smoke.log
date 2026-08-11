@@ -1,0 +1,32 @@
+I6B4_OBSERVATION_DRIVER_START_UTC=2026-08-10T22:27:15.3271835Z
+
+Simulink Agentic Toolkit - Installation Check
+===============================================
+
+Prerequisites
+  ? MATLAB 24.2.0.2740171 (R2024b) Update 1
+  ? Simulink installed and licensed
+
+MATLAB Environment
+  ? All 7 tool entry points on path
+  ? Package resolution correct (+sage, +mbd inside SATK)
+
+MCP Server
+  ? matlab-mcp-core-server.exe found: C:\Users\zengruize\.matlab\agentic-toolkits\bin\matlab-mcp-core-server.exe
+
+MCP Connectivity
+  ? shareMATLABSession available (MATLAB-side MCP components installed)
+  ? MATLAB connector running (port 31515)
+
+===============================================
+Result: PASS
+
+I6B1_OBSERVATION_RUN_KEY=af713b716ef0fa251392fa86b7eb3e9d62b22cff813a769218bebd127151f5f9
+I6B1_OBSERVATION_STATE_COUNT=1
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin
+Prepending following Xilinx Vivado path(s) to the system path:
+E:\AMDDesignTools\Vivado\2023.1\bin\..\lib\win64.o
+I6B1_OBSERVATION_COMPLETED=1/1 STATE_P_PF01_U015_040_R020_L015_S0_B1
+I6B1_OBSERVATION_SCAN_EXECUTION=PASS
+I6B1_OBSERVATION_NEW_SIMULATIONS=1
